@@ -1,0 +1,63 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id CBY+IZjlnmnLQwsAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 25 Feb 2026 05:05:44 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 25 Feb 2026 05:05:44 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1vvDeC-0000000375v-1n9Q
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 25 Feb 2026 05:05:44 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vvDeC-0000000375q-1g51@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vvDeC-0000000375v-1n9Q@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 25 Feb 2026 05:05:44 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Q3JhaWdyYWYnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Wed, 25 Feb 2026 12:05:44 +0000
+From: =?UTF-8?B?Q3JhaWdyYWY=?=<valerakimuvo@mail.ru>
+Reply-To: =?UTF-8?B?Q3JhaWdyYWY=?=<valerakimuvo@mail.ru>
+Return-Path: valerakimuvo@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_1e126d8b5a1df94e0da45a1e5dbe4feb"
+Message-Id: <E1vvDeC-0000000375q-1g51@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_1e126d8b5a1df94e0da45a1e5dbe4feb
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+от 613 936 руб https://stosastudio.ru/sovety-po-vyboru-kuhni/
+ 
+Фабрика Tessarolo https://stosastudio.ru/catalog/arrex-le-cucine-fiorella/
+ 
+ДОПОЛНИТЕЛЬНО https://stosastudio.ru/catalog/page/3/
+ 
+Быстрый просмотр https://stosastudio.ru/kak-kupit-stilnuyu-italyanskuyu-kuhnyu-nedorogo-ekspertnye-sovety-ot-professionalov/
+ 
+Интернет-магазин mibele https://stosastudio.ru/otkrytaya-planirovka-iskusstvo-obedineniya-kuhni-i-gostinoj/
+ ru собрал лучшую мебель Италии от Camelgroup в одном каталоге https://stosastudio.ru/catalog/kuhni-like/
+  На нашем сайте вы можете изучить все предложения, сделать свой выбор и заказать любой товар, не выходя из дома https://stosastudio.ru/pochemu-kuhni-pod-potolok-populyarnyj-vybor/
+  Мы работаем с компанией-производителем напрямую, не переплачивая посредникам за доставку, поэтому цены вас приятно удивят https://stosastudio.ru/catalog/kuhni-like/
+  Больше нигде в России вы не найдете великолепную мебель Camelgroup по такой привлекательной стоимости https://stosastudio.ru/catalog/page/7/
+ 
+Фабрика Tessarolo https://stosastudio.ru/italyanskie-kuhni-s-ostrovom-magiya-kulinarnogo-iskusstva-v-vashem-dome/
+ 
+
+------=_NextPart_1e126d8b5a1df94e0da45a1e5dbe4feb--
+

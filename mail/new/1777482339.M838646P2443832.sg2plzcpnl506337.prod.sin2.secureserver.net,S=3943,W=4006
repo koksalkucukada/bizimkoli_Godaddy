@@ -1,0 +1,63 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id f0CrL2M68mk4SiUAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 29 Apr 2026 10:05:39 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 29 Apr 2026 10:05:39 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wI8Lz-0000000AFkO-2PrY
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 29 Apr 2026 10:05:39 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wI8Lz-0000000AFkI-2J7K@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wI8Lz-0000000AFkO-2PrY@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 29 Apr 2026 10:05:39 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?U2NvdHRCb3gnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Wed, 29 Apr 2026 17:05:39 +0000
+From: =?UTF-8?B?U2NvdHRCb3g=?=<margarita.stolyarova.26.05.1995@mail.ru>
+Reply-To: =?UTF-8?B?U2NvdHRCb3g=?=<margarita.stolyarova.26.05.1995@mail.ru>
+Return-Path: margarita.stolyarova.26.05.1995@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_1dfd3cbfb500684f2640aa993aff1bc4"
+Message-Id: <E1wI8Lz-0000000AFkI-2J7K@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_1dfd3cbfb500684f2640aa993aff1bc4
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Разработка чертежей https://berezov-lsk.ru/
+ 
+Автополива https://berezov-lsk.ru/
+ 
+В профессиональном багаже московского бюро ландшафтного дизайна — 12 лет опыта работы, 100 спроектированных и 42 построенных сада https://berezov-lsk.ru/
+  Компания разрабатывает и воплощает индивидуальные ландшафтные проекты загородных участков с учетом всех пожеланий заказчиков https://berezov-lsk.ru/
+  В результате клиент получает красивый сад и комфортное пространство для жизни на природе https://berezov-lsk.ru/
+ 
+Чтобы не разочароваться в ожиданиях и получить нужный результат, выбирайте подрядчика с именем https://berezov-lsk.ru/
+  По-настоящему профессиональные ландшафтные бюро работают не первый год, хорошо известны на рынке ландшафтных услуг, постоянно участвуют в дизайнерских выставках, конкурсах, имеют репутацию в своем деле, громкие проекты и награды https://berezov-lsk.ru/
+ 
+Телефон +7 (985) 922-76-99 Компания занимается как общественными, так и частными объектами https://berezov-lsk.ru/
+  Фото: arteza https://berezov-lsk.ru/
+ ru https://berezov-lsk.ru/
+ 
+Приключения, какие еще не случались: 
+
+------=_NextPart_1dfd3cbfb500684f2640aa993aff1bc4--
+

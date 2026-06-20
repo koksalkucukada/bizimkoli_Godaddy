@@ -1,0 +1,59 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id +MgUGya2nmnkRAcAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 25 Feb 2026 01:43:18 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 25 Feb 2026 01:43:18 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1vvAUI-000000020z6-1WrY
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 25 Feb 2026 01:43:18 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vvAUI-000000020z1-1RBX@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vvAUI-000000020z6-1WrY@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 25 Feb 2026 01:43:18 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Tm9ybWFuaGVkJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Wed, 25 Feb 2026 08:43:18 +0000
+From: =?UTF-8?B?Tm9ybWFuaGVk?=<rey.tim@list.ru>
+Reply-To: =?UTF-8?B?Tm9ybWFuaGVk?=<rey.tim@list.ru>
+Return-Path: rey.tim@list.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_78f00807311c2400c3fbfe0cef0e0489"
+Message-Id: <E1vvAUI-000000020z1-1RBX@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_78f00807311c2400c3fbfe0cef0e0489
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Аксессуары для досок Бейджи и держатели к ним Демонстрационные системы Держатели, рамки и подставки для информации, рекламы и ценников Доски для письма и информации Проекционное оборудование Рамки для информации и ценников собираемые в системы Стойки и мобильные стенды https://oookanccity.ru/kancelyarskie-tovary/ofisnye-prinadlezhnosti/1716-kleykaya-lenta/results,161-200
+ 
+На данный момент ассортимент нашего интернет-магазина канцтоваров оптом составляют тысячи наименований товаров для школы, вуза и канцтоваров для офиса https://oookanccity.ru/kancelyarskie-tovary/ofisnye-prinadlezhnosti/624-klej-kancelyarskij-klej-karandash/1712-kley-karandash/727906-kley-karandash-15gr-kores-chameleon-cvetnoy-detail
+  Канцелярские и хозяйственные товары, бумажная продукция различного назначения, офисные принадлежности — все это мы производим сами и потому даем гарантию производителя на все товары и услуги https://oookanccity.ru/kancelyarskie-tovary/ofisnye-prinadlezhnosti/dyrokoly/1833-dyrokoly-nastol-nye/729033-dyrokol-30l-berlingo-plastik-assorti-lineyka-detail
+ 
+Портфели, сумки, папки из кожи Папки и портфели из пластика и ткани Визитницы Обложки и бланки документов Папки-органайзеры для документов https://oookanccity.ru/kancelyarskie-tovary/delovye-aksessuary/1784-kalendari/2011-kalendari-nastol-nye
+ 
+В наличии: 35 набор 120,00 ? 
+© 2009-2026, Офисная планета https://oookanccity.ru/kancelyarskie-tovary/ofisnye-prinadlezhnosti/659-shtrihi-razbaviteli/1734-korrektiruyuschaya-zhidkost/736037-shtrih-16g-bystrosohnuschaya-osnova-kistochka-attache-economy-detail
+ 
+Диспенсеры для канцелярской ленты Клейкие ленты канцелярские https://oookanccity.ru/kancelyarskie-tovary/ofisnye-prinadlezhnosti/635-nakopiteli-dlya-bumagi/1720-nakopiteli-dlya-bumagi-vertikal-nye/737535-lotok-vertikal-nyy-dlya-bumag-168-mm-plastikovyy-seryy-2-otdeleniya-deli-detail
+ 
+
+------=_NextPart_78f00807311c2400c3fbfe0cef0e0489--
+

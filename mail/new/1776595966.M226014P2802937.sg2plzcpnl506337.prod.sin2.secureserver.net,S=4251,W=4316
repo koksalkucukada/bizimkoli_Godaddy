@@ -1,0 +1,65 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id ualDDP6z5Gn5xCoAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sun, 19 Apr 2026 03:52:46 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sun, 19 Apr 2026 03:52:46 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wEPle-0000000BlAG-0QLX
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sun, 19 Apr 2026 03:52:46 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wEPle-0000000BlA4-0Knx@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wEPle-0000000BlAG-0QLX@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sun, 19 Apr 2026 03:52:46 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?QWxiZXJ0aG9pdGUnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Sun, 19 Apr 2026 10:52:45 +0000
+From: =?UTF-8?B?QWxiZXJ0aG9pdGU=?=<annachusuha@mail.ru>
+Reply-To: =?UTF-8?B?QWxiZXJ0aG9pdGU=?=<annachusuha@mail.ru>
+Return-Path: annachusuha@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_16f401e22050d0d755e0995a316d1193"
+Message-Id: <E1wEPle-0000000BlA4-0Knx@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_16f401e22050d0d755e0995a316d1193
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Авторские гастрономические туры Holiday Gems https://gastro-tourclub.com/politika-konfidencialnosti
+ 
+2 https://gastro-tourclub.com/bronirovat-gastronomicheskij-tur-v-armeniyu
+ 1 https://gastro-tourclub.com/gastronomicheskiy-tur-v-armeniyu
+ 2 https://gastro-tourclub.com/akcii
+  «ПМП - Туроператор «Петербургский магазин путешествий»» — сайт, содержащий информацию о странах, поездках, путевках, билетах для пользователя https://gastro-tourclub.com/gastrotur-v-kareliyu
+  Продавце и/или Исполнителе услуг, позволяющий осуществить выбор, заказ и (или) приобретение Товара, и/или получение услуги https://gastro-tourclub.com/
+ 
+Наша компания вот уже более 10 лет является экспертом в области путешествий https://gastro-tourclub.com/gastronomicheskij-tur-v-uzbekistan
+ 
+Нажимая на кнопку, вы даете согласие на обработку персональных данных и соглашаетесь c политикой конфиденциальности https://gastro-tourclub.com/gastrotur-v-kareliyu
+ 
+Все права на материалы, находящиеся на сайте, охраняются в соответствии с законодательством РФ https://gastro-tourclub.com/bronirovat-gastronomicheskij-tur-v-uzbekistan
+  При любом использовании материалов сайта письменное согласие обязательно https://gastro-tourclub.com/gastrotur-v-kareliyu
+  Торговые марки, логотипы и марки услуг, размещенные на данном сайте, являются собственностью ООО «ПМП-Туроператор» или третьих лиц https://gastro-tourclub.com/gastronomicheskij-tur-v-meksiku
+ 
+Туры в Африку https://gastro-tourclub.com/about
+ 
+
+------=_NextPart_16f401e22050d0d755e0995a316d1193--
+

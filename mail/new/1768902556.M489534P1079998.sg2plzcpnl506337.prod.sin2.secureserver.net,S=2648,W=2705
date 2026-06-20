@@ -1,0 +1,57 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id CH9gGpxPb2m+ehAAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 20 Jan 2026 02:49:16 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 20 Jan 2026 02:49:16 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vi8MO-00000004Wx4-1LIK
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 20 Jan 2026 02:49:16 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vi8MO-00000004Www-1DUO@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vi8MO-00000004Wx4-1LIK@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 20 Jan 2026 02:49:16 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?R3J1ZmZsaW1udXMnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Tue, 20 Jan 2026 09:49:16 +0000
+From: =?UTF-8?B?R3J1ZmZsaW1udXM=?=<grufflim@smallbutnaughty.com>
+Reply-To: =?UTF-8?B?R3J1ZmZsaW1udXM=?=<grufflim@smallbutnaughty.com>
+Return-Path: grufflim@smallbutnaughty.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_c0660e04fda4ff61b4b51a2cfac03c03"
+Message-Id: <E1vi8MO-00000004Www-1DUO@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_c0660e04fda4ff61b4b51a2cfac03c03
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Okay, champ, I recently discovered something insanely awesome, I had to pause my life and tell you. 
+ 
+This thing is a pixel miracle. It’s packed with color chaos, bold vibes, and just the right amount of interface wizardry. 
+ 
+Think I’m kidding? Alright, witness the madness right below! 
+ 
+Need more hype? Fine. Imagine a caffeinated unicorn coded a site after binging inspiration. That’s the frequency this content gives. 
+ 
+So don’t be shy, and tattoo the link. Because real talk, this is pure genius. 
+ 
+Boom.
+------=_NextPart_c0660e04fda4ff61b4b51a2cfac03c03--
+

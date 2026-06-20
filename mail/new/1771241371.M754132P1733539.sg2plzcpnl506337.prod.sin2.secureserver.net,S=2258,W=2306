@@ -1,0 +1,48 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id cPN6K5v/kmmjcxoAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Mon, 16 Feb 2026 04:29:31 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Mon, 16 Feb 2026 04:29:31 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vrwnD-00000007HZL-2cAF
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Mon, 16 Feb 2026 04:29:31 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vrwnD-00000007HZG-2Wbj@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vrwnD-00000007HZL-2cAF@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Mon, 16 Feb 2026 04:29:31 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?QmVubmllc29pbGUnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Mon, 16 Feb 2026 11:29:31 +0000
+From: =?UTF-8?B?QmVubmllc29pbGU=?=<xrumer23ritte@gmail.com>
+Reply-To: =?UTF-8?B?QmVubmllc29pbGU=?=<xrumer23ritte@gmail.com>
+Return-Path: xrumer23ritte@gmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_4ef413ebf7e0bca8e4cc18d5f8b600b7"
+Message-Id: <E1vrwnD-00000007HZG-2Wbj@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_4ef413ebf7e0bca8e4cc18d5f8b600b7
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+РЎС‚РІРѕСЂСЋР№ Р¶РёС‚С‚СЏ Р· СЃРїРѕРєРѕС”Рј, СЂРѕР±Рё Р· С‚СѓСЂР±РѕС‚РѕСЋ
+
+------=_NextPart_4ef413ebf7e0bca8e4cc18d5f8b600b7--
+

@@ -1,0 +1,65 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 4PLSHctb1Wmp3jkAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 07 Apr 2026 12:32:27 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 07 Apr 2026 12:32:27 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wAC9z-0000000Fuyt-1gl8
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 07 Apr 2026 12:32:27 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wAC9z-0000000Fuyn-1a5C@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wAC9z-0000000Fuyt-1gl8@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 07 Apr 2026 12:32:27 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?SmFtaWVNb3cnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Tue, 07 Apr 2026 19:32:27 +0000
+From: =?UTF-8?B?SmFtaWVNb3c=?=<documentum-profile@barubek-consalt.ru>
+Reply-To: =?UTF-8?B?SmFtaWVNb3c=?=<documentum-profile@barubek-consalt.ru>
+Return-Path: documentum-profile@barubek-consalt.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_397492f87dbb7e450408bba24526ecdd"
+Message-Id: <E1wAC9z-0000000Fuyn-1a5C@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_397492f87dbb7e450408bba24526ecdd
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Добрый день! 
+ 
+Сегодня мы подготовили для вас по теме безопасности бизнеса. Как показывает практика крайне важно держать руку на пульсе. 
+ 
+Для тех, кто планирует расширение или открытие бизнеса, будет полезен этот обзор: 
+ 
+Регистрация ООО или ИП — быстро и без отказов. Подробнее тут: Открытие бизнеса 2026 
+ 
+Нужен Due Diligence перед сделкой? Проведем комплексную проверку: Проверка партнеров 
+ 
+Спор с налоговой или вызов на допрос? Не ходите одни. Защита и поддержка 
+ 
+Отдельно хотим выделить: 
+? Учет НДС в Москве. Если есть сомнения, лучше проверить заранее: Бухгалтерия ОСНО 
+? Разработка стратегии снижения налогов — то, что экономит бюджет: Снижаем налоги законно 
+ 
+С заботой о вашем бизнесе, 
+отдел сопровождения. 
+Звоните в любое время.
+------=_NextPart_397492f87dbb7e450408bba24526ecdd--
+

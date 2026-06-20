@@ -1,0 +1,59 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id ryQ9DKwfi2nTURIAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 10 Feb 2026 05:08:12 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 10 Feb 2026 05:08:12 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vpmXM-000000052KD-0CaL
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 10 Feb 2026 05:08:12 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vpmXM-000000052K5-04ze@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vpmXM-000000052KD-0CaL@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 10 Feb 2026 05:08:12 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?QnVkZHlQcmFreSdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Tue, 10 Feb 2026 12:08:11 +0000
+From: =?UTF-8?B?QnVkZHlQcmFreQ==?=<dolnovam@mail.ru>
+Reply-To: =?UTF-8?B?QnVkZHlQcmFreQ==?=<dolnovam@mail.ru>
+Return-Path: dolnovam@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_63da2a852c220692f31ea689576006cf"
+Message-Id: <E1vpmXM-000000052K5-04ze@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_63da2a852c220692f31ea689576006cf
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Увеличиваем скорость загрузки мобильной версии сайта https://proffseo.ru/
+ 
+Расширение бизнеса в регионы РФ Повышение известности компании, рост количества заказов и звонков из необходимых городов https://proffseo.ru/prodvizhenie-sajtov-po-moskve
+ 
+Создаем продающий контент страниц https://proffseo.ru/kontakty
+ 
+Корпоративный сайт https://proffseo.ru/prodvizhenie-zarubezhnykh-sajtov
+ 
+Еще истории успеха https://proffseo.ru/prodvizhenie-zarubezhnykh-sajtov
+ 
+Получите бесплатную консультацию от SEO-эксперта https://proffseo.ru/prodvizhenie-angloyazychnykh-sajtov
+ 
+
+------=_NextPart_63da2a852c220692f31ea689576006cf--
+

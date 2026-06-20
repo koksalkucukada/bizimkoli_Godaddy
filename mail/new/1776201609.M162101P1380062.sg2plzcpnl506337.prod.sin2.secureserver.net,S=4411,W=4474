@@ -1,0 +1,63 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id uWziBomv3mneDhUAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 14 Apr 2026 14:20:09 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 14 Apr 2026 14:20:09 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wClB2-00000005n0m-3xSX
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 14 Apr 2026 14:20:09 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wClB2-00000005n0g-3nwo@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wClB2-00000005n0m-3xSX@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 14 Apr 2026 14:20:08 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Um9uYWxkQXhvcmsnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Tue, 14 Apr 2026 21:20:08 +0000
+From: =?UTF-8?B?Um9uYWxkQXhvcms=?=<konstantinrovini@mail.ru>
+Reply-To: =?UTF-8?B?Um9uYWxkQXhvcms=?=<konstantinrovini@mail.ru>
+Return-Path: konstantinrovini@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_df2e2e69ea9c9e76e3706730e7675fcf"
+Message-Id: <E1wClB2-00000005n0g-3nwo@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_df2e2e69ea9c9e76e3706730e7675fcf
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Опт 1: 337 https://kupefurnitur.ru/
+ 50р https://kupefurnitur.ru/contact
+ 
+Преимущества работы с нами: 
+возможность работы с НДС; систему скидок, возможность участия в ограниченных акциях; специальные условия для отделов снабжения и дизайнерских бюро; качество всей представленной у нас продукции с подтверждающими сертификатами; заказ любых партий с быстрым оформлением заявок; быструю доставку в любой город России и СНГ благодаря развитой системе логистики; консультации специалистов по любому вопросу, помощь менеджеров в оформлении заказов, проведении оплаты https://kupefurnitur.ru/contact
+ 
+Любые изделия с дверцами предполагают наличие ручек, продажа мебельной фурнитуры выполняется в обширном ассортименте https://kupefurnitur.ru/price
+  Изделия имеют вид кнопок, раковин, планок, они отличаются по размеру и дизайну https://kupefurnitur.ru/
+  Большая нагрузка требует высокой прочности, поэтому чаще всего реализуют модели из металла https://kupefurnitur.ru/contact
+ 
+Наше предложение https://kupefurnitur.ru/price
+ 
+Накладки и защелки чаще всего изготавливаются из того же материала, что и ручки https://kupefurnitur.ru/price
+  Окрашиваются тем же цветом нередко идут в комплекте или в рамках одной линейки https://kupefurnitur.ru/catalog
+  Вся фурнитура должна быть выполнена в одном стиле, только так мебель будет смотреться целостно и гармонично https://kupefurnitur.ru/contact
+ 
+
+------=_NextPart_df2e2e69ea9c9e76e3706730e7675fcf--
+

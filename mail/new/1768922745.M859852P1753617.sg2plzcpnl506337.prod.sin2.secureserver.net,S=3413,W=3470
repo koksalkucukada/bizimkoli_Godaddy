@@ -1,0 +1,57 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id gNaFMnmeb2kRwhoAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 20 Jan 2026 08:25:45 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 20 Jan 2026 08:25:45 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1viDc1-00000007MXA-33PV
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 20 Jan 2026 08:25:45 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1viDc1-00000007MX3-2x38@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1viDc1-00000007MXA-33PV@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 20 Jan 2026 08:25:45 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Sm9zaHVhZXRlZGUnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Tue, 20 Jan 2026 15:25:45 +0000
+From: =?UTF-8?B?Sm9zaHVhZXRlZGU=?=<gunlekingovertcon@mail.ru>
+Reply-To: =?UTF-8?B?Sm9zaHVhZXRlZGU=?=<gunlekingovertcon@mail.ru>
+Return-Path: gunlekingovertcon@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_f9dc98aca6bd18938cb64bfc48edfd7b"
+Message-Id: <E1viDc1-00000007MX3-2x38@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_f9dc98aca6bd18938cb64bfc48edfd7b
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Улица 1905 года https://giacintn.ru/service/anticelljulitnyj-massazh/
+ 
+Работаем на уровне лучших мировых стандартов, внедряя и развивая передовые методы лечения https://giacintn.ru/service/udalenie-papillom/
+ 
+1500 Лечение 1 пародонтального кармана лазером (1 процедура) 2000 Лечение 2-х пародонтальных карманов лазером (1 процедура) 25000 Вестибулопластика лазером в области 10 зубов 30000 Вестибулопластика лазером в области 14 зубов 2000 Расширенная кольпоскопия Смотреть прайс-лист клиники > 
+Смоленская https://giacintn.ru/o-nas/
+ 
+Калинина Наталья Анатольевна https://giacintn.ru/service/genikologicheskaja-plazmoterapija/
+ 
+1500 Кольпоскопия 2650 Видеокольпоскопия 1050 ЭКГ в 12-ти отведениях (покоя) от 4500 Холтеровское суточное мониторирование ЭКГ 4500 Суточное мониторирование АД Смотреть прайс-лист клиники > 
+
+------=_NextPart_f9dc98aca6bd18938cb64bfc48edfd7b--
+

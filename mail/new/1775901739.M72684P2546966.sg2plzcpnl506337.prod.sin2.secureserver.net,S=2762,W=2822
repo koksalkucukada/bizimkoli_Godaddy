@@ -1,0 +1,60 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id gMUQBCsc2mkW3SYAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 11 Apr 2026 03:02:19 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 11 Apr 2026 03:02:19 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wBVAQ-0000000Agen-44AS
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 11 Apr 2026 03:02:19 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wBVAQ-0000000Ageg-3u7x@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wBVAQ-0000000Agen-44AS@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 11 Apr 2026 03:02:18 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?QnJ5YW5Tb3VybydkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Sat, 11 Apr 2026 10:02:18 +0000
+From: =?UTF-8?B?QnJ5YW5Tb3Vybw==?=<nikolaii-shevcov@mail.ru>
+Reply-To: =?UTF-8?B?QnJ5YW5Tb3Vybw==?=<nikolaii-shevcov@mail.ru>
+Return-Path: nikolaii-shevcov@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_6d1e75c2230e261b174fd5244b18bbd3"
+Message-Id: <E1wBVAQ-0000000Ageg-3u7x@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_6d1e75c2230e261b174fd5244b18bbd3
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Индивидуально https://si-design.ru/nikulinskaya
+ 
+Студия дизайна Artum — авторские интерьеры премиум-уровня https://si-design.ru/nakhabino
+ 
+Стоимость: от 6 000 руб/м? Сроки: от 20 раб https://si-design.ru/reutov
+  дней (согласовываются индивидуально, зависит от площади и т https://si-design.ru/tushino-2018
+ д.) 
+5-к квартира https://si-design.ru/lime
+ 
+Авторский надзор https://si-design.ru/townhouse
+ 
+Дом, таунхаус *за этаж https://si-design.ru/2h-komnatnay-kvartira
+ 
+
+------=_NextPart_6d1e75c2230e261b174fd5244b18bbd3--
+

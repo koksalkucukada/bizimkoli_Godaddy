@@ -1,0 +1,59 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id IP9oCV0ic2lC2QUAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Fri, 23 Jan 2026 00:25:17 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Fri, 23 Jan 2026 00:25:17 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vjBXh-00000001cqa-00UE
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Fri, 23 Jan 2026 00:25:17 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vjBXg-00000001cqR-47Ko@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vjBXh-00000001cqa-00UE@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Fri, 23 Jan 2026 00:25:17 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRhTCdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Fri, 23 Jan 2026 07:25:16 +0000
+From: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Return-Path: natulya.fedosova.96@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_d50b96a02a73232958c9329f46de38d1"
+Message-Id: <E1vjBXg-00000001cqR-47Ko@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_d50b96a02a73232958c9329f46de38d1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Добрый день https://shcherbinins.ru/contacts
+  Хочу выразить благодарность за организацию вчерашнего мероприятия https://shcherbinins.ru/aboutus
+  Еда была вкусна, официанты внимательны, все было качественно и достойно, спасибо https://shcherbinins.ru/
+ 
+Анастасия (главный специалист) 
+Изысканное фуршетное меню на 20 персон https://shcherbinins.ru/menu
+ 
+CaterMe предлагает широкий спектр кейтеринговых услуг в Москве и области: 
+Анна 4 дня назад https://shcherbinins.ru/menu
+ 
+Выездной фуршет https://shcherbinins.ru/menu
+ 
+
+------=_NextPart_d50b96a02a73232958c9329f46de38d1--
+

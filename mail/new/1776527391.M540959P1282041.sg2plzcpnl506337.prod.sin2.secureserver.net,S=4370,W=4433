@@ -1,0 +1,63 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id iIrEHh+o42n5jxMAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 18 Apr 2026 08:49:51 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 18 Apr 2026 08:49:51 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wE7vb-00000005NfW-1pxp
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 18 Apr 2026 08:49:51 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wE7vb-00000005NfQ-1jN7@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wE7vb-00000005NfW-1pxp@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 18 Apr 2026 08:49:51 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Um9uYWxkQXhvcmsnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Sat, 18 Apr 2026 15:49:51 +0000
+From: =?UTF-8?B?Um9uYWxkQXhvcms=?=<konstantinrovini@mail.ru>
+Reply-To: =?UTF-8?B?Um9uYWxkQXhvcms=?=<konstantinrovini@mail.ru>
+Return-Path: konstantinrovini@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_7b701e8273ce08cd6661b84e2201dc8b"
+Message-Id: <E1wE7vb-00000005NfQ-1jN7@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_7b701e8273ce08cd6661b84e2201dc8b
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+большим запасом прочности; устойчивостью к механическим нагрузкам; защитой от коррозии и влаги; эргономичным дизайном https://kupefurnitur.ru/price
+ 
+Интернет магазин мебельной фурнитуры предлагает все необходимые аксессуары и вспомогательные материалы https://kupefurnitur.ru/
+  Они актуальны для производства мебели, ее ремонта https://kupefurnitur.ru/onas
+  У нас представлены различные виды крепежей и элементов для сборки, которые имеют практическую или декоративную цель https://kupefurnitur.ru/contact
+ 
+Лицевая мебельная фурнитура может стать полноправным участником интерьера https://kupefurnitur.ru/catalog
+  Она должна сочетаться не только с фасадами мебели, но и с общим стилем помещения https://kupefurnitur.ru/price
+ 
+Мы хотим, чтобы интернет магазин mdf-m https://kupefurnitur.ru/catalog
+ ru был по-настоящему удобным https://kupefurnitur.ru/contact
+  Расскажите нам о своих впечатлениях о нашей работе, поделитесь своим мнением — вы поможете нам стать лучше! 
+Для оптовых покупателей (юридических лиц: производителей мебели и розничных магазинов) у нас действует гибкая система скидок и предусмотрены специальные предложения https://kupefurnitur.ru/
+  Для сотрудничества и покупки фурнитуры оптом пожалуйста свяжитесь с нами по телефону или отправьте нам письмо на почту с реквизитами и карточкой Вашего предприятия https://kupefurnitur.ru/catalog
+ 
+
+
+------=_NextPart_7b701e8273ce08cd6661b84e2201dc8b--
+

@@ -1,0 +1,60 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 6J8aISe4YmlYGxYAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 10 Jan 2026 13:35:51 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 10 Jan 2026 13:35:51 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.98.2)
+	id 1vefgd-000000065ht-1wrV
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 10 Jan 2026 13:35:51 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vefgd-000000065hn-1rgt@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vefgd-000000065ht-1wrV@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 10 Jan 2026 13:35:51 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TGxveWRMaXAnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Sat, 10 Jan 2026 20:35:51 +0000
+From: =?UTF-8?B?TGxveWRMaXA=?=<deacren@mail.ru>
+Reply-To: =?UTF-8?B?TGxveWRMaXA=?=<deacren@mail.ru>
+Return-Path: deacren@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_fdee9b7bd6ffd5e47671a642235514ff"
+Message-Id: <E1vefgd-000000065hn-1rgt@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_fdee9b7bd6ffd5e47671a642235514ff
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Цена мебели из натурального массива – не последний вопрос, интересующий потенциальных покупателей https://goldsosna.ru/shkaf-navesnoy-so-steklom-gretta-40/
+  Высокое качество оправдывает стоимость, кроме того, наш каталог включает мебель, способную вписаться в любой бюджет https://goldsosna.ru/komod-derevyannyy-barin-1-2-yashchika2-dveri-s-elementami-kovki/
+ 
+Кресла-качалки из массива https://goldsosna.ru/category/kollektsii/randevu/prikhozhaya-randevu/
+  В этом разделе представлены как кресла-качалки из ценных пород деревас золотой патиной, так и более бюджетные модели из массива сосны\лиственницы https://goldsosna.ru/komod-ari-provans-7/
+ 
+Процесс производства https://goldsosna.ru/category/kollektsii/lui/
+ 
+
+Мебель из массива https://goldsosna.ru/shkaf-kombinirovannyy-lui-filipp-ov-27-01/
+ 
+Изготовим все элементы интерьера от мебели до потолка https://goldsosna.ru/tumba-prikrovatnaya-s-2-mya-yashchikami-skandinaviya/
+ 
+
+------=_NextPart_fdee9b7bd6ffd5e47671a642235514ff--
+

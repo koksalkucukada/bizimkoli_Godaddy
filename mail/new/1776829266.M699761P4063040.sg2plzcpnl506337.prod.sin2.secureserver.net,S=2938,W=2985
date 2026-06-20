@@ -1,0 +1,47 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id IKPhKFJD6GlA/z0Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 21 Apr 2026 20:41:06 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 21 Apr 2026 20:41:06 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wFOSY-0000000H3KL-2X3T
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 21 Apr 2026 20:41:06 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wFOSY-0000000H3KD-2SDi@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wFOSY-0000000H3KL-2X3T@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 21 Apr 2026 20:41:06 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Um9iZXJ0dG9mJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Wed, 22 Apr 2026 03:41:06 +0000
+From: =?UTF-8?B?Um9iZXJ0dG9m?=<kirvvv02@gmail.com>
+Reply-To: =?UTF-8?B?Um9iZXJ0dG9m?=<kirvvv02@gmail.com>
+Return-Path: kirvvv02@gmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_f2e8ddc8c093aafcb801943874eca631"
+Message-Id: <E1wFOSY-0000000H3KD-2SDi@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_f2e8ddc8c093aafcb801943874eca631
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Ребята, это реально полный гид! Автор подробно разбирает ключевые изменения в SEO 2026 года: генеративная выдача, нулевой клик (более 60% запросов получают ответ прямо в выдаче), персонализация. Отдельные блоки — про техническую оптимизацию с ужесточёнными Core Web Vitals (LCP ? 1,8 с), про контент-маркетинг и семантику, про ссылочное продвижение и локальное SEO. Есть таблица с метриками и целевыми значениями. Очень структурно: https://wow-eng.ru/polnyj-gid-po-seo-i-internet-marketingu-dlya-prodvizheniya-sajtov-v-2026-godu/
+------=_NextPart_f2e8ddc8c093aafcb801943874eca631--
+

@@ -1,0 +1,59 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 0mDhIUotv2mUniUAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 21 Mar 2026 16:44:10 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 21 Mar 2026 16:44:10 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w45zG-0000000ALMk-1spZ
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 21 Mar 2026 16:44:10 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w45zG-0000000ALMd-1n1J@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w45zG-0000000ALMk-1spZ@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 21 Mar 2026 16:44:10 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?RWR3YXJkdmF3J2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Sat, 21 Mar 2026 23:44:10 +0000
+From: =?UTF-8?B?RWR3YXJkdmF3?=<kina3axjglime@bk.ru>
+Reply-To: =?UTF-8?B?RWR3YXJkdmF3?=<kina3axjglime@bk.ru>
+Return-Path: kina3axjglime@bk.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_c1b8b6d36acecba1e40def997405ead1"
+Message-Id: <E1w45zG-0000000ALMd-1n1J@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_c1b8b6d36acecba1e40def997405ead1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Интерьерная широкоформатная печать https://print-classic.ru/stands
+ 
+Интерьерная печать делает возможным изготовление репродукций картин, фотографий https://print-classic.ru/kalendari
+  Все это пригодно для использования при оформлении помещения в том или ином стиле https://print-classic.ru/safetystickers
+ 
+Помощь в заказе полиграфии https://print-classic.ru/cards
+ 
+Оставить заявку https://print-classic.ru/cards
+ 
+Ламинированная баннерная ткань , менее прочная, чем литая, обычно используется для внутреннего оформления или для разовых акций вне помещений https://print-classic.ru/dostavka-i-oplata
+ 
+РАЗРЕШЕНИЯ ПЕЧАТИ: 
+
+------=_NextPart_c1b8b6d36acecba1e40def997405ead1--
+

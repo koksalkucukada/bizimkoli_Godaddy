@@ -1,0 +1,47 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 6GoPDKed2WnEtRoAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Fri, 10 Apr 2026 18:02:31 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Fri, 10 Apr 2026 18:02:31 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wBMk3-00000007LNm-0SrR
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Fri, 10 Apr 2026 18:02:31 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wBMk3-00000007LNg-0Nfd@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wBMk3-00000007LNm-0SrR@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Fri, 10 Apr 2026 18:02:31 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?S2VubmV0aEdvcCdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Sat, 11 Apr 2026 01:02:30 +0000
+From: =?UTF-8?B?S2VubmV0aEdvcA==?=<kirvvv02@gmail.com>
+Reply-To: =?UTF-8?B?S2VubmV0aEdvcA==?=<kirvvv02@gmail.com>
+Return-Path: kirvvv02@gmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_d7696d83d614cbabbb954ef94960b6bf"
+Message-Id: <E1wBMk3-00000007LNg-0Nfd@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_d7696d83d614cbabbb954ef94960b6bf
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+РЎРѕРІСЂРµРјРµРЅРЅРѕРµ SEO С‚СЂРµР±СѓРµС‚ СЃРёСЃС‚РµРјРЅРѕРіРѕ РїРѕРґС…РѕРґР° вЂ” РѕС‚ СЃР±РѕСЂР° СЃРµРјР°РЅС‚РёРєРё РґРѕ СЋР·Р°Р±РёР»РёС‚Рё. РџРѕРґСЂРѕР±РЅРѕСЃС‚Рё РїРѕ СЃСЃС‹Р»РєРµ: https://drivetvchannel.ru/stati/prodvizhenie-sajtov-iskusstvo-i-nauka-onlajn-uspeha/
+------=_NextPart_d7696d83d614cbabbb954ef94960b6bf--
+

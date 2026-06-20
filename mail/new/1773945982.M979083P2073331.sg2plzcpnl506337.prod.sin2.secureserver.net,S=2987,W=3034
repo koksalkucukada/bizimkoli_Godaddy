@@ -1,0 +1,47 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id yNgvOX5EvGnzoh8Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Thu, 19 Mar 2026 11:46:22 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Thu, 19 Mar 2026 11:46:22 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w3INy-00000008hdM-3XXr
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Thu, 19 Mar 2026 11:46:22 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w3INy-00000008hd7-3QXY@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w3INy-00000008hdM-3XXr@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Thu, 19 Mar 2026 11:46:22 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?RG91Z2xhc1dlZCdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Thu, 19 Mar 2026 18:46:22 +0000
+From: =?UTF-8?B?RG91Z2xhc1dlZA==?=<kirvvv02@gmail.com>
+Reply-To: =?UTF-8?B?RG91Z2xhc1dlZA==?=<kirvvv02@gmail.com>
+Return-Path: kirvvv02@gmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_20923f41bbea47651b98ddc68dab2dcb"
+Message-Id: <E1w3INy-00000008hd7-3QXY@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_20923f41bbea47651b98ddc68dab2dcb
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Пробовал накрутку пару лет назад через дешёвые сервисы — толку не было, только деньги сжёг. Статья помогла понять, почему. Во-первых, сайт тогда был технически не готов (глубоко в выдаче). Во-вторых, использовал дешёвые прокси и сгенерированные отпечатки. Сейчас, почитав этот гайд, вижу системный подход: аудит сайта, правильный сбор семантики, плавный старт. Оставлю ссылку здесь, буду перечитывать перед запуском: https://partnerkin.com/tribuna/blog-vitalivivdenko/nakrutka-pf-v-yandekse-polnoe- . Много практических деталей.
+------=_NextPart_20923f41bbea47651b98ddc68dab2dcb--
+

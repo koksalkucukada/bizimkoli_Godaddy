@@ -1,0 +1,61 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id KK8EM3TzzGkICzoAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 01 Apr 2026 03:29:08 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 01 Apr 2026 03:29:08 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w7sou-0000000Fxsr-2kej
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 01 Apr 2026 03:29:08 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w7sou-0000000Fxsc-2bTy@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w7sou-0000000Fxsr-2kej@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 01 Apr 2026 03:29:08 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRpZXBlJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Wed, 01 Apr 2026 10:29:08 +0000
+From: =?UTF-8?B?TWljaGFlbGRpZXBl?=<yulyagabipo@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRpZXBl?=<yulyagabipo@mail.ru>
+Return-Path: yulyagabipo@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_9ecf84db9e8e857f52cf83afc336d857"
+Message-Id: <E1w7sou-0000000Fxsc-2bTy@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_9ecf84db9e8e857f52cf83afc336d857
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Что такое горячий или холодный туман? 
+В зависимости от типа заражения и используемых средств, дезинфекторы санэпидстанции применяют различные методы: санобработку паром, химическое обеззараживание, ультрафиолетовое облучение и т https://dez-spasatel.ru/dezinsekciya/
+ д https://dez-spasatel.ru/dezinsekciya/osy-i-osinye-gnezda/
+ 
+Уничтожение укрытий и заманивание грызунов https://dez-spasatel.ru/articles/authors/oksana-petrovna-zhitnikova/
+ 
+Работники СЭС изучают и анализируют патогенные организмы прежде, чем определить методы борьбы https://dez-spasatel.ru/dezinsekciya/kleshchi/
+ 
+Подробнее о СЭС СВАО https://dez-spasatel.ru/gerbitsidnaya-obrabotka/
+ 
+В структуру Центра входит 32 подразделений Центрального офиса и 13 филиалов в административных округах города Москвы и на транспорте https://dez-spasatel.ru/dezinfekciya/obrabotka-ot-gribka/
+  Структурные подразделения Центра разделяются на оперативные отделы, подразделения испытательного лабораторного центра и подразделения обеспечения https://dez-spasatel.ru/dezinsekciya/kleshchi/
+  Испытательный лабораторный центр (далее – ИЛЦ), предназначен для проведения всех видов лабораторных и инструментальных исследований и измерений https://dez-spasatel.ru/articles/kleshchi/ukus-kleshcha/
+ 
+
+------=_NextPart_9ecf84db9e8e857f52cf83afc336d857--
+

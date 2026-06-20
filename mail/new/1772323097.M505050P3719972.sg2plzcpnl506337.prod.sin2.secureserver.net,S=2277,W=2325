@@ -1,0 +1,48 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id oJuOHBmBo2kkwzgAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 28 Feb 2026 16:58:17 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 28 Feb 2026 16:58:17 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1vwUCP-0000000Fc0Z-1bKa
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 28 Feb 2026 16:58:17 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vwUCP-0000000Fc0S-1TtA@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vwUCP-0000000Fc0Z-1bKa@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 28 Feb 2026 16:58:17 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?YW1lcmljYW5wYW5jYWtlX20nZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Sat, 28 Feb 2026 23:58:17 +0000
+From: =?UTF-8?B?YW1lcmljYW5wYW5jYWtlX20=?=<gusto@vinochok-dnz17.com.ua>
+Reply-To: =?UTF-8?B?YW1lcmljYW5wYW5jYWtlX20=?=<gusto@vinochok-dnz17.com.ua>
+Return-Path: gusto@vinochok-dnz17.com.ua
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_7cbfe38b636eb8b78230e39fdb975883"
+Message-Id: <E1vwUCP-0000000Fc0S-1TtA@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_7cbfe38b636eb8b78230e39fdb975883
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Dutch Pancake Evenings in Munich by Mr Pancake Munich: https://mrpancakenews.wordpress.com/2022/04/24/dutch-pancakes-evenings/ 
+
+------=_NextPart_7cbfe38b636eb8b78230e39fdb975883--
+

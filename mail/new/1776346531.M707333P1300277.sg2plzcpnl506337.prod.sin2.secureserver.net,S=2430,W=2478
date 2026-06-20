@@ -1,0 +1,48 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id WJYuKaPl4Gk11xMAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Thu, 16 Apr 2026 06:35:31 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Thu, 16 Apr 2026 06:35:31 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wDMsV-00000005SSP-2OwM
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Thu, 16 Apr 2026 06:35:31 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wDMsV-00000005SSI-2J3w@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wDMsV-00000005SSP-2OwM@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Thu, 16 Apr 2026 06:35:31 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?VmlrdG9yTGVkJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Thu, 16 Apr 2026 13:35:31 +0000
+From: =?UTF-8?B?VmlrdG9yTGVk?=<metall-kras24@xrumgo.site>
+Reply-To: =?UTF-8?B?VmlrdG9yTGVk?=<metall-kras24@xrumgo.site>
+Return-Path: metall-kras24@xrumgo.site
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_6ba3cfb5d7c0e81ecabad605436d15b0"
+Message-Id: <E1wDMsV-00000005SSI-2J3w@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_6ba3cfb5d7c0e81ecabad605436d15b0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Металлочерепица с профилем 49 мм в тёмно-зелёном RAL 6005. Объёмный рельеф под натуральную керамику. Оригинально смотрится на фоне деревьев и леса. металлочерепица RAL 3005 Красноярск
+
+------=_NextPart_6ba3cfb5d7c0e81ecabad605436d15b0--
+

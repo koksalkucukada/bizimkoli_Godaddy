@@ -1,0 +1,64 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 4JprAIJx2mn7fC8Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 11 Apr 2026 09:06:26 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 11 Apr 2026 09:06:26 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wBaqn-0000000D49E-3lR0
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 11 Apr 2026 09:06:25 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wBaqn-0000000D499-3eg5@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wBaqn-0000000D49E-3lR0@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 11 Apr 2026 09:06:25 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?QWxiZXJ0aG9pdGUnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Sat, 11 Apr 2026 16:06:25 +0000
+From: =?UTF-8?B?QWxiZXJ0aG9pdGU=?=<annachusuha@mail.ru>
+Reply-To: =?UTF-8?B?QWxiZXJ0aG9pdGU=?=<annachusuha@mail.ru>
+Return-Path: annachusuha@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_2875c60a579aff7131a89dd9be84693a"
+Message-Id: <E1wBaqn-0000000D499-3eg5@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_2875c60a579aff7131a89dd9be84693a
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Спасибо огромное компании, нам очень понравилась поездка https://gastro-tourclub.com/gastronomicheskij-tur-v-marokko
+  Получили интересный опыт и в Шампани и в Бургундии https://gastro-tourclub.com/bronirovat-gastrotur-v-kareliyu
+  Очень хорошая организация, спасибо вам огромное, будем еще ездить с вами https://gastro-tourclub.com/gastronomicheskiy-tur-v-serbiyu
+ 
+Популярные направления для гастрономических туров https://gastro-tourclub.com/bronirovat-gastronomicheskij-tur-v-ispaniyu
+ 
+4 https://gastro-tourclub.com/bronirovat-gastronomicheskij-tur-v-ispaniyu
+ 1 https://gastro-tourclub.com/gastronomicheskiy-tur-v-armeniyu
+  Пользователь может в любой момент изменить (обновить, дополнить) предоставленную им персональную информацию или её часть, а также параметры её конфиденциальности, оставив заявление в адрес администрации сайта следующим способом: 
+Видео отзыв https://gastro-tourclub.com/gastrotur-v-stambul
+ 
+3 https://gastro-tourclub.com/gastronomicheskiy-tur-v-armeniyu
+ 1 https://gastro-tourclub.com/gastrotur-v-vengriyu
+  Предметом настоящего Соглашения является предоставление Пользователю доступа к содержащимся на Сайте материалам и/или оказываемым услугам https://gastro-tourclub.com/bronirovat-gastronomicheskij-tur-v-armeniyu
+ 
+Женя Голубенко https://gastro-tourclub.com/gastronomicheskij-tur-v-kaliningrad
+ 
+
+------=_NextPart_2875c60a579aff7131a89dd9be84693a--
+

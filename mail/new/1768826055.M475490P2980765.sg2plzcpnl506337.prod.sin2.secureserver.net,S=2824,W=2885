@@ -1,0 +1,61 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id ALseHMckbmmdey0Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Mon, 19 Jan 2026 05:34:15 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Mon, 19 Jan 2026 05:34:15 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vhoSV-0000000CX4u-1Wb4
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Mon, 19 Jan 2026 05:34:15 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vhoSV-0000000CX4j-1RRU@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vhoSV-0000000CX4u-1Wb4@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Mon, 19 Jan 2026 05:34:15 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?UGV0ZXJDdWgnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Mon, 19 Jan 2026 12:34:15 +0000
+From: =?UTF-8?B?UGV0ZXJDdWg=?=<fekvphkb@fuhrenmail.com>
+Reply-To: =?UTF-8?B?UGV0ZXJDdWg=?=<fekvphkb@fuhrenmail.com>
+Return-Path: fekvphkb@fuhrenmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_c9fb4a6c41e87ae9f772706f7e483805"
+Message-Id: <E1vhoSV-0000000CX4j-1RRU@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_c9fb4a6c41e87ae9f772706f7e483805
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Кулинарные советы и подбор рецептов, созданные через Mgmarket5 at 
+Mgmarket5 at позволяет удобно структурировать рецепты и находить подходящие блюда по вкусу и времени приготовления. 
+mega2o2nde2gzktxse2fesqpyfeoma72qmvk3fkecip2l3uv3tbn5mad onion  
+Быстрые блюда 
+Идеи для готовки за 10–20 минут. 
+mgmarket6.at  
+Десерты 
+Сладкие рецепты на каждый день. 
+mega2o2nde2gzktxse2fesqpyfeoma72qmvk3fkecip2l3uv3tbn5mad.onion  
+На праздник 
+ 
+ 
+megadmeovbj6ahqw3reuqu5gbg4meixha2js2in3ukymwkwjqqib6tqd.net 
+ 
+mgmarket5 at
+------=_NextPart_c9fb4a6c41e87ae9f772706f7e483805--
+

@@ -1,0 +1,61 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id GNwmKwZ2lmmE3zIAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 18 Feb 2026 19:31:34 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 18 Feb 2026 19:31:34 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vstpG-0000000DzPD-2g9E
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 18 Feb 2026 19:31:34 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vstpG-0000000DzP6-2a8L@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vstpG-0000000DzPD-2g9E@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 18 Feb 2026 19:31:34 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Q3JhaWdyYWYnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Thu, 19 Feb 2026 02:31:34 +0000
+From: =?UTF-8?B?Q3JhaWdyYWY=?=<valerakimuvo@mail.ru>
+Reply-To: =?UTF-8?B?Q3JhaWdyYWY=?=<valerakimuvo@mail.ru>
+Return-Path: valerakimuvo@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_b655ec6c27e20bfe6a492f711a455fbb"
+Message-Id: <E1vstpG-0000000DzP6-2a8L@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_b655ec6c27e20bfe6a492f711a455fbb
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Фабрика Tessarolo https://stosastudio.ru/catalog/kuhni-miami/
+ 
+Страна: Италия Стиль: Арт-Деко https://stosastudio.ru/catalog/kuhni-york/
+ 
+ЛУЧШЕЕ ИЗ ВОЗМОЖНОГО https://stosastudio.ru/pridajte-svoej-kuhne-svezhego-dyhaniya-svetlaya-magiya-temnyh-fasadov/
+ 
+Массовое одобрение получили разумные обоснованные цены на стильные коллекции https://stosastudio.ru/top-10-idej-dlya-malenkoj-kuhni/
+  Повышенное внимание вызвали функциональные стеллажные конструкции и устойчивые к появлению царапин и пятен от горячей посуды столешницы https://stosastudio.ru/ergonomichnye-kuhonnye-resheniya-vysokogo-kachestva-iskusstvo-sozdaniya-udobstva-i-stilya/
+  Приобретая мебель POLIFORM, каждый покупатель получает шанс почувствовать себя дизайнером собственной жизни https://stosastudio.ru/art-deko-na-kuhne-sozdaem-prostranstvo-roskoshi-i-komforta/
+ 
+Фабрика Tessarolo https://stosastudio.ru/goods_category/sovremennye-kuhni-arrex/
+ 
+Фабрика Tessarolo https://stosastudio.ru/category/stati/page/7/
+ 
+
+------=_NextPart_b655ec6c27e20bfe6a492f711a455fbb--
+

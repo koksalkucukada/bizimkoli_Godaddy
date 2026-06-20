@@ -1,0 +1,1496 @@
+AWSTATS DATA FILE 7.7 (build 20180105)
+# If you remove this file, all statistics for date 202112 will be lost/reset.
+# Last config file used to build this data file was /home/l4u55nh5f85p/tmp/awstats/ssl/awstats.bizimkoli.com.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2018                
+POS_TIME 2699                
+POS_VISITOR 23608               
+POS_DAY 46487               
+POS_DOMAIN 3604                
+POS_LOGIN 4509                
+POS_ROBOT 4664                
+POS_WORMS 5992                
+POS_EMAILSENDER 6123                
+POS_EMAILRECEIVER 6266                
+POS_SESSION 47351               
+POS_SIDER 47553               
+POS_FILETYPES 6401                
+POS_DOWNLOADS 6661                
+POS_OS 6728                
+POS_BROWSER 7065                
+POS_SCREENSIZE 10610               
+POS_UNKNOWNREFERER 10684               
+POS_UNKNOWNREFERERBROWSER 11891               
+POS_ORIGIN 12672               
+POS_SEREFERRALS 12816               
+POS_PAGEREFS 13005               
+POS_SEARCHWORDS 13323               
+POS_KEYWORDS 13475               
+POS_MISC 2363                
+POS_ERRORS 13534               
+POS_CLUSTER 4365                
+POS_SIDER_404 13647               
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20220101002155 366 88276 5975456030852
+FirstTime 20211201013703
+LastTime 20211231233223
+LastUpdate 20220101050331 366 0 365 0 0
+TotalVisits 715                 
+TotalUnique 545                 
+MonthHostsKnown 0                   
+MonthHostsUnknown 606                 
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+QuickTimeSupport 0 0 0
+JavaEnabled 0 0 0
+AddToFavourites 0 0 0
+JavascriptDisabled 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+PDFSupport 0 0 0
+TotalMisc 0 0 0
+DirectorSupport 0 0 0
+FlashSupport 0 0 0
+RealPlayerSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 118 239 1344453 265 319 799051
+1 141 261 1659957 264 293 757985
+2 60 106 920941 376 417 1416118
+3 85 162 1288092 344 387 1360987
+4 84 226 2832503 202 241 726981
+5 165 619 4303042 162 185 446885
+6 185 427 3438494 209 256 758159
+7 59 68 577886 183 214 825068
+8 68 133 964366 159 172 554316
+9 45 50 360385 139 414 2565560
+10 64 74 758861 157 190 815993
+11 81 90 737485 277 350 1140900
+12 104 230 1633965 211 325 1267087
+13 74 79 553929 75 103 252271
+14 88 92 674704 130 160 448201
+15 60 78 766226 416 458 1649665
+16 107 157 1117673 323 385 1883626
+17 109 134 1237876 275 310 1234251
+18 71 107 850935 427 487 2052939
+19 63 100 771621 184 222 544514
+20 115 206 1440812 427 475 1543689
+21 75 164 1380210 270 293 877132
+22 69 81 747242 153 196 467970
+23 70 75 691055 259 305 1004278
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 46
+us 564 1210 10050068
+ru 473 766 6756533
+ua 142 156 1535607
+tr 122 674 3637875
+ca 83 103 392368
+gb 73 100 1029548
+de 62 125 996601
+se 59 59 612921
+cn 57 97 490533
+pk 57 57 195207
+kr 54 54 167149
+it 50 50 367701
+nl 43 66 528223
+in 39 39 518406
+fr 32 32 382324
+cl 31 31 323642
+tw 27 27 235594
+gr 16 16 190176
+eu 15 15 134643
+lv 14 14 115401
+by 14 14 117277
+at 12 28 197025
+ro 12 12 101102
+th 10 10 84872
+sa 10 10 84867
+pl 6 6 53266
+vg 6 6 46750
+dk 0 5 74971
+lb 9 9 22948
+au 4 4 39980
+hk 5 5 42353
+id 4 4 10621
+za 5 5 42485
+mu 1 21 280548
+ch 6 22 148303
+cz 8 8 57428
+kz 2 2 46569
+il 2 2 5419
+zz 7 54 657372
+fi 9 25 174590
+sc 5 5 50405
+mt 2 2 5722
+co 1 1 3585
+ie 1 1 2558
+md 2 2 10528
+ba 4 4 30625
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 30
+MJ12bot/ 1406 4977227 20211231124253 137
+bot[\s_+:,\.\;\/\\-] 1214 4512078 20211231232719 123
+baidu 424 3435189 20211223124951 0
+AhrefsBot/ 413 1612894 20211231235403 57
+YandexBot/ 300 1516891 20211231185332 72
+BLEXBot/ 274 1056743 20211226201238 0
+SemrushBot/ 255 939313 20211231200857 11
+(firefox/)([0-9]\.|[0-1][0]\.) 244 382668 20211231233721 0
+Sogou[\x20]web[\x20]spider/ 177 508232 20211231195655 1
+oBot/ 174 636496 20211231233356 13
+crawl 140 815371 20211228161611 1
+MegaIndex\.ru/ 127 494160 20211213204819 1
+Applebot/ 83 321502 20211231161252 21
+bingbot/ 83 681579 20211230234908 58
+robot 79 290424 20211218203129 2
+nbot 70 799575 20211203160537 2
+unknown 44 1056 20211231130819 44
+no_user_agent 40 340531 20211231124624 1
+YandexImages/ 30 420373 20211230181910 0
+360Spider 29 83275 20211231020119 0
+Googlebot/ 22 968 20211231014656 22
+facebookexternalhit/ 16 42915 20211230184036 0
+Mail\.RU_Bot/ 14 16847 20211214202110 7
+DotBot/ 9 116238 20211231150453 0
+SeznamBot/ 6 9331 20211215014936 3
+SurdotlyBot/ 1 2861 20211221210406 0
+yandex 3 2946 20211224113816 0
+DuckDuckGo\-Favicons\-Bot/ 2 3843 20211201221511 0
+FirePHP/ 1 4149 20211220153617 0
+archive\.org_bot 2 11910 20211224015559 1
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 10
+jpg 552 3236912 0 0
+css 232 990404 0 0
+gif 48 32252 0 0
+png 478 604796 0 0
+html 454 1994063 0 0
+jpeg 97 1569910 0 0
+js 391 8480318 0 0
+php 1622 13797808 0 0
+Unknown 83 325728 0 0
+xml 1 20474 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 1
+/robots.txt 0 1 24
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 20
+win7 591 420
+macosx11 16 16
+macosx 389 70
+macosx10 1 1
+win8.1 247 245
+unix 2 1
+linux 297 185
+winlong 1 1
+win2003 1 1
+linuxandroid 42 16
+winxp 18 18
+macosx8 2 2
+winnt 11 11
+win8 64 64
+macosx9 1 1
+win10 2017 992
+win2000 1 1
+linuxubuntu 3 3
+ios_iphone 116 28
+Unknown 139 84
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 161
+chrome51.0.2704.106 1 0
+chrome58.0.2929.73 1 0
+chrome50.0.2656.0 1 0
+chrome42.0.2279.0 1 0
+chrome90.0.4430.85 418 418
+chrome59.0.3052.0 1 0
+chrome68.0.3440.15 1 0
+chrome96.0.4664.110 336 59
+opera53.0.2907.99 5 5
+chrome63.0.3202.458 1 0
+safari14.0 1 1
+safari9.0.2 1 1
+chrome55.0.2883.11 1 0
+chrome73.0.3683.86 21 0
+chrome83.0.4103.61 4 4
+chrome90.0.4430.93 190 190
+firefox53.0 2 2
+chrome69.0.3497.81 2 0
+chrome91.0.4472.77 38 11
+firefox45.0 4 4
+chrome90.0.4430.86 24 24
+chrome81.0.4044.138 13 13
+chrome89.0.4389.128 2 2
+chrome53.0.2785.124 1 0
+chrome46.0.2458.0 1 0
+firefox67.0 1 1
+chrome42.0.2283.0 1 0
+firebird 1 1
+opera11.50 4 4
+chrome55.0.2883.91 1 0
+safari13.1 31 3
+chrome49.0.2623.75 24 12
+opera54.0.2952.64 8 8
+chrome65.0.3325.146 4 4
+chrome92.0.4515.131 1 1
+chrome80.0.3987.0 479 92
+chrome64.0.3272.0 1 0
+chrome46.0.2490.71 2 0
+chrome95.0.4638.69 2 2
+chrome57.0.2987.133 1 1
+chrome54.0.2802.0 1 0
+netscape5.0 2 2
+chrome29.0.1547.41 1 1
+chrome50.0.2661.102 14 14
+firefox52.9 2 2
+chrome32.0.2019.89 1 1
+chrome90.0.4430.72 404 404
+chrome91.0.4472.164 49 2
+chrome77.0.3835.0 8 1
+firefox43.0 6 6
+chrome73.0.3683.90 1 1
+chrome35.0.1916.114 1 0
+chrome85.0.4183.101 27 1
+chrome18.0.1025.11 1 0
+firefox64.0 1 1
+opera32.0.1948.45 4 4
+chrome41.0.2225.0 1 1
+chrome59.0.3071.115 8 4
+firefox90.0 1 1
+chrome51.0.2712.8 1 1
+chrome88.0.4324.190 1 1
+chrome37.0.2048.0 1 0
+chrome68.0.3440.78 1 0
+chrome65.0.3325.230 1 0
+chrome51.0.2700.0 2 2
+chrome91.0.4472.114 118 31
+safari10.0 2 2
+opera11.60 90 15
+firefox92.0 32 3
+chrome67.0.3396.99 12 12
+safari 92 18
+chrome74.0.3694.0 56 2
+chrome63.0.3239.31 1 0
+firefox72.0 1 1
+chrome84.0.4147.105 2 2
+chrome45.0.2454.94 1 1
+safari14.1.2 41 4
+firefox91.0 31 1
+chrome26.0.1410.65 2 2
+chrome66.0.3359.181 4 4
+firefox62.0 1 1
+chrome39.0.2146.0 2 2
+chrome35.0.1916.47 1 1
+chrome92.0.4515.159 130 10
+chrome41.0.2228.0 1 1
+chrome91.0.4472.124 6 6
+chrome96.0.4664.93 46 17
+chrome59.0.3071.86 1 1
+chrome66.0.3359.117 4 4
+firefox88.0 7 7
+firefox30.0 1 0
+chrome68.0.3440.75 6 6
+chrome50.0.2661.57 1 0
+chrome70.0.219.82 1 1
+firefox81.0 13 13
+chrome59.0.3071.16 1 1
+firefox76.0 113 1
+chrome61.0.3163.140 1 0
+chrome77.0.3865.90 6 6
+chrome22.0.1207.1 6 6
+chrome81.0.4044.129 30 2
+chrome65.0.3325.209 2 1
+msie9.0 12 11
+chrome88.0.4324.192 1 1
+msie11.0 2 2
+chrome47.0.2505.0 1 0
+firefox89.0 5 5
+chrome90.0.4427.0 78 51
+firefox94.0 1 1
+chrome41.0.2224.3 1 1
+chrome96.0.4664.45 111 17
+chrome65.0.3325.181 5 5
+chrome68.0.3440.84 16 16
+firefox84.0 5 5
+chrome67.0.3396.62 2 1
+safari11.0 111 97
+chrome90.0.4400.8 32 32
+chrome34.0.1847.131 1 1
+chrome30.0.1599.17 1 0
+mozilla 57 30
+chrome65.0.3325.109 4 3
+opera54.0.2952.51 4 4
+chrome83.0.4103.97 41 41
+chrome66.0.3359.170 2 2
+chrome92.0.4515.107 1 1
+chrome79.0.3945.130 3 3
+chrome65.0.3312.0 1 0
+chrome55.0.2883.87 2 2
+firefox35.0 1 1
+chrome41.0.2227.1 2 2
+chrome69.0.3485.0 1 0
+chrome71.0.3578.98 1 1
+chrome48.0.2531.0 1 1
+chrome65.0.3400.0 2 1
+chrome63.0.3239.108 1 1
+chrome31.0.1650.69 1 1
+chrome67.0.3396.79 4 4
+chrome5.0.375.99 2 2
+chrome74.0.3729.169 7 7
+chrome66.0.3359.139 4 3
+Unknown 86 58
+chrome55.0.2919.83 1 1
+chrome79.0.3945.88 1 1
+edge13 7 7
+chrome60.0.3106.0 2 0
+chrome61.0.3142.0 1 0
+chrome68.0.3409.382 1 0
+chrome6.0.460.0 1 0
+chrome67.0.3396.87 4 4
+msie6.0 9 9
+chrome5.0.307.7 1 0
+chrome95.0.4638.54 68 22
+chrome87.0.4280.88 6 6
+chrome9.0.597.107 1 0
+chrome85.0.4183.121 183 183
+chrome57.0.2740.20 1 1
+chrome78.0.3904.108 4 0
+chrome40.0.2214.93 1 1
+chrome86.0.4240.75 2 2
+chrome75.0.3770.100 10 10
+chrome93.0.4577.0 5 1
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 19
+Expanse_indexes_the_network_perimeters_of_our_customers._If_you_have_any_questions_or_concerns,_please_reach_out_to:_scaninfo@expanseinc.com 20211231073158
+python-requests/2.26.0 20211229230215
+Python/3.6_aiohttp/3.8.1 20211224144932
+python-requests/2.21.0 20211227162248
+facebookexternalhit/1.1_(_http://www.facebook.com/externalhit_uatext.php) 20211230184035
+Mozilla/5.0_(compatible;_Dataprovider.com) 20211203213106
+Mozilla/5.0_(compatible;_Google-Site-Verification/1.0) 20211221145558
+Go_http_package 20211225172458
+panscient.com 20211222003149
+Mozilla/5.0_(compatible;_evc-batch/2.0) 20211231084405
+Mozilla/5.0_(compatible;_CensysInspect/1.1;__https://about.censys.io/) 20211209064856
+Mozilla/5.0 20211208011429
+Go-http-client/1.1 20211231130842
+NetSystemsResearch_studies_the_availability_of_various_services_across_the_internet._Our_website_is_netsystemsresearch.com 20211225014207
+PostmanRuntime/7.26.8 20211209012824
+Mozilla/5.0_Firefox/35.0 20211202175342
+python-requests/2.25.1 20211203010009
+GRequests/0.10 20211230043953
+Mozilla/5.0_(compatible;_NetcraftSurveyAgent/1.0;__info@netcraft.com) 20211206194837
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 12
+Expanse_indexes_the_network_perimeters_of_our_customers._If_you_have_any_questions_or_concerns,_please_reach_out_to:_scaninfo@expanseinc.com 20211231073158
+python-requests/2.26.0 20211229230215
+Python/3.6_aiohttp/3.8.1 20211224144932
+python-requests/2.21.0 20211227162248
+facebookexternalhit/1.1_(_http://www.facebook.com/externalhit_uatext.php) 20211230184035
+Go_http_package 20211225172458
+panscient.com 20211222003149
+Go-http-client/1.1 20211231130842
+NetSystemsResearch_studies_the_availability_of_various_services_across_the_internet._Our_website_is_netsystemsresearch.com 20211225014207
+PostmanRuntime/7.26.8 20211209012824
+GRequests/0.10 20211230043953
+python-requests/2.25.1 20211203010009
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 665 712
+From1 0 0
+From2 10 47
+From3 31 31
+From4 1454 3169
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 3
+yandexcomtr 3 3
+google_com 0 37
+yandexru 7 7
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 6
+http://43.255.154.30 19 19
+http://43.255.154.30:80 8 8
+https://www.blogworld.top 1 1
+https://www.tangblog.top 1 1
+https://www.iblogpress.xyz 1 1
+https://www.klfd.net 1 1
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 3
+404 446 1355569
+302 1020 0
+301 2 472
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 301
+/back/dup-installer/main.installer.php 1 -
+/store/rss/catalog/notifystock 1 -
+/shop 1 -
+/back/installer.php 1 -
+/cift-oluklu-standart-koli/image/garanti.jpg 1 -
+/feed/ 2 -
+/wp-content/themes/airi-child/theme_index.php 1 -
+/old/downloader/index.php 1 -
+/staging/errors/503.php 1 -
+///installer.php 1 -
+/installs.php 1 https://bizimkoli.com/installs.php
+/app/.env 2 -
+/wp/ 1 http://bizimkoli.com/wp/
+/cgi-bin/menu_settings.php 1 -
+/test/downloader/index.php 1 -
+/localhost/.env 2 -
+/xxx.php 1 https://bizimkoli.com/xxx.php
+/new/wp-admin/setup-config.php 1 -
+/catalog/view/javascript/dd_belatedpng_0.0.8a-min.js 1 -
+/store/rss/order/new 1 -
+/Blog/installer-backup.php 1 -
+/misc/drupal.js 2 -
+/old/installer.php 1 -
+/wp-admin 2 -
+/new/ 1 http://bizimkoli.com/new/
+/.git/HEAD 1 -
+/old-index.php 1 -
+/Blog/dup-installer/main.installer.php 1 -
+/dev/index.php/admin/ 1 -
+/staging/index.php/admin/ 1 -
+/new-site/ 1 http://bizimkoli.com/new-site/
+/wp-login.php 21 http://bizimkoli.com/wp-login.php
+/license.txt 1 -
+/context.php 1 https://bizimkoli.com/context.php
+/main/ 1 http://bizimkoli.com/main/
+/conf1g.php 1 https://bizimkoli.com/conf1g.php
+/stag/.env 2 -
+/staging/downloader/index.php 1 -
+/old/rss/order/new 1 -
+/staging/rss/catalog/review 1 -
+/test/ 1 http://bizimkoli.com/test/
+/Blog/installer.php 1 -
+/assets/images/utility.php 1 -
+/config.txt 2 -
+/home/ 1 http://bizimkoli.com/home/
+/catalog/view/theme/journal2/template/extension/module/storepickup/storepickup.twig 2 -
+/js/mage/adminhtml/sales.js 2 -
+/config.php.save 2 -
+/wp-content/uploads/upload_index.php 1 -
+/wp/installer-backup.php 1 -
+/old/dup-installer/main.installer.php 1 -
+/WP/wp-admin/setup-config.php 1 -
+/temp/ 1 http://bizimkoli.com/temp/
+/demo/rss/order/new 1 -
+/test/rss/catalog/review 1 -
+/demo/downloader/index.php 1 -
+/conf.php 1 https://bizimkoli.com/conf.php
+/info.php 2 -
+/core/CHANGELOG.txt 2 -
+/config.php.live 2 -
+/store 1 -
+/new.php 1 https://bizimkoli.com/new.php
+/old-wp/ 1 http://bizimkoli.com/old-wp/
+/405.php 1 https://bizimkoli.com/405.php
+///installer-backup.php 1 -
+/dev/.env 2 -
+/shell/newws.php 2 -
+/locally/.env 2 -
+/wp-includes/wlwmanifest.xml 2 -
+/store/downloader/index.php 1 -
+/dev/rss/catalog/review 1 -
+/mt/mt-xmlrpc.cgi 1 -
+/demo/rss/catalog/notifystock 1 -
+/magento/errors/503.php 1 -
+/site/ 1 http://bizimkoli.com/site/
+/errors.php 1 https://bizimkoli.com/errors.php
+/shop/errors/503.php 1 -
+/wordpress/ 19 -
+/shop/downloader/index.php 1 -
+/Backup/installer.php 1 -
+/dev/errors/503.php 1 -
+/cms/ 1 http://bizimkoli.com/cms/
+/cgi-bin/mt-xmlrpc.cgi 1 -
+/assets/jquery-file-upload/server/php/index.php 1 -
+/js 1 -
+/store/rss/catalog/review 1 -
+/assets/images/accesson.php 1 -
+/demo/rss/catalog/review 1 -
+/config.php.txt 2 -
+///dup-installer/main.installer.php 1 -
+/rss/order/new 1 -
+/demo/wp-admin/setup-config.php 1 -
+/back/installer-backup.php 1 -
+/hello.php 1 https://bizimkoli.com/hello.php
+/sqlbuddy/login.php 1 -
+/Blog/wp-admin/setup-config.php 1 -
+/test/rss/catalog/notifystock 1 -
+/.php.php 1 https://bizimkoli.com/.php.php
+/shop/rss/catalog/notifystock 1 -
+/public/plugins/jquery-file-upload/server/php/index.php 1 -
+/tmp/ 1 http://bizimkoli.com/tmp/
+/production/.env 2 -
+/phpinfo 2 -
+/config.php.bck 2 -
+/public/.env 3 -
+/demo/installer.php 1 -
+/demo/ 1 http://bizimkoli.com/demo/
+/setting.php 1 https://bizimkoli.com/setting.php
+/haz%C4%B1r-oluklu-koli/image/garanti.jpg 1 -
+/test/rss/order/new 1 -
+/v1/ 1 http://bizimkoli.com/v1/
+/phpinfo.php 2 -
+/admin/controller/extension/extension/ 3 binance.com
+/files/ 3 binance.com
+/dev/ 1 http://bizimkoli.com/dev/
+/2020/ 1 http://bizimkoli.com/2020/
+/new/installer-backup.php 1 -
+/admin/controller/extension/module/lpinfos.php 2 -
+/back/wp-admin/setup-config.php 1 -
+///wp-admin/setup-config.php 1 -
+/platform/.env 2 -
+//inc/config.php~ 2 -
+/magento/downloader/index.php 1 -
+/400.php 1 https://bizimkoli.com/400.php
+/cgi/mt/mt-xmlrpc.cgi 1 -
+/install/ 1 http://bizimkoli.com/install/
+/test/.env 2 -
+/shop/installer-backup.php 1 -
+/store/errors/503.php 1 -
+/assets/global/plugins/jquery-file-upload/server/php/index.php 1 -
+/js/prototype/validation.js 2 -
+/Backup/installer-backup.php 1 -
+/backup/ 1 http://bizimkoli.com/backup/
+/.env 8 -
+/INSTALL.txt 2 -
+/wp/dup-installer/main.installer.php 1 -
+/xml.php 1 https://bizimkoli.com/xml.php
+/logs.php 1 https://bizimkoli.com/logs.php
+/misc/druplicon.png 2 -
+/Back/installer-backup.php 1 -
+/WP/installer-backup.php 1 -
+/vendor/.env 1 -
+/cgi-bin/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/bin/sh 4 -
+/new/dup-installer/main.installer.php 1 -
+/shop/index.php/admin/ 1 -
+/config.php.old 2 -
+/2018/ 1 http://bizimkoli.com/2018/
+/mt6/mt-xmlrpc.cgi 1 -
+/old/errors/503.php 1 -
+/sqlitemanager/main.php 1 -
+/asset-manifest.json 2 https://bizimkoli.com/
+/_ignition/execute-solution 3 -
+/demo/installer-backup.php 1 -
+/development/.env 2 -
+/app/etc/local.xml 2 -
+/cgi/Resources/List 1 https://bizimkoli.com/cgi/Resources/List
+/js/mage/adminhtml/tools.js 2 -
+/cname.php 1 https://bizimkoli.com/cname.php
+/cache/index3.php 1 -
+/bak.php 1 https://bizimkoli.com/bak.php
+/old/rss/catalog/notifystock 1 -
+/js/varien/js.js 3 -
+/config.php.prod 2 -
+/public/assets/global/plugins/jquery-file-upload/server/php/index.php 1 -
+/api/.env 2 -
+/administrator/index.php 2 -
+/newsleter.php 1 https://bizimkoli.com/newsleter.php
+/static/admin/css/base.css 2 -
+/developer/.env 2 -
+/Back/installer.php 1 -
+/demo/dup-installer/main.installer.php 1 -
+/demo/index.php/admin/ 1 -
+/js/app.js 1 -
+/old-site/ 1 http://bizimkoli.com/old-site/
+/wordpress/wp-admin/setup-config.php 1 -
+/2019/ 1 http://bizimkoli.com/2019/
+/staging/rss/order/new 1 -
+/images/ 3 binance.com
+/new/installer.php 1 -
+/errors/503.php 1 -
+/data.php 1 https://bizimkoli.com/data.php
+/old/ 1 http://bizimkoli.com/old/
+/wp2/ 1 http://bizimkoli.com/wp2/
+/magento/rss/order/new 1 -
+/core/.env 2 -
+/config.php~ 2 -
+/bak/ 1 http://bizimkoli.com/bak/
+/ads.txt 10 http://bizimkoli.com/ads.txt
+/dup-installer/main.installer.php 1 -
+/shop/rss/catalog/review 1 -
+/downloader 1 -
+/.aws/credentials 2 -
+/cgi-bin/mt/mt-xmlrpc.cgi 1 -
+/sites/default/files/ 3 binance.com
+/staging/.env 2 -
+/wordpress/installer.php 1 -
+/humans.txt 6 http://bizimkoli.com/humans.txt
+/config.php.bak 2 -
+/radio.php 2 -
+/test/errors/503.php 1 -
+/b.php 1 https://bizimkoli.com/b.php
+/old/wp-admin/setup-config.php 1 -
+/prod/.env 2 -
+/js/lib/flex.js 2 -
+/backup/dup-installer/main.installer.php 1 -
+/_profiler/phpinfo 2 -
+/wp/installer.php 1 -
+/shop/installer.php 1 -
+/Back/wp-admin/setup-config.php 1 -
+/demo/server/php/index.php 2 -
+/blog/ 1 http://bizimkoli.com/blog/
+/s_e.php 1 -
+/index.php 1 -
+/staging/rss/catalog/notifystock 1 -
+/web/ 1 http://bizimkoli.com/web/
+/.well-known/acme-challenge/menu_settings.php 1 -
+/wordpress/installer-backup.php 1 -
+/Backup/dup-installer/main.installer.php 1 -
+/public/assets/plugins/jquery-file-upload/server/php/index.php 1 -
+/index3.php 1 -
+/googled8dbbb4627e15fbc.html 1 -
+/blog/installer.php 1 -
+/cift-oluklu-kraft-koli/image/garanti.jpg 1 -
+/magmi/conf/magmi.ini 1 -
+/1639597672425083185 1 -
+/dev/downloader/index.php 1 -
+/general.php 1 https://bizimkoli.com/general.php
+/WP/dup-installer/main.installer.php 1 -
+/blog/dup-installer/main.installer.php 1 -
+/admin/view/stylesheet/accesson.php 1 -
+/blog/installer-backup.php 1 -
+/images/wlw/wp-icon.png 2 -
+/storage/.env 1 -
+/shop/rss/order/new 1 -
+/.env.bak 2 -
+/menus.php 1 https://bizimkoli.com/menus.php
+/uploads/ 3 binance.com
+/news.php 1 https://bizimkoli.com/news.php
+/dump.php 1 https://bizimkoli.com/dump.php
+/wp1/ 1 http://bizimkoli.com/wp1/
+/sites/all/libraries/plupload/examples/upload.php 1 -
+/magento_version 2 -
+/rss/catalog/notifystock 1 -
+/magento/rss/catalog/review 1 -
+/dev/rss/catalog/notifystock 1 -
+/assets/images/s_ne.php 1 -
+/backup/installer-backup.php 1 -
+/assets/plugins/jquery-file-upload/server/php/index.php 1 -
+/Back/dup-installer/main.installer.php 1 -
+/magento/index.php/admin/ 1 -
+/skin/adminhtml/default/default/boxes.css 2 -
+/bk/ 1 http://bizimkoli.com/bk/
+//vendor/phpunit/phpunit/phpunit.xsd 1 -
+/priv.php 1 https://bizimkoli.com/priv.php
+/haz%C3%84%C2%B1r-oluklu-koli 1 -
+/CHANGELOG.txt 2 -
+/wp/wp-admin/setup-config.php 1 -
+/demo/errors/503.php 1 -
+/api.php 1 https://bizimkoli.com/api.php
+/shop/dup-installer/main.installer.php 1 -
+/blog/wp-admin/setup-config.php 1 -
+/cgi-bin/.%2E/%2E%2E/%2E%2E/%2E%2E/%2E%2E/bin/bash 1 -
+/wp-content/ 1 -
+/backup/installer.php 1 -
+/RELEASE_NOTES.txt 2 -
+/old/index.php/admin/ 1 -
+/v2/ 1 http://bizimkoli.com/v2/
+/assets/images/s_e.php 1 -
+/dev/rss/order/new 1 -
+/testing/.env 2 -
+/a/j/volusion.js 2 -
+/WP/installer.php 1 -
+/js/js.js 2 -
+/cgi-bin/config.php 2 -
+/old/installer-backup.php 1 -
+/test/index.php/admin/ 1 -
+/js/mage/cookies.js 2 -
+/footer.php 1 https://bizimkoli.com/footer.php
+/shop/wp-admin/setup-config.php 1 -
+/downloader/index.php 1 -
+/backup/wp-admin/setup-config.php 1 -
+/haz%C4%B1r-oluklu-koli/cift-oluklu-standart-koli/image/garanti.jpg 1 -
+/assets/images/moduless.php 1 -
+/adminx.php 1 https://bizimkoli.com/adminx.php
+/admin/controller/extension/module/lpinfos-oubHWY.php 2 -
+/a.php 1 https://bizimkoli.com/a.php
+/.well-known/ 3 binance.com
+/store/index.php/admin/ 1 -
+/citrix/cgi/Resources/List 1 https://bizimkoli.com/citrix/cgi/Resources/List
+/Backup/wp-admin/setup-config.php 1 -
+/magento/rss/catalog/notifystock 1 -
+/wp-admin/css/ 3 binance.com
+/idotensei.php 1 -
+/1641002478675245392 1 -
+/js/mage/translate_inline.js 2 -
+/assets/images/wp_wrong_datlib.php 1 -
+/js/mage/adminhtml/product.js 2 -
+/rss/catalog/review 1 -
+/public/assets/jquery-file-upload/server/php/index.php 1 -
+/wordpress/dup-installer/main.installer.php 1 -
+/old/rss/catalog/review 1 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 606
+211.244.80.185 54 54 167149 20211208063240
+110.38.214.18 53 53 164615 20211226010133
+65.255.182.223 53 53 164577 20211216200910
+46.148.234.229 30 30 548637 20211231051236
+93.75.49.56 25 25 211847 20211220131537
+92.38.136.69 25 25 212106 20211228060215
+72.255.9.84 22 22 204649 20211226100642
+54.39.29.64 22 22 338251 20211222162046
+45.133.245.201 22 22 376542 20211230194755
+88.240.248.253 20 26 154950 20211228010956
+178.159.37.92 20 20 192336 20211221014132
+3.145.174.136 20 107 1560621 20211231062930
+176.55.227.117 17 91 456892 20211223125539
+46.161.11.6 16 20 186839 20211231233223
+152.44.34.36 15 90 1443240 20211231020159
+94.181.167.55 14 14 109747 20211230180530
+3.101.116.177 14 14 14260 20211203150237
+72.79.44.121 14 14 41544 20211222003149
+176.8.143.190 12 12 102934 20211224045715
+185.51.247.130 12 12 219468 20211226164010
+176.31.115.13 12 12 106636 20211228102123
+20.79.224.125 11 11 148234 20211202122033
+88.240.248.203 11 12 32453 20211207005912
+5.167.100.203 11 11 148255 20211230034020
+193.29.107.243 10 10 84963 20211211073631
+35.86.166.191 1 1 2861 20211207171243
+46.166.182.115 3 3 18710 20211222044100
+49.49.222.97 5 5 42386 20211203134953
+123.125.109.105 0 8 49560 
+3.239.183.5 5 5 14008 20211214014230
+103.250.157.43 1 1 11886 20211221214742
+124.206.180.139 1 1 11886 20211202175342
+34.218.236.194 1 1 2861 20211211160135
+20.119.48.19 1 1 2861 20211201031009
+54.244.211.25 1 2 3843 20211206164612
+66.102.9.233 4 4 11444 20211229220342
+198.27.103.177 7 7 18630 20211231001757
+34.77.162.15 1 1 11886 20211231073158
+47.254.174.1 0 1 3355 
+188.126.79.27 2 2 23772 20211215040756
+109.201.34.178 2 2 46569 20211229223913
+79.173.90.198 7 7 58625 20211215131325
+149.56.160.142 1 28 228936 20211203213104
+66.102.9.237 4 4 11444 20211220174342
+78.153.199.16 1 1 2558 20211213162604
+92.118.160.61 3 3 35658 20211225172458
+185.104.120.30 2 2 19986 20211218022424
+94.124.78.180 10 10 84853 20211230003902
+145.255.11.60 1 31 168857 20211223081019
+121.5.109.55 1 1 2861 20211201231805
+188.127.241.179 4 4 39980 20211223152225
+110.39.190.6 4 4 30592 20211231161131
+188.126.73.202 4 4 47544 20211218215220
+45.5.67.82 7 7 23874 20211209225607
+66.249.87.25 1 1 53 20211221145558
+172.241.170.27 5 6 18814 20211209200400
+199.249.230.109 4 20 132117 20211215052032
+78.129.237.30 5 5 7004 20211231190127
+95.105.65.146 6 6 80782 20211221022723
+85.104.52.70 2 3 6704 20211215010608
+91.241.19.243 6 6 17166 20211227145048
+8.209.108.34 0 1 23594 
+192.200.17.47 1 1 2861 20211209214304
+138.199.59.133 4 4 30343 20211222201721
+161.117.5.252 4 4 39980 20211203105914
+185.220.101.4 7 7 58618 20211228141623
+88.243.150.132 10 56 313979 20211227064730
+52.37.139.53 1 2 3843 20211209163654
+192.42.116.27 4 20 132102 20211208053153
+195.246.120.142 2 2 23772 20211224024126
+191.101.31.20 10 10 149778 20211230050451
+141.8.11.75 2 2 5722 20211206065305
+178.159.37.25 2 2 23772 20211227215812
+3.101.25.154 2 9 117397 20211203150222
+34.216.71.52 1 2 3843 20211201160801
+172.12.204.62 4 4 10753 20211218135655
+111.240.201.106 10 10 84682 20211218140347
+66.94.126.76 1 1 2861 20211206221245
+78.138.99.183 7 7 58738 20211209133012
+91.241.19.182 4 4 47544 20211224020950
+188.126.79.29 4 4 47544 20211223012213
+66.249.93.237 1 1 2861 20211215084849
+178.159.42.246 6 6 109696 20211208002345
+88.243.195.16 4 4 11444 20211221031248
+195.181.171.244 0 5 74971 
+35.87.105.86 1 1 2861 20211202161232
+178.67.144.168 5 5 42447 20211223221540
+46.183.220.229 10 10 84774 20211211170613
+34.77.162.0 1 1 11886 20211221183211
+46.191.225.24 6 6 50507 20211230225924
+23.227.141.5 2 22 86270 20211229001804
+80.85.140.134 5 5 42415 20211231171315
+31.223.84.75 1 29 229918 20211228010443
+167.99.127.252 1 1 2861 20211217122133
+13.127.103.4 1 1 11886 20211212234820
+123.6.49.38 2 2 5722 20211225024729
+54.236.110.1 0 1 0 
+89.187.168.162 4 4 30616 20211228140625
+8.209.109.17 0 1 3377 
+46.32.70.78 10 10 173883 20211215063326
+212.115.108.244 2 2 5722 20211208092849
+1.14.17.89 3 3 8583 20211207203048
+49.12.126.16 1 1 2861 20211218234231
+37.120.235.173 4 4 30509 20211216210454
+208.68.5.17 4 4 34246 20211228030747
+54.38.123.225 7 7 58632 20211214052711
+103.241.227.107 3 3 35658 20211216063942
+52.43.250.213 1 1 2861 20211209161622
+3.249.243.193 1 1 2861 20211211100259
+35.81.150.104 1 28 228936 20211204160204
+94.140.114.213 1 1 2465 20211207231859
+8.209.116.105 0 1 23700 
+116.202.100.144 1 1 2861 20211224081634
+23.81.95.217 5 6 21517 20211224184244
+46.104.4.109 1 27 228670 20211229010338
+185.181.60.12 1 1 2861 20211217014215
+54.186.203.222 1 1 2861 20211201160732
+94.181.82.115 1 31 168857 20211221192351
+34.86.35.30 1 1 11886 20211214172909
+178.233.116.55 2 39 258351 20211228054924
+49.7.20.68 0 1 4920 
+194.156.107.35 2 2 19990 20211211020917
+205.185.115.207 4 20 132131 20211215052032
+121.5.219.20 1 1 2861 20211223210324
+54.234.246.2 4 4 10293 20211214013846
+92.118.160.1 2 2 23772 20211224194405
+185.220.101.21 1 1 8104 20211216021924
+123.183.224.174 0 1 4920 
+5.255.100.243 1 1 11886 20211224120837
+62.210.80.33 6 6 109675 20211222083608
+185.77.220.156 5 5 42499 20211203080644
+45.81.226.10 1 1 11886 20211206121423
+94.26.231.85 4 4 34257 20211225093836
+46.246.122.62 1 1 11886 20211217235056
+27.115.124.41 1 8 105511 20211206200231
+88.240.249.114 2 23 10642 20211220014522
+88.243.192.231 2 23 10642 20211201032058
+8.209.111.178 0 1 3590 
+185.170.114.25 4 20 132131 20211215052033
+147.78.141.237 5 5 42385 20211215175905
+94.142.244.16 1 8 109703 20211215052026
+183.253.80.68 1 1 2861 20211214231614
+88.245.197.253 4 4 11444 20211217030158
+23.183.82.222 4 20 132128 20211215052032
+93.158.91.232 1 1 2861 20211208201446
+188.130.211.41 1 1 2861 20211230093259
+8.209.117.244 0 1 3359 
+104.237.245.75 1 1 2861 20211220001713
+158.69.69.137 1 1 2558 20211208011432
+34.212.172.246 1 1 2861 20211208161427
+107.189.30.23 7 7 58542 20211204115812
+138.199.36.137 4 4 47544 20211205144304
+159.223.114.185 1 1 5929 20211223181128
+185.220.100.251 4 20 132149 20211215052026
+91.227.182.217 7 7 58541 20211230001415
+107.189.10.63 2 16 122607 20211215052021
+154.13.1.173 5 5 42451 20211213065736
+1.192.195.8 4 11 114094 20211231050644
+185.247.21.167 4 4 34353 20211204163549
+54.212.132.74 1 1 2861 20211211160135
+92.118.160.5 1 1 11886 20211217222419
+34.76.248.89 1 1 2861 20211227162248
+94.124.78.248 5 5 42447 20211230133822
+188.126.73.208 4 4 47544 20211210122352
+104.244.74.97 3 3 24312 20211228030753
+66.249.93.99 0 1 982 
+156.146.50.68 4 4 30466 20211208115149
+92.118.160.41 2 2 23772 20211225014207
+90.188.255.142 6 6 113459 20211214105141
+194.60.69.218 7 7 58597 20211223045735
+195.246.120.169 2 2 23772 20211218093212
+91.107.87.78 2 2 23772 20211203015718
+104.244.72.168 5 5 42341 20211215191939
+147.182.184.114 1 1 3354 20211223205926
+35.87.151.235 1 2 3843 20211209163755
+45.87.60.40 2 2 5722 20211211125445
+101.32.72.98 2 2 7282 20211229172410
+85.208.186.198 5 5 42436 20211230075146
+51.159.140.206 1 1 2861 20211209012824
+54.184.150.80 1 2 3843 20211210162139
+94.103.81.70 9 9 74872 20211225203420
+192.160.102.170 4 20 132132 20211215052038
+54.39.219.112 7 7 18610 20211222091009
+195.246.120.162 2 2 23772 20211228142755
+59.175.144.15 1 1 2861 20211217174950
+52.18.192.68 1 1 2861 20211213073552
+64.120.109.35 1 1 2861 20211209142536
+192.42.116.24 9 9 78724 20211216094216
+34.221.214.244 1 1 2861 20211209161853
+104.244.210.132 0 10 193814 
+121.4.181.178 2 2 5722 20211222071735
+23.81.95.197 5 6 21517 20211217182030
+199.249.230.173 4 20 132121 20211215052028
+84.17.52.45 4 4 30647 20211224134831
+188.122.82.146 5 5 42409 20211206082852
+185.180.143.74 1 1 2861 20211209100739
+3.8.97.55 1 1 0 20211208194707
+217.114.148.111 10 10 140100 20211229230136
+93.158.91.209 1 1 2861 20211227200250
+158.255.154.234 2 2 23772 20211220041026
+146.70.8.3 4 4 30416 20211213035521
+91.199.149.239 4 4 47544 20211218091534
+52.30.219.41 1 1 2861 20211204172552
+1.169.67.149 5 5 42426 20211230222706
+45.5.65.44 1 1 2861 20211209214304
+79.180.100.139 2 2 5419 20211214065236
+95.37.50.96 4 4 93762 20211231115010
+104.244.73.169 4 20 132123 20211215052035
+2.92.197.125 5 5 42542 20211201145757
+77.74.177.119 1 1 2861 20211220151430
+8.209.74.192 0 1 3305 
+85.26.186.202 4 4 34134 20211219045950
+178.159.37.24 2 2 23772 20211228075537
+49.7.21.78 0 4 3840 
+217.79.179.7 2 2 23772 20211216021900
+34.220.243.210 1 2 3843 20211203161043
+110.89.7.8 1 1 2861 20211226141655
+178.17.174.14 2 2 10528 20211201064347
+209.97.157.246 1 1 11886 20211206194837
+1.202.249.94 2 2 5722 20211227063420
+34.221.231.201 1 1 2861 20211202161247
+59.175.144.19 2 2 5722 20211230043953
+176.33.102.167 3 31 234851 20211222081410
+3.250.79.203 1 1 2861 20211213083256
+66.102.9.235 2 2 5723 20211231231252
+23.81.81.161 1 2 3843 20211223171934
+79.173.83.153 5 5 42406 20211222001830
+94.124.78.237 10 10 84866 20211230133822
+185.165.171.175 4 20 132118 20211215052036
+89.38.97.125 6 6 46750 20211210110406
+194.247.22.2 5 5 42430 20211202195143
+163.172.52.166 4 4 47544 20211221075122
+194.32.122.71 7 7 58587 20211215064048
+194.226.124.145 2 2 19990 20211211020915
+185.217.199.5 2 2 4608 20211215061850
+1.192.192.6 1 1 2861 20211225031948
+104.131.98.111 1 1 11886 20211206182832
+178.165.34.162 7 7 58377 20211211235814
+185.2.28.82 4 4 47544 20211203064031
+34.242.215.60 1 1 2861 20211211185213
+185.209.31.169 8 8 133455 20211230212241
+8.209.106.253 0 2 6702 
+45.61.187.222 4 20 132170 20211215052041
+35.88.242.192 1 2 3843 20211209163536
+37.229.244.199 6 6 58055 20211225103848
+46.41.149.77 1 1 11886 20211209204851
+191.96.168.159 5 5 42319 20211218172225
+107.189.14.165 1 1 11886 20211215172038
+52.211.171.28 1 1 2861 20211212195814
+218.23.106.132 3 3 22476 20211222161525
+34.77.162.2 1 1 11886 20211227200925
+46.188.78.72 2 2 23772 20211226065532
+138.199.56.246 4 4 30519 20211209174317
+185.220.101.3 5 5 34730 20211215193502
+102.182.202.141 4 4 10621 20211231121830
+192.154.254.136 0 2 33564 
+154.38.255.254 5 5 42467 20211211093247
+109.239.58.107 2 2 5722 20211212101605
+54.188.52.212 1 1 2861 20211209162245
+165.231.5.4 2 2 23772 20211206201624
+196.196.203.102 2 2 23772 20211202151731
+45.82.69.96 5 5 42317 20211216162616
+8.211.4.82 0 1 3361 
+88.243.194.227 1 7 100591 20211202030818
+195.246.120.150 2 2 23772 20211214105345
+163.172.31.249 7 7 121563 20211204043255
+8.209.119.165 0 1 3327 
+218.102.150.223 5 5 42353 20211226013557
+138.117.84.134 1 1 3585 20211231054533
+192.71.3.26 1 1 2861 20211224101234
+188.72.101.174 3 3 7516 20211219135245
+37.115.112.150 5 5 42271 20211213103303
+8.209.108.86 0 1 4046 
+111.240.183.213 5 5 42273 20211208071248
+89.109.35.231 7 7 53700 20211220221815
+195.246.120.175 4 4 47544 20211223183332
+44.232.152.44 1 1 2861 20211226101413
+34.86.35.16 1 1 11886 20211209204125
+84.51.220.33 6 6 109697 20211230164156
+46.183.220.238 4 4 30627 20211207072648
+23.81.95.224 1 2 3843 20211230174236
+216.107.129.107 7 7 18703 20211228054836
+8.209.105.153 0 1 13696 
+85.143.106.77 6 6 46854 20211209210433
+34.210.80.221 1 2 3843 20211208162438
+192.169.139.161 3 3 35658 20211204185040
+188.126.79.18 2 2 23772 20211206091356
+8.209.107.160 0 1 3369 
+91.223.89.107 2 2 23772 20211222080117
+94.231.145.22 5 5 42451 20211220010538
+1.169.80.181 2 2 23772 20211201165442
+178.214.247.254 5 5 42515 20211215054522
+34.96.130.9 1 1 11886 20211202162122
+64.71.131.244 7 7 83202 20211231084405
+45.138.101.253 5 5 42416 20211214105307
+8.209.114.27 0 1 22656 
+109.70.100.23 4 20 132169 20211215052028
+35.87.217.102 1 2 3843 20211203161043
+34.220.211.15 1 2 3843 20211211160156
+23.227.140.182 2 4 12412 20211229001822
+172.241.161.254 1 2 3843 20211202185103
+171.109.216.84 0 1 982 
+154.51.131.142 3 3 8583 20211225100809
+178.129.226.238 10 10 84659 20211229112854
+54.200.37.148 2 2 5722 20211203161011
+157.55.39.107 0 1 52981 
+54.246.168.216 1 1 2861 20211211145853
+3.249.75.192 1 1 2861 20211212065556
+212.192.246.95 7 7 58551 20211202162350
+34.77.162.7 2 2 23772 20211224184711
+195.46.190.111 5 5 42376 20211214104500
+8.209.117.28 0 1 3311 
+8.209.70.210 0 1 2762 
+5.188.62.140 4 4 8282 20211225045831
+104.237.245.210 1 1 2861 20211209225535
+109.248.148.246 4 4 30501 20211210061653
+172.121.216.172 1 1 2861 20211220001713
+46.72.69.103 1 31 168857 20211226204448
+8.211.1.64 0 1 4040 
+88.243.193.193 7 29 25929 20211231005822
+213.61.215.54 4 20 132133 20211215052032
+51.91.7.5 1 1 2861 20211206160833
+38.132.112.102 0 2 53449 
+196.245.164.123 1 1 2861 20211206051142
+52.49.113.166 1 1 2861 20211212154106
+92.118.160.9 2 2 23772 20211212200104
+88.201.141.106 5 5 42488 20211203090319
+62.210.111.16 2 2 19986 20211224082050
+217.173.2.106 2 2 5722 20211203133018
+8.209.65.106 0 1 3328 
+185.27.99.124 1 1 2861 20211216122035
+178.34.163.148 4 4 30553 20211206082918
+185.220.101.18 2 18 124803 20211203172022
+154.16.168.189 1 4 9480 20211212042307
+84.17.46.223 6 6 15743 20211204142903
+45.41.15.32 5 6 21517 20211231130821
+8.209.73.97 0 2 6740 
+111.240.225.111 5 5 42441 20211211132042
+54.247.11.124 1 1 2861 20211212033446
+128.14.209.226 1 1 2861 20211225102749
+95.55.174.112 4 4 39980 20211212150015
+54.200.203.32 1 1 2861 20211201160735
+168.91.71.198 1 2 3843 20211209155304
+185.180.143.16 1 1 2861 20211221015908
+34.77.162.9 1 1 11886 20211210002019
+109.70.100.32 1 1 6166 20211215052000
+185.180.143.75 1 1 2861 20211216154612
+95.37.106.44 4 4 93766 20211222173311
+34.220.195.15 1 1 2861 20211205161854
+192.154.255.55 0 17 264803 
+23.29.115.184 1 1 2861 20211202120611
+92.118.160.37 3 3 35658 20211217161444
+216.107.129.124 7 7 18633 20211220075600
+47.254.179.145 0 1 3356 
+152.32.134.156 2 2 5722 20211201111914
+191.101.207.136 5 5 42310 20211231122239
+107.181.178.110 7 7 18320 20211216011720
+3.250.130.86 1 1 2861 20211210141635
+54.152.239.16 1 1 5929 20211214012719
+89.163.252.30 4 20 132127 20211215052032
+23.229.113.138 1 1 2861 20211205170815
+8.209.114.101 0 1 3321 
+178.184.5.155 7 7 111668 20211222235527
+194.233.87.214 5 5 42360 20211215182654
+172.121.209.196 2 2 5722 20211220003303
+5.153.180.30 1 1 2861 20211223232240
+178.141.148.105 1 31 168857 20211216211748
+176.9.32.157 1 1 2861 20211229230215
+107.181.180.168 7 7 58587 20211201121858
+185.27.99.145 1 1 2861 20211204030548
+5.59.133.26 4 4 26812 20211214052927
+193.32.249.138 5 5 42453 20211225225346
+44.234.85.104 1 1 2861 20211221004850
+34.86.35.14 1 1 11886 20211217000213
+173.252.111.6 0 1 24 
+35.167.5.135 1 2 3843 20211208162312
+85.104.55.114 2 2 5722 20211208031325
+62.113.118.20 6 6 71316 20211218035511
+51.195.107.236 1 1 8104 20211207231851
+92.44.54.21 4 42 266821 20211220025344
+138.199.36.191 2 2 23772 20211204184007
+23.154.177.7 3 3 18753 20211216021908
+49.234.43.244 2 2 5722 20211218113941
+5.140.233.250 4 4 39980 20211230030711
+34.211.136.204 1 2 3843 20211204164542
+65.21.206.42 1 1 2861 20211221004801
+52.35.12.73 1 1 2861 20211204164511
+78.154.170.2 6 6 50519 20211217042719
+8.211.2.83 0 1 4152 
+93.158.92.233 1 1 2862 20211231203435
+5.165.142.43 7 7 58623 20211225081638
+91.213.35.156 2 2 19990 20211227112325
+176.91.145.34 3 31 234927 20211224051747
+54.71.26.68 1 1 2861 20211208161348
+46.39.249.178 4 4 34332 20211230194237
+3.249.247.77 1 1 2861 20211211211316
+35.231.203.156 1 5 93436 20211224173139
+35.163.211.46 1 28 228936 20211203030256
+180.163.220.4 0 1 982 
+184.94.240.92 2 2 21426 20211212235043
+23.227.141.157 2 39 258351 20211229001706
+66.102.9.199 0 4 3928 
+199.249.230.142 2 2 16208 20211201064419
+178.233.26.43 6 73 375443 20211201062444
+212.41.9.227 1 1 2861 20211209171039
+145.255.22.50 2 2 23772 20211209232653
+45.142.214.39 4 4 34296 20211224191717
+1.192.192.4 1 1 2861 20211203045511
+42.83.147.34 5 5 14305 20211229215015
+8.209.107.255 0 2 17086 
+176.10.104.240 4 20 132095 20211211201943
+128.199.127.143 1 1 0 20211205150856
+185.117.118.186 2 2 23772 20211223222127
+112.111.170.179 1 1 2861 20211207010814
+35.88.175.226 1 1 2861 20211211160222
+77.75.90.49 9 9 22948 20211212054749
+42.192.184.76 3 3 8583 20211223210334
+107.189.30.22 4 20 132165 20211215052037
+66.102.9.226 1 1 2861 20211212060800
+34.220.168.109 3 32 235319 20211202054648
+34.77.162.8 1 1 11886 20211213152719
+65.21.206.45 1 1 2861 20211230094511
+34.96.130.16 1 1 11886 20211207022247
+185.220.101.49 4 4 26815 20211205141114
+46.33.33.35 7 7 53722 20211222170437
+8.209.67.177 0 1 2410 
+8.209.108.108 0 1 13386 
+185.2.28.94 2 2 23772 20211201224255
+195.176.3.20 2 2 16208 20211217180250
+194.145.221.135 5 5 42294 20211208125023
+104.128.20.144 2 2 5722 20211202054620
+91.121.67.43 5 5 42406 20211224140842
+39.106.98.188 1 1 2861 20211225052538
+8.209.117.106 0 1 4053 
+5.167.107.106 7 7 58648 20211220041921
+5.139.113.9 8 8 79960 20211224223305
+5.100.121.77 1 1 2861 20211212145729
+188.126.79.11 4 4 30384 20211214064536
+64.44.42.195 0 13 198531 
+191.101.132.155 7 7 58686 20211204111629
+178.168.201.244 7 7 58636 20211211173531
+199.36.221.74 5 5 42403 20211202060518
+37.215.139.203 7 7 58641 20211201080956
+45.61.186.61 2 2 23772 20211215193442
+95.79.90.179 1 31 168857 20211230210937
+178.22.51.217 3 3 31872 20211211125703
+94.124.78.222 5 5 42348 20211226210648
+8.211.1.213 0 1 4051 
+54.191.11.103 2 2 5722 20211210162112
+52.80.42.177 8 8 70649 20211203164506
+194.145.221.194 5 5 42522 20211204182347
+91.79.24.121 2 2 23772 20211221150212
+34.221.193.35 1 1 2861 20211209161651
+199.187.211.17 5 5 12814 20211218185204
+52.214.236.90 1 1 2861 20211211091811
+3.18.105.225 2 2 5419 20211208011429
+103.250.166.12 1 1 11886 20211211220621
+5.2.70.223 6 6 50474 20211210032820
+188.163.73.203 2 2 23772 20211216224054
+8.209.117.188 0 1 3358 
+199.10.64.214 0 18 307960 
+199.249.230.119 6 22 139434 20211215052039
+3.137.215.64 1 1 2861 20211221004437
+91.243.100.136 5 5 42425 20211231064100
+104.200.131.230 0 3 4095 
+104.244.75.33 3 3 35658 20211215172054
+123.125.109.63 0 1 967 
+185.99.3.130 4 4 30625 20211209171820
+163.172.51.41 6 6 71316 20211212120733
+123.6.49.6 1 1 2861 20211217194253
+89.109.50.130 4 4 93764 20211225200024
+27.115.124.101 0 2 1964 
+104.247.208.73 6 6 15805 20211203023510
+180.163.220.68 0 1 982 
+198.98.183.149 1 1 2558 20211227001207
+198.98.183.42 4 4 10753 20211226183921
+154.16.171.212 0 17 271068 
+5.25.140.174 4 41 265465 20211219061141
+95.217.122.149 10 10 84734 20211207143800
+178.176.38.177 1 1 3585 20211229172434
+185.220.100.249 1 1 8104 20211207231912
+84.249.59.60 4 20 132182 20211215052032
+62.210.88.24 1 1 2861 20211229073100
+37.113.62.111 8 8 85741 20211212000445
+54.186.47.12 1 2 3843 20211211160251
+185.220.101.2 3 3 31876 20211205141103
+130.162.48.229 0 1 3355 
+34.216.246.121 2 2 5722 20211224144932
+139.198.41.69 9 9 22951 20211221013559
+54.193.76.144 1 1 2861 20211215133812
+65.108.20.35 4 4 39980 20211227144722
+156.146.38.138 6 6 15463 20211214124156
+213.232.122.125 5 5 42497 20211217111829
+160.116.0.172 5 5 42485 20211212113438
+192.99.18.136 6 6 19614 20211220105110
+154.13.1.21 1 1 2861 20211217134235
+34.77.162.31 1 1 11886 20211223142706
+18.188.233.195 1 1 11886 20211204023605
+101.36.117.130 1 1 2861 20211206203348
+8.209.68.120 0 1 13387 
+92.118.160.57 1 1 11886 20211205203752
+37.19.199.225 0 14 228770 
+18.203.251.13 1 1 2861 20211211081802
+147.182.164.49 1 1 2861 20211231055441
+192.40.57.59 3 3 28094 20211224044912
+192.99.110.128 6 6 15713 20211211111017
+185.220.103.8 2 2 23772 20211201064238
+45.5.67.99 1 1 2861 20211209225541
+178.67.185.198 5 5 42372 20211228071255
+88.150.240.220 6 33 237519 20211215124800
+88.248.249.209 4 41 264073 20211231030934
+176.193.239.53 4 4 34373 20211212022005
+95.181.234.11 1 29 229918 20211218183236
+95.173.161.74 1 1 2861 20211203010009
+194.156.95.241 9 9 78625 20211229072135
+104.247.208.172 6 6 15752 20211209115937
+34.86.35.27 1 1 11886 20211221010458
+176.9.8.180 2 33 322372 20211221045000
+195.246.120.172 4 4 47544 20211227183515
+194.32.122.33 4 4 26729 20211224071243
+199.188.237.122 10 10 140132 20211202215349
+66.102.9.192 0 5 4910 
+54.200.137.124 1 2 3843 20211205162108
+84.17.60.8 4 4 30499 20211220222946
+176.31.253.157 6 6 100760 20211224005818
+23.94.145.123 1 1 11886 20211201013703
+34.77.162.20 1 1 11886 20211203163428
+45.61.185.90 2 16 122607 20211215052021
+221.215.223.75 1 1 2861 20211215130541
+74.125.151.64 1 1 2861 20211213155920
+129.211.166.142 1 1 2861 20211226134045
+185.220.101.137 5 5 42383 20211217180245
+54.76.168.172 1 1 2861 20211208025257
+194.190.153.28 5 5 42416 20211212173851
+44.233.198.240 1 1 2861 20211224025159
+185.191.127.231 2 2 23772 20211207231837
+92.118.160.13 2 2 23772 20211219043445
+52.211.177.192 1 1 2861 20211211041940
+101.36.110.226 1 1 2861 20211213130541
+109.70.100.22 7 7 58690 20211218022446
+34.213.1.49 1 2 3843 20211202161355
+35.161.24.161 1 2 3843 20211204164532
+188.126.79.20 2 2 23772 20211208040109
+49.7.21.80 0 6 29520 
+194.156.95.254 7 7 58643 20211216142643
+3.248.181.152 1 1 2861 20211210231628
+172.94.122.2 6 6 109756 20211228203821
+104.244.76.13 4 20 132114 20211215052036
+54.212.93.215 1 1 2861 20211205161856
+66.102.9.195 0 2 1964 
+176.226.234.247 1 31 168857 20211229204543
+54.75.87.252 1 1 2861 20211213051956
+137.226.113.44 5 5 14305 20211229084903
+88.240.170.117 2 3 6704 20211222062308
+155.254.31.183 0 8 107275 
+185.158.115.77 2 2 5722 20211208155110
+128.75.140.206 6 6 109704 20211202150456
+1.192.192.8 1 1 4700 20211218044215
+95.79.231.105 1 18 141593 20211207120155
+54.201.28.255 1 1 2861 20211204164513
+51.159.23.22 8 8 133571 20211224104419
+35.223.39.32 5 6 18128 20211202230345
+107.189.31.195 4 4 34316 20211211013143
+84.239.46.7 6 6 50603 20211202233733
+85.208.187.74 5 5 42431 20211231051737
+172.121.217.211 6 6 19912 20211220003313
+192.99.110.149 6 6 15767 20211207190319
+191.101.31.129 4 4 30549 20211213031151
+34.77.162.3 1 1 11886 20211207202043
+8.209.73.135 0 1 3368 
+47.254.171.159 0 2 16666 
+183.253.80.91 1 1 2861 20211220210557
+137.184.37.185 1 1 2540 20211223184126
+172.241.245.188 1 2 3843 20211217141441
+178.34.150.110 1 1 11886 20211221134356
+157.90.38.9 4 20 132119 20211215052026
+178.184.176.231 4 4 39980 20211227125308
+135.125.137.236 2 18 124803 20211215052013
+8.209.112.186 0 1 3325 
+178.159.37.84 5 5 42443 20211224132538
+137.184.37.173 1 1 2861 20211223172751
+188.126.89.99 4 4 30500 20211207162248
+54.75.33.34 1 1 2861 20211210155050
+54.218.241.167 1 1 2861 20211202161242
+34.220.216.107 1 2 3843 20211205161932
+194.156.116.95 2 2 19990 20211227112328
+185.191.34.215 2 2 0 20211225081022
+49.49.216.55 5 5 42486 20211219201417
+188.72.101.145 3 3 7651 20211211115531
+80.94.27.118 3 3 35658 20211219150047
+45.129.18.46 1 1 0 20211206113512
+91.221.66.52 5 5 42408 20211228001136
+167.94.138.115 2 2 5722 20211209064856
+88.240.250.136 9 36 128399 20211214011533
+192.241.252.20 5 5 42410 20211218080807
+3.15.212.47 1 1 2861 20211209014936
+81.69.191.124 1 1 2861 20211219115106
+34.222.16.150 1 1 2861 20211206164508
+151.80.46.106 4 4 30576 20211211084124
+212.114.110.166 2 2 23772 20211222104500
+149.56.150.123 9 9 130992 20211203213026
+34.96.130.24 1 1 11886 20211230234656
+188.126.73.197 4 4 47544 20211211180311
+198.204.238.212 3 3 8262 20211218171006
+114.119.128.202 1 1 2861 20211202084707
+104.131.57.206 1 1 11886 20211202013706
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 31
+20211201 62 156 975559 23
+20211202 97 136 1336641 27
+20211203 82 167 1244138 25
+20211204 67 105 908364 22
+20211205 27 30 216390 15
+20211206 30 44 400351 20
+20211207 42 78 469860 18
+20211208 103 126 759557 25
+20211209 76 83 443432 34
+20211210 48 76 571529 23
+20211211 101 121 879679 36
+20211212 59 177 2324576 26
+20211213 42 48 378796 22
+20211214 64 70 593664 19
+20211215 161 530 3786102 46
+20211216 104 139 808113 16
+20211217 58 70 582842 24
+20211218 54 92 742864 21
+20211219 28 65 457209 10
+20211220 82 159 1106780 25
+20211221 38 97 695175 21
+20211222 78 113 988205 21
+20211223 56 170 997788 20
+20211224 92 132 1284775 34
+20211225 48 50 505131 20
+20211226 95 132 819706 15
+20211227 42 88 572061 17
+20211228 85 150 1259195 19
+20211229 49 172 1304097 18
+20211230 95 135 1185849 24
+20211231 95 247 2454285 29
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 6
+0s-30s 672
+30s-2mn 33
+2mn-5mn 3
+5mn-15mn 2
+30mn-1h 1
+15mn-30mn 4
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 24
+/index.php 1616 13780796 316 364
+/ 451 1980844 371 310
+/haz%C4%B1r-oluklu-koli 23 109802 7 12
+/hakkimizda_bizimkoli 17 43950 1 4
+/haz%C4%B1r-oluklu-koli/cift-oluklu-kraft-koli 11 46783 0 4
+/haz%C4%B1r-oluklu-koli/cift-oluklu-standart-koli 9 42084 3 2
+/oluklu-koli-ozel-siparis 7 22393 3 2
+/admin/index.php 6 17012 3 5
+/oluklu-koli-olcu302020 3 12078 2 2
+/kargo-takibi-bizimkoli 2 5252 2 1
+/istanbul-indirimli-teslimat 2 6426 0 1
+/oluklu-koli-olcu503020 1 4026 1 1
+/admin/ 1 1280 0 0
+/sitemap.xml 1 20474 0 0
+/oluklu-koli-olcu201510 1 4024 1 1
+/oluklu-koli-olcu704040 1 4024 1 1
+/oluklu-koli-kraftolcu604040 1 4032 1 1
+/haz%E8%B0%8Br-oluklu-koli/cift-oluklu-standart-koli 1 4700 1 1
+/oluklu-koli-olcu301515 1 4026 0 0
+/haz%C4%B1r-oluklu-koli/cift-oluklu-standart-koli/oluklu-koli-olcu151010 1 4045 0 1
+/index.php/admin/ 1 11886 1 1
+/oluklu-koli-olcu403020 1 4029 0 0
+/google265ec73ba7e49406.html 1 53 1 1
+/haz%C4%B1r-oluklu-koli/cift-oluklu-kraft-koli/oluklu-koli-kraftolcu805050 1 4054 0 0
+END_SIDER

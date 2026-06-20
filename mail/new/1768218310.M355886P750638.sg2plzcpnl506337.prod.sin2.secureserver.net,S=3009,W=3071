@@ -1,0 +1,62 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id SOgAFcbeZGkudAsAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Mon, 12 Jan 2026 04:45:10 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Mon, 12 Jan 2026 04:45:10 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.98.2)
+	id 1vfGMA-000000039vn-0deU
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Mon, 12 Jan 2026 04:45:10 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vfGMA-000000039vZ-0WpL@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vfGMA-000000039vn-0deU@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Mon, 12 Jan 2026 04:45:10 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Sm9zaHVhZXRlZGUnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Mon, 12 Jan 2026 11:45:10 +0000
+From: =?UTF-8?B?Sm9zaHVhZXRlZGU=?=<gunlekingovertcon@mail.ru>
+Reply-To: =?UTF-8?B?Sm9zaHVhZXRlZGU=?=<gunlekingovertcon@mail.ru>
+Return-Path: gunlekingovertcon@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_363c0aacff741ddf6b205b0e62497890"
+Message-Id: <E1vfGMA-000000039vZ-0WpL@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_363c0aacff741ddf6b205b0e62497890
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+удобный график работы, отсутствие очередей, индивидуальный подход к каждому посетителю медицинского центра, чуткий и внимательный персонал https://giacintn.ru/service/dermatolog/
+ 
+ул https://giacintn.ru/doctors/trubochkin-aleksej-anatolevich/
+  Митинская, д https://giacintn.ru/service/genikologicheskaja-plazmoterapija/
+  28, корп https://giacintn.ru/service/uzdg-sosudov-nizhnih-konechnostej/
+  3 https://giacintn.ru/service/ustanovka-skob-3to/
+ 
+Бабушкинская https://giacintn.ru/service/anticelljulitnyj-massazh/
+ 
+Крестьянская застава https://giacintn.ru/category/novosti/
+ 
+Профсоюзная https://giacintn.ru/category/stati/
+ 
+Университет https://giacintn.ru/service/konsultacija-psihoterapevta/
+ 
+
+------=_NextPart_363c0aacff741ddf6b205b0e62497890--
+

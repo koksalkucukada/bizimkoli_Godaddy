@@ -1,0 +1,58 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id QrqqE76FZGmNRgMAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sun, 11 Jan 2026 22:25:18 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sun, 11 Jan 2026 22:25:18 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.98.2)
+	id 1vfAQY-00000000tq8-0rRm
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sun, 11 Jan 2026 22:25:18 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vfAQY-00000000tq2-0mud@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vfAQY-00000000tq8-0rRm@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sun, 11 Jan 2026 22:25:18 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?QWxiZXJ0aG9pdGUnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Mon, 12 Jan 2026 05:25:18 +0000
+From: =?UTF-8?B?QWxiZXJ0aG9pdGU=?=<annachusuha@mail.ru>
+Reply-To: =?UTF-8?B?QWxiZXJ0aG9pdGU=?=<annachusuha@mail.ru>
+Return-Path: annachusuha@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_62ac7dd79873867f0bdfec014c46855a"
+Message-Id: <E1vfAQY-00000000tq2-0mud@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_62ac7dd79873867f0bdfec014c46855a
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Хочу поехать https://gastro-tourclub.com/bronirovat-gastronomicheskij-tur-v-armeniyu
+ 
+Туры в Грецию https://gastro-tourclub.com/bronirovat-gastrotur-v-kareliyu
+ 
+Экскурсионные туры в Марокко https://gastro-tourclub.com/about
+ 
+Туры в Бельгию https://gastro-tourclub.com/gastronomicheskij-tur-v-kaliningrad
+ 
+2490 € 
+Политика конфиденциальности https://gastro-tourclub.com/gastronomicheskij-tur-v-meksiku
+ 
+
+------=_NextPart_62ac7dd79873867f0bdfec014c46855a--
+

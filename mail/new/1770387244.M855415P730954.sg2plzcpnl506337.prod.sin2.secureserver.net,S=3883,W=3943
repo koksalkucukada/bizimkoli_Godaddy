@@ -1,0 +1,60 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 9in0MCz3hWlKJwsAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Fri, 06 Feb 2026 07:14:04 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Fri, 06 Feb 2026 07:14:04 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1voMay-0000000349L-2sYi
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Fri, 06 Feb 2026 07:14:04 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1voMay-0000000349C-2kQd@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1voMay-0000000349L-2sYi@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Fri, 06 Feb 2026 07:14:04 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRhTCdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Fri, 06 Feb 2026 14:14:04 +0000
+From: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Return-Path: natulya.fedosova.96@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_1b9b0e66c76d1722ed99a85836a081d3"
+Message-Id: <E1voMay-0000000349C-2kQd@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_1b9b0e66c76d1722ed99a85836a081d3
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Прекрасные ребята: обязательные, дружелюбные, идут на встречу! Еда вкусная и подача очень интересная! Однозначно - "да"! 
+Кейтеринг экономит время на придумывание собственного меню и долгую готовку https://shcherbinins.ru/menu
+  Вам нужно лишь выбрать блюда из каталога и заказать фуршет с доставкой в необходимое место https://shcherbinins.ru/aboutus
+ 
+Уже год работаю с Мосфуршет https://shcherbinins.ru/
+ 
+Выездной кейтеринг в Москве https://shcherbinins.ru/contacts
+ 
+Популярный Канапе сет на 6-10 персон https://shcherbinins.ru/aboutus
+ 
+Кейтеринг – это отрасль, связанная с оказанием услуг по доставке продуктов и напитков и организации процесса питания, который также включает в себя дополнительные услуги, такие как сервировка столов, обслуживание гостей, украшение места проведения мероприятия и многое другое https://shcherbinins.ru/contacts
+  Кейтеринговая компания предоставляет весь спектр услуг как в помещении, так и на открытом воздухе, в любой удаленной точке, где клиент компании захочет провести свое мероприятие https://shcherbinins.ru/contacts
+ 
+
+------=_NextPart_1b9b0e66c76d1722ed99a85836a081d3--
+

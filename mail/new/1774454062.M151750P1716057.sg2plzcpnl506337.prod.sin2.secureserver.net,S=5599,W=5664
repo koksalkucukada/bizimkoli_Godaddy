@@ -1,0 +1,65 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id IAqIBy4FxGlZLxoAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 25 Mar 2026 08:54:22 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 25 Mar 2026 08:54:22 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w5QYo-00000007D0g-01uQ
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 25 Mar 2026 08:54:22 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w5QYn-00000007D0U-44lL@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w5QYo-00000007D0g-01uQ@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 25 Mar 2026 08:54:22 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRpZXBlJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Wed, 25 Mar 2026 15:54:21 +0000
+From: =?UTF-8?B?TWljaGFlbGRpZXBl?=<yulyagabipo@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRpZXBl?=<yulyagabipo@mail.ru>
+Return-Path: yulyagabipo@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_1ed912c2840c82cadb6ff68ab4c119c8"
+Message-Id: <E1w5QYn-00000007D0U-44lL@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_1ed912c2840c82cadb6ff68ab4c119c8
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Санэпидемстанция Москвы и Московской области предлагает профилактические методы по борьбе с инфекционными заболеваниями и дезинфекцию https://dez-spasatel.ru/articles/klopy/kak-effektivno-izbavitsya-ot-klopov-v-matrase/
+  Мы обрабатываем как дачные участки, так и городские пространства, помогая предотвратить распространение вредителей и улучшить условия проживания https://dez-spasatel.ru/akaritsidnaya-obrabotka/
+  Наши специалисты проводят исследования в лабораториях, чтобы обеспечить высокий уровень безопасности и контроля качества всех процессов https://dez-spasatel.ru/dezinfekciya/kholodilnye-kamery/
+ 
+На официальном сайте санэпидемстанции Москвы Вы найдете эффективное решение для борьбы с паразитами и вредителями https://dez-spasatel.ru/articles/dezinfektsiya/
+  Всего за сутки мы избавляем Вас от непрошенных гостей, которые донимали Вас годами https://dez-spasatel.ru/articles/dezinfektsiya/kak-izbavitsya-ot-myshej/
+ 
+В настоящее время специалисты Центра владеют всеми методиками лабораторных исследований, измерений, принятыми на территории РФ https://dez-spasatel.ru/articles/tarakany/pomogaet-li-bornaya-kislota-ot-tarakanov/
+  Использование современного высокоточного измерительного оборудования и современных методик позволяет специалистам отдела провести экспертизу и дать гигиеническую оценку самой новой продукции потребительского рынка https://dez-spasatel.ru/dezinsekciya/kleshchi/
+ 
+Сотрудники санэпидемстанции получили узкопрофильные знания о биологии насекомых, а также о методах их истребления https://dez-spasatel.ru/actions/
+  Они также имеют доступ к разрешенным средствам — это позволяет им более эффективно противостоять синантропным насекомым, чем это могут сделать обычные граждане и персонал https://dez-spasatel.ru/dezinfekciya/ventilyatsiya/
+ 
+Почва https://dez-spasatel.ru/akaritsidnaya-obrabotka/
+ 
+Если есть такая необходимость — дезинсекторы применяют химические препараты для обработки помещений и уничтожения насекомых https://dez-spasatel.ru/articles/tarakany/sredstva-ot-tarakanov-kombat-combat-obzor-i-ikh-effektivnost/
+  Они имеют доступ к безопасным средствам, разрешение на которые выдал Роспотребнадзор https://dez-spasatel.ru/actions/skidka-10-pri-rekomendatsii-znakomykh/
+ 
+
+------=_NextPart_1ed912c2840c82cadb6ff68ab4c119c8--
+

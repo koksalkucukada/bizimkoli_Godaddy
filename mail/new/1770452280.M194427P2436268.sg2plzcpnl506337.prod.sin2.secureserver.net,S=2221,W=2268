@@ -1,0 +1,47 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id IGl7Cjj1hmmsLCUAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 07 Feb 2026 01:18:00 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 07 Feb 2026 01:18:00 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vodVw-0000000ADvV-0Cgr
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 07 Feb 2026 01:18:00 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vodVw-0000000ADvO-046g@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vodVw-0000000ADvV-0Cgr@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 07 Feb 2026 01:18:00 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?V2lsbGlhbXN0eW1uJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Sat, 07 Feb 2026 08:17:59 +0000
+From: =?UTF-8?B?V2lsbGlhbXN0eW1u?=<jacksrenome@gmx.com>
+Reply-To: =?UTF-8?B?V2lsbGlhbXN0eW1u?=<jacksrenome@gmx.com>
+Return-Path: jacksrenome@gmx.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_0f07d44f9899e070d4b1f6d26f4fda2a"
+Message-Id: <E1vodVw-0000000ADvO-046g@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_0f07d44f9899e070d4b1f6d26f4fda2a
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Vertyowdiwjodko kofkosfjwgojfsjf oijwfwsfjowehgewjiofwj jewfkwkfdoeguhrfkadwknfew ijedkaoaswnfeugjfkadcajsfn bizimkoli.com
+------=_NextPart_0f07d44f9899e070d4b1f6d26f4fda2a--
+

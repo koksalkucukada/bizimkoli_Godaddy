@@ -1,0 +1,47 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id Bg7/EyxXkWn7TjIAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 14 Feb 2026 22:18:36 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 14 Feb 2026 22:18:36 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vrUWi-0000000DphT-0tBW
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 14 Feb 2026 22:18:36 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vrUWi-0000000DphN-0mmN@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vrUWi-0000000DphT-0tBW@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 14 Feb 2026 22:18:36 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?SmVycnlHYXInZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Sun, 15 Feb 2026 05:18:36 +0000
+From: =?UTF-8?B?SmVycnlHYXI=?=<alek.spro.f.fil.es.@gmail.com>
+Reply-To: =?UTF-8?B?SmVycnlHYXI=?=<alek.spro.f.fil.es.@gmail.com>
+Return-Path: alek.spro.f.fil.es.@gmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_c66462bae6285501682b2873645d6d5e"
+Message-Id: <E1vrUWi-0000000DphN-0mmN@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_c66462bae6285501682b2873645d6d5e
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+https://checksite.com
+------=_NextPart_c66462bae6285501682b2873645d6d5e--
+

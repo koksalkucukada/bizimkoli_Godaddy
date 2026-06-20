@@ -1,0 +1,57 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id yJsTLnR6yWkHvicAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sun, 29 Mar 2026 12:16:04 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sun, 29 Mar 2026 12:16:04 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w6vcC-0000000AwKA-2d8N
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sun, 29 Mar 2026 12:16:04 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w6vcC-0000000AwK1-2Wba@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w6vcC-0000000AwKA-2d8N@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sun, 29 Mar 2026 12:16:04 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWFya3VzZ29uJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Sun, 29 Mar 2026 19:16:04 +0000
+From: =?UTF-8?B?TWFya3VzZ29u?=<profconbu_64@mail.ru>
+Reply-To: =?UTF-8?B?TWFya3VzZ29u?=<profconbu_64@mail.ru>
+Return-Path: profconbu_64@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_267b6a1f6db0decc1b958a248a695eae"
+Message-Id: <E1w6vcC-0000000AwK1-2Wba@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_267b6a1f6db0decc1b958a248a695eae
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+490 руб./м? - стоимость натяжного потолка, при заказе теневого профиля ПВХ от NEVADO! Акция не суммируется с другими актуальными предложениями https://skyprofi.ru/novosti-i-akcii/page/3/
+ 
+Надежность и стабильность https://skyprofi.ru/natyazhnye-potolki-v-tosno-zakazat-ustanovku-v-spb/
+ 
+Заказать потолок - это просто! 
+Давно хотела глянцевый потолок в гостиной https://skyprofi.ru/potolki-v-rajonax/natyazhnye-potolki-v-moskovskom-rajone/
+  Наконец-то мечта осуществилась https://skyprofi.ru/stati/natyazhnoj-akusticheskij-potolok/
+ 
+Материал - ПВХ Производитель - Китай MSD Углы 4 шт Освещение - парящая подсветка Светодиодная белая лента 17,8 м Монтаж "под ключ" 
+Цена от 7 922 ? 
+
+------=_NextPart_267b6a1f6db0decc1b958a248a695eae--
+

@@ -1,0 +1,132 @@
+.taksitpesin
+	{
+	width:305px;
+	background-color:#C4D1F2;
+	padding:5px;
+	margin:4px;
+	height:16px;
+	float:left;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	}
+.taksitpesin .sol{
+    width:30%;
+    float:left;
+}
+.taksitpesin .sag{
+    width:30%;
+    float:right;
+}
+.taksitvade
+{
+	
+	background-color:#efefef;
+	width:305px;
+	padding:5px;
+	margin:4px;
+	height:16px;
+	float:left;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+}
+.taksitvade .sol{
+     width:30%;
+    float:left;
+}
+.taksitvade .sag{
+     width:30%;
+    float:right;
+}
+
+
+.taksitpesin_odeme
+	{
+	width:450px;
+	background-color:#A9BDED;
+	padding:5px;
+	margin:4px;
+	height:20px;
+	float:left;
+	font-family: Georgia, "Times New Roman", Times, serif;
+	font-size: 16px;
+	}
+.taksitpesin_odeme .sol{
+    width:30%;
+    float:left;
+}
+.taksitpesin_odeme .sag{
+    width:30%;
+    float:right;
+}
+.taksitvade_odeme
+{
+	
+	background-color:#FFCCFF;
+	width:450px;
+	padding:5px;
+	margin:4px;
+	height:20px;
+	float:left;
+	font-family: Georgia, "Times New Roman", Times, serif;
+	font-size: 16px;
+}
+.taksitvade_odeme .sol{
+     width:30%;
+    float:left;
+}
+.taksitvade_odeme .sag{
+     width:30%;
+    float:right;
+}
+
+
+.odeme {
+	font-size: small;
+	color: #333;
+	background-color:#FFCCCC;
+	padding:5px;
+	margin:3px;
+	width:99%;
+		
+}
+.odemebaslik {
+	font-size: small;
+	color: #333;
+	background-color:#ddd;
+	padding:5px;
+	margin:3px;
+	width:95%;
+}
+
+.odemepesin {
+	font-size: small;
+	color: #333;
+	background-color:#A3B8F1;
+	padding:5px;
+	margin:1px;
+	width:95%;
+}
+.odemevade {
+	font-size: small;
+	color: #333;
+	background-color:#ffccff;
+	padding:5px;
+	margin:1px;
+	width:95%;
+}
+
+
+hr
+{
+
+background-color: #ccc;
+border:0px;
+height: 1px;
+}
+
+.buyukinput
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 16px;
+	padding:5px;
+}

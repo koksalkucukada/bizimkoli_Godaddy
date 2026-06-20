@@ -1,0 +1,47 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id EKW/MN5+zGl3rS8Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 31 Mar 2026 19:11:42 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 31 Mar 2026 19:11:42 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w7l3W-0000000D6sv-2x0y
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 31 Mar 2026 19:11:42 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w7l3W-0000000D6sq-2rzj@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w7l3W-0000000D6sv-2x0y@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 31 Mar 2026 19:11:42 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?UmF5bW9uZFJpeCdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Wed, 01 Apr 2026 02:11:42 +0000
+From: =?UTF-8?B?UmF5bW9uZFJpeA==?=<kirvvv02@gmail.com>
+Reply-To: =?UTF-8?B?UmF5bW9uZFJpeA==?=<kirvvv02@gmail.com>
+Return-Path: kirvvv02@gmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_d05ab81f34dcdf849d007798bae34f22"
+Message-Id: <E1w7l3W-0000000D6sq-2rzj@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_d05ab81f34dcdf849d007798bae34f22
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Без понимания ПФ сейчас сложно двигаться в топ. Вот нормальный разбор с примерами и нюансами: https://spark.ru/user/268812/blog/315064/nakrutka-pf-v-yandeks-polnoe-rukovodstvo
+------=_NextPart_d05ab81f34dcdf849d007798bae34f22--
+

@@ -1,0 +1,62 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id Enm6JiDccGmbTAMAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 21 Jan 2026 07:01:04 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 21 Jan 2026 07:01:04 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1viYlc-00000000uFB-2BJD
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 21 Jan 2026 07:01:04 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1viYlc-00000000uF4-25Ib@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1viYlc-00000000uFB-2BJD@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 21 Jan 2026 07:01:04 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?R2VyYWxkRmV0J2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Wed, 21 Jan 2026 14:01:04 +0000
+From: =?UTF-8?B?R2VyYWxkRmV0?=<vitya-kondratev-1969@inbox.ru>
+Reply-To: =?UTF-8?B?R2VyYWxkRmV0?=<vitya-kondratev-1969@inbox.ru>
+Return-Path: vitya-kondratev-1969@inbox.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_aea28ba0b5e8f2e3ac9400220e7a3b73"
+Message-Id: <E1viYlc-00000000uF4-25Ib@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_aea28ba0b5e8f2e3ac9400220e7a3b73
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Выбирайте гостиницы Геленджика рядом с Набережная Геленджика  https://rich-house.su/services/
+  Выбирайте из 843 предложений с фото и отзывами посетителей https://rich-house.su/photos/
+ 
+Посмотреть доступные номера https://rich-house.su/rooms/
+ 
+Дивноморское (117 отелей) 
+1 https://rich-house.su/about/
+ 4 км от центра Геленджик https://rich-house.su/about/
+ 
+улица Прибойная, д https://rich-house.su/booking/
+ 18, Геленджик https://rich-house.su/restaurants/
+ 
+улица Луначарского, д https://rich-house.su/about/
+  180А, Геленджик https://rich-house.su/rooms/
+ 
+
+------=_NextPart_aea28ba0b5e8f2e3ac9400220e7a3b73--
+

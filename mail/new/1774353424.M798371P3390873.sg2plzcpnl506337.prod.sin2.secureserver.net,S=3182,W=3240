@@ -1,0 +1,58 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id QG47LxB8wmmZvTMAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 24 Mar 2026 04:57:04 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 24 Mar 2026 04:57:04 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w50Nc-0000000EENq-2nq0
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 24 Mar 2026 04:57:04 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w50Nc-0000000EENl-2fKC@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w50Nc-0000000EENq-2nq0@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 24 Mar 2026 04:57:04 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRpZXBlJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Tue, 24 Mar 2026 11:57:04 +0000
+From: =?UTF-8?B?TWljaGFlbGRpZXBl?=<yulyagabipo@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRpZXBl?=<yulyagabipo@mail.ru>
+Return-Path: yulyagabipo@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_a1bc6b2282afd011dfd7859184fe1015"
+Message-Id: <E1w50Nc-0000000EENl-2fKC@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_a1bc6b2282afd011dfd7859184fe1015
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Задача СЭС — обеспечить санитарную чистоту: 
+Почва https://dez-spasatel.ru/
+ 
+Западный округ https://dez-spasatel.ru/deratizatsiya-unichtozhenie-gryzunov/myshi/
+ 
+Мы не даем гарантий сроком более 6 месяцев (такое обещают только мошенники), а также в случае обработки только одного помещения в пределах квартиры или дома https://dez-spasatel.ru/articles/kleshchi/ukus-kleshcha/
+ 
+уничтожение тараканов; обработка от клопов; дезинфекция вирусов; фумигация складов; обработка помещения от плесени, грибка, патогенной микрофлоры; уничтожение крыс, мышей и других грызунов https://dez-spasatel.ru/dezinsekciya/mokritsy/
+ 
+Подробнее о СЭС ЮАО https://dez-spasatel.ru/articles/klopy/mify-o-klopakh-i-tarakanakh-pravda-ili-net/
+ 
+
+------=_NextPart_a1bc6b2282afd011dfd7859184fe1015--
+

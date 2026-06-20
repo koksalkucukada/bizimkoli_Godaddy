@@ -1,0 +1,49 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id G5kHAn7R6Wm7+ygAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Thu, 23 Apr 2026 00:59:58 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Thu, 23 Apr 2026 00:59:58 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wFoyb-0000000BGiR-3Top
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Thu, 23 Apr 2026 00:59:57 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wFoyb-0000000BGiM-3Mk2@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wFoyb-0000000BGiR-3Top@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Thu, 23 Apr 2026 00:59:57 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Q2Fyb2x5bnVzYXJwJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Thu, 23 Apr 2026 07:59:57 +0000
+From: =?UTF-8?B?Q2Fyb2x5bnVzYXJw?=<carolynashions@gmail.com>
+Reply-To: =?UTF-8?B?Q2Fyb2x5bnVzYXJw?=<carolynashions@gmail.com>
+Return-Path: carolynashions@gmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_4b6cdb4e51021339e00ba4dbefee49f0"
+Message-Id: <E1wFoyb-0000000BGiM-3Mk2@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_4b6cdb4e51021339e00ba4dbefee49f0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Want the girl you've wanted your whole life? 
+Make her your own and fuck her however you want! 
+Try it right now!
+------=_NextPart_4b6cdb4e51021339e00ba4dbefee49f0--
+

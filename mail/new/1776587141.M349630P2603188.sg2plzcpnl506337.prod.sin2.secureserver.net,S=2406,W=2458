@@ -1,0 +1,52 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id rgyQFIWR5Gm0uCcAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sun, 19 Apr 2026 01:25:41 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sun, 19 Apr 2026 01:25:41 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wENTJ-0000000AvCf-117O
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sun, 19 Apr 2026 01:25:41 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wENTJ-0000000AvCZ-0tK1@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wENTJ-0000000AvCf-117O@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sun, 19 Apr 2026 01:25:41 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Zml4Vm94J2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Sun, 19 Apr 2026 08:25:41 +0000
+From: =?UTF-8?B?Zml4Vm94?=<raregreen@inbox.lv>
+Reply-To: =?UTF-8?B?Zml4Vm94?=<raregreen@inbox.lv>
+Return-Path: raregreen@inbox.lv
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_01395fe14f3cc991fccbffae84719a08"
+Message-Id: <E1wENTJ-0000000AvCZ-0tK1@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_01395fe14f3cc991fccbffae84719a08
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+ 
+Хочу выделить раздел про Как сократить очереди в поликлиниках.  
+ 
+Вот, можете почитать: 
+ 
+https://the-starport.ru/%d0%b1%d0%b5%d0%b7-%d1%80%d1%83%d0%b1%d1%80%d0%b8%d0%ba%d0%b8/ocheredi-v-poliklinike-i-zapis-k-vrachu-kadrovyj-disbalans-i-dostupnost-lekarstv/ 
+------=_NextPart_01395fe14f3cc991fccbffae84719a08--
+

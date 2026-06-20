@@ -1,0 +1,57 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id LfA+H0dL+Gmupi0Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Mon, 04 May 2026 00:31:19 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Mon, 04 May 2026 00:31:19 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wJnlv-0000000CYIJ-1QR8
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Mon, 04 May 2026 00:31:19 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wJnlv-0000000CYIB-1KP6@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wJnlv-0000000CYIJ-1QR8@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Mon, 04 May 2026 00:31:19 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?R2VvcmdlTGlwJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Mon, 04 May 2026 07:31:19 +0000
+From: =?UTF-8?B?R2VvcmdlTGlw?=<vladimirliciko@mail.ru>
+Reply-To: =?UTF-8?B?R2VvcmdlTGlw?=<vladimirliciko@mail.ru>
+Return-Path: vladimirliciko@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_d7e210f1594f9e3141137f5031cd3d3a"
+Message-Id: <E1wJnlv-0000000CYIB-1KP6@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_d7e210f1594f9e3141137f5031cd3d3a
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+
+Логотип в виде лебедя так же был разработан Кармен Видаль и на данный момент является одним из самых ценных наследий бренда https://www.germainedecapuccini.ru.com/collection/vse-tovary-brenda/product/emulsiya-solntsezaschitnaya-antivozrastnaya-dlya-litsa-spf-50-s-tonom-timexpert-sun
+  Лебедь с плавными очертаниями символизирует то, что Germaine de Capuccini дарит женщинам, — элегантность, красоту, спокойствие и чистоту https://www.germainedecapuccini.ru.com/collection/all
+ 
+
+Уже более 50 лет компания GERMAINE de CAPUCCINI предлагает салонам красоты великолепное качество своих профессиональных продуктов и средств для домашнего ухода https://www.germainedecapuccini.ru.com/product/nabor-te-radiance-c-emulsiya-pure-c10-2h15-ml-ampuly-emulsiya-dlya-litsa
+  GERMAINE de CAPUCCINI имеет одну из самых передовых в Европе лабораторий, которая занимается исследованиями, разработками и инновациями в косметологии https://www.germainedecapuccini.ru.com/collection/vse-tovary-brenda/product/krem-dlya-normalnoy-i-suhoy-kozhi-timexpert-hyaluronic-rich
+ 
+
+
+
+------=_NextPart_d7e210f1594f9e3141137f5031cd3d3a--
+

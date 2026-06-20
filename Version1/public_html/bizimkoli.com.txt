@@ -1,0 +1,63 @@
+﻿; Domain: bizimkoli.com
+; Exported (y-m-d hh:mm:ss): 2017-12-24 09:09:13
+;
+; This file is intended for use for informational and archival
+; purposes ONLY and MUST be edited before use on a production
+; DNS server.
+;
+; In particular, you must update the SOA record with the correct
+; authoritative name server and contact e-mail address information,
+; and add the correct NS records for the name servers which will
+; be authoritative for this domain.
+;
+; For further information, please consult the BIND documentation
+; located on the following website:
+;
+; http://www.isc.org/
+;
+; And RFC 1035:
+;
+; http://www.ietf.org/rfc/rfc1035.txt
+;
+; Please note that we do NOT offer technical support for any use
+; of this zone data, the BIND name server, or any other third-
+; party DNS software.
+;
+; Use at your own risk.
+
+; SOA Record
+bizimkoli.com.	3600	IN	SOA	ns21.domaincontrol.com.	dns.jomax.net (
+				2016050300
+				28800
+				7200
+				604800
+				3600
+				)
+
+; A Records
+@	600	IN	A	203.124.115.152
+
+; CNAME Records
+mail	3600	IN	CNAME	pop.secureserver.net
+_domainconnect	3600	IN	CNAME	_domainconnect.gd.domaincontrol.com
+www	3600	IN	CNAME	@
+imap	3600	IN	CNAME	imap.secureserver.net
+pop	3600	IN	CNAME	pop.secureserver.net
+webmail	3600	IN	CNAME	webmail.secureserver.net
+e	3600	IN	CNAME	email.secureserver.net
+mobilemail	3600	IN	CNAME	mobilemail-v01.prod.mesa1.secureserver.net
+ftp	3600	IN	CNAME	@
+email	3600	IN	CNAME	email.secureserver.net
+pda	3600	IN	CNAME	mobilemail-v01.prod.mesa1.secureserver.net
+smtp	3600	IN	CNAME	smtp.secureserver.net
+
+; MX Records
+@	3600	IN	MX	0	smtp.secureserver.net
+@	3600	IN	MX	10	mailstore1.secureserver.net
+
+; TXT Records
+@	3600	IN	TXT	"google-site-verification=_Wtce_Kmn8dwBOU0vo4XC0gq9DVlBQzUJcj59aGGirg"
+
+; NS Records
+@	3600	IN	NS	ns22.domaincontrol.com
+@	3600	IN	NS	ns21.domaincontrol.com

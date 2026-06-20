@@ -1,0 +1,53 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id T4cqMhece2n3xhQAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Thu, 29 Jan 2026 10:42:47 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Thu, 29 Jan 2026 10:42:47 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vlW2Z-00000005iDv-2yrO
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Thu, 29 Jan 2026 10:42:47 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vlW2Z-00000005iDq-2tdl@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vlW2Z-00000005iDv-2yrO@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Thu, 29 Jan 2026 10:42:47 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWFkaXNvbkJhZydkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Thu, 29 Jan 2026 17:42:47 +0000
+From: =?UTF-8?B?TWFkaXNvbkJhZw==?=<xroomer1st@gmail.com>
+Reply-To: =?UTF-8?B?TWFkaXNvbkJhZw==?=<xroomer1st@gmail.com>
+Return-Path: xroomer1st@gmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_6c4388d5a3c0cf8da472ceef4430c518"
+Message-Id: <E1vlW2Z-00000005iDq-2tdl@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_6c4388d5a3c0cf8da472ceef4430c518
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+ 
+Здравствуйте! Интересно почитать ваши мнения по TG-рекламе.  
+Кто здесь активно работает с продвижением в TG — поделитесь мыслями о выборе площадок.  
+Выяснил, что самые выгодные размещения — в нишевых каналах с высоким ER, но найти их без инструментов тяжело.  
+Поэтому зашел вот в такой обзор — полезно: https://medium.com/@camimoc986/%D1%80%D0%B0%D1%81%D0%BF%D1%80%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-telegram-%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D1%8B-%D0%BA%D0%B0%D0%BA-%D1%8D%D1%82%D0%BE-%D0%BF%D0%BE%D0%BC%D0%BE%D0%B3%D0%B0%D0%B5%D1%82-%D1%83%D0%BB%D1%83%D1%87%D1%88%D0%B8%D1%82%D1%8C-%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%B2-2026-%D0%B3%D0%BE%D0%B4%D1%83-590adb5cf9ff 
+ 
+Поделитесь опытом: какие каналы и подходы дают хороший результат?
+------=_NextPart_6c4388d5a3c0cf8da472ceef4430c518--
+

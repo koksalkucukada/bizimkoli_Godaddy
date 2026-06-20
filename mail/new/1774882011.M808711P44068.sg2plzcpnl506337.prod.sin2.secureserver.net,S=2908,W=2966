@@ -1,0 +1,58 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id EC1cL9uMymkkrAAAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Mon, 30 Mar 2026 07:46:51 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Mon, 30 Mar 2026 07:46:51 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w7DtD-00000000C3z-1oQ1
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Mon, 30 Mar 2026 07:46:51 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w7DtD-00000000C3Y-1fWL@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w7DtD-00000000C3z-1oQ1@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Mon, 30 Mar 2026 07:46:51 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRpZXBlJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Mon, 30 Mar 2026 14:46:51 +0000
+From: =?UTF-8?B?TWljaGFlbGRpZXBl?=<yulyagabipo@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRpZXBl?=<yulyagabipo@mail.ru>
+Return-Path: yulyagabipo@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_f8d12689b104fe90ba308a7d6c843c27"
+Message-Id: <E1w7DtD-00000000C3Y-1fWL@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_f8d12689b104fe90ba308a7d6c843c27
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Центральный округ https://dez-spasatel.ru/fumigatsiya-fogatsiya-gazatsiya/
+ 
+Для предотвращения повторного появления организуются дополнительные мероприятия по профилактике: 
+СЭС — ваш надежный партнер в борьбе с вредителями и заболеваниями https://dez-spasatel.ru/articles/tarakany/lovushki-dlya-tarakanov/
+ 
+ПОДОРОБНЕЕ О СЭС ВАО https://dez-spasatel.ru/dezinsekciya/muravi/
+ 
+Оставьте свой номер телефона, и наш менеджер свяжется с вами в течение 10 минут https://dez-spasatel.ru/articles/kleshchi/ukus-kleshcha/
+ 
+Вода https://dez-spasatel.ru/articles/kroty/
+ 
+
+------=_NextPart_f8d12689b104fe90ba308a7d6c843c27--
+

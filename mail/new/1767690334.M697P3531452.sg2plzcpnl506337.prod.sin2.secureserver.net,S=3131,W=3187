@@ -1,0 +1,56 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 8NVyOl3QXGm84jUAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 06 Jan 2026 02:05:33 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 06 Jan 2026 02:05:34 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.98.2)
+	id 1vd30P-0000000Eogf-3ait
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 06 Jan 2026 02:05:33 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vd30P-0000000EogW-3UaO@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vd30P-0000000Eogf-3ait@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 06 Jan 2026 02:05:33 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?QnVkZHlQcmFreSdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Tue, 06 Jan 2026 09:05:33 +0000
+From: =?UTF-8?B?QnVkZHlQcmFreQ==?=<dolnovam@mail.ru>
+Reply-To: =?UTF-8?B?QnVkZHlQcmFreQ==?=<dolnovam@mail.ru>
+Return-Path: dolnovam@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_0be5eb2aa76bb2f5e13035cdb30c33a4"
+Message-Id: <E1vd30P-0000000EogW-3UaO@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_0be5eb2aa76bb2f5e13035cdb30c33a4
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Цена: 38 400 ? 
+Цены на услугу продвижение сайта https://proffseo.ru/
+ 
+Увеличить небрендовый трафик, привлечь новую целевую аудиторию и поддерживать работоспособность сайта в условиях масштабирования бизнеса https://proffseo.ru/prodvizhenie-sajtov-po-rf
+ 
+Те, кто сталкивался с продвижением сайта и общались с действительно компетентными сотрудниками интернет-агентств (таких, как «Пиксель Плюс»), знают, что все запросы можно разделить на два класса: 
+Продвижение сайта в определенном городе и региональная выдача Яндекса https://proffseo.ru/
+ 
+Успейте заказать эффективное поисковое продвижение с выгодой 35% 
+
+------=_NextPart_0be5eb2aa76bb2f5e13035cdb30c33a4--
+

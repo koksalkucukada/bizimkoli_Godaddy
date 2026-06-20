@@ -1,0 +1,57 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id iNpGFaPhdGmwzDIAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 24 Jan 2026 08:13:39 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 24 Jan 2026 08:13:39 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vjfKV-0000000DyS3-19XQ
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 24 Jan 2026 08:13:39 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vjfKV-0000000DyRw-158w@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vjfKV-0000000DyS3-19XQ@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 24 Jan 2026 08:13:39 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRhTCdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Sat, 24 Jan 2026 15:13:39 +0000
+From: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Return-Path: natulya.fedosova.96@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_536e649495d5fd5202ca9ea19b37b9ac"
+Message-Id: <E1vjfKV-0000000DyRw-158w@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_536e649495d5fd5202ca9ea19b37b9ac
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+933 руб./чел https://shcherbinins.ru/
+ 
+Очень свежие салаты, и канапе https://shcherbinins.ru/uslugy
+  Привезли всё точно в срок, ничего не помялось, спасибо! 
+На Ваш День Рождения! 
+Спасибо большое за организацию мероприятия, все понравилось, всё было очень вкусным) За открытую стрит-фуд зону отдельное спасибо! 
+Александр 11 мая 2025 https://shcherbinins.ru/
+ 
+Красочное оформление фуршетной линии с разнообразными закусками, чтобы гости остались довольны https://shcherbinins.ru/
+ 
+
+------=_NextPart_536e649495d5fd5202ca9ea19b37b9ac--
+

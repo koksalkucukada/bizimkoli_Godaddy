@@ -1,0 +1,74 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id ELEGEHTzzGkICzoAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 01 Apr 2026 03:29:08 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 01 Apr 2026 03:29:08 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w7sou-0000000Fxs8-0YXA
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 01 Apr 2026 03:29:08 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w7sou-0000000Fxs3-0PNF@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w7sou-0000000Fxs8-0YXA@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 01 Apr 2026 03:29:08 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?RWR3YXJkdmF3J2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Wed, 01 Apr 2026 10:29:07 +0000
+From: =?UTF-8?B?RWR3YXJkdmF3?=<kina3axjglime@bk.ru>
+Reply-To: =?UTF-8?B?RWR3YXJkdmF3?=<kina3axjglime@bk.ru>
+Return-Path: kina3axjglime@bk.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_76a5a4c39e53dfc4a6c3b5f119259f56"
+Message-Id: <E1w7sou-0000000Fxs3-0PNF@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_76a5a4c39e53dfc4a6c3b5f119259f56
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Баннер Frontlit 500 г/м ламинированный усиленный - прочный ламинированный матовый материал, рассчитан на срок эксплуатации 1-2 года https://print-classic.ru/poduchki
+  Подходит как для использования внутри помещений, так и для уличных банеров до 150 м2 https://print-classic.ru/stickers
+ 
+Типография "Столичная печать" предлагает услуги интерьерной полиграфии https://print-classic.ru/xlbanner
+  Интерьерная печать является разновидностью широкоформатной печати https://print-classic.ru/skatert
+  Задача интерьерной печати – изготовление объектов широкоформатной полиграфии для жилых комнат или общественных помещений https://print-classic.ru/ties
+ 
+Цены на интерьерную печать https://print-classic.ru/xlbanner
+ 
+от 380 р/шт https://print-classic.ru/tolstovki
+ 
+В нашей типографии интерьерная печать имеет стоимость, доступную любому заказчику https://print-classic.ru/track
+  Своим клиентам мы также гарантируем выполнение заказа в минимальные сроки https://print-classic.ru/ploter
+ 
+Обычная, фото- и бумага для скроллеров https://print-classic.ru/poligrafiya
+  Для простых изображений, например постеров, в интерьерной печати используется обычная бумага https://print-classic.ru/promocodes
+  Для распечатки графических материалов высокого качества — более плотная фотобумага, которая имеет высокую степень белизны https://print-classic.ru/stickers
+  В скроллерных системах материал подвергается механическим нагрузкам, поэтому должен быть прочным https://print-classic.ru/corner
+  Баннерная (виниловая) ткань https://print-classic.ru/skatert
+  Подходит для уличных рекламных материалов, но может использоваться и в интерьере, например в качестве фотообоев или импровизированной перегородки для зонирования https://print-classic.ru/handkerchief
+  Пленка https://print-classic.ru/ties
+  Материал обладает универсальной сферой применения, в частности с помощью полупрозрачной пленки создать подобие витража https://print-classic.ru/vizitki
+  Также технологию широкоформатной интерьерной печати используют для изготовления наклеек https://print-classic.ru/booklets
+  Холст https://print-classic.ru/handkerchief
+  На холсте любое изображение выглядит более выигрышно, чем на бумаге https://print-classic.ru/tape
+  Если же заказать печать настоящей картины, то это может стать великолепным интерьерным решением https://print-classic.ru/flag
+ 
+
+------=_NextPart_76a5a4c39e53dfc4a6c3b5f119259f56--
+

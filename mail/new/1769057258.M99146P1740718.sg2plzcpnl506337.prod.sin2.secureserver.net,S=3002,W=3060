@@ -1,0 +1,58 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 3ruBA+qrcWmujxoAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 21 Jan 2026 21:47:38 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 21 Jan 2026 21:47:38 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vimbZ-00000007Ipq-3xhQ
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 21 Jan 2026 21:47:38 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vimbZ-00000007Ipk-3rtO@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vimbZ-00000007Ipq-3xhQ@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 21 Jan 2026 21:47:37 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbFR1ZydkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Thu, 22 Jan 2026 04:47:37 +0000
+From: =?UTF-8?B?TWljaGFlbFR1Zw==?=<grigory.k@rizz.market>
+Reply-To: =?UTF-8?B?TWljaGFlbFR1Zw==?=<grigory.k@rizz.market>
+Return-Path: grigory.k@rizz.market
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_fdfa0768108e284d07e91a38c3262404"
+Message-Id: <E1vimbZ-00000007Ipk-3rtO@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_fdfa0768108e284d07e91a38c3262404
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Вот текст с вариантами замен, готовый к редактированию: 
+ 
+Привет! Если ищете команду на разработку, могу порекомендовать KBK TechLab. 
+ 
+Команда делают: 
+— Web & Mobile — сайты и мобильные приложения с качественным UX 
+— AI & Automation — разработку AI-ассистентов, автоматизацию процессов, интеграции (CRM/мессенджеры/сайты) 
+— DevOps & Infrastructure — непрерывную интеграцию и доставку, облако, системы мониторинга 
+— Technical Consulting — архитектуру, выбор стека, аудит 
+— Cybersecurity — защиту и проверку безопасности 
+ 
+Сайт: kbk-techlab.com
+------=_NextPart_fdfa0768108e284d07e91a38c3262404--
+

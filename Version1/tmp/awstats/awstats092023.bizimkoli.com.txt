@@ -1,0 +1,358 @@
+AWSTATS DATA FILE 7.8 (build 20200416)
+# If you remove this file, all statistics for date 202309 will be lost/reset.
+# Last config file used to build this data file was /home/l4u55nh5f85p/tmp/awstats/awstats.bizimkoli.com.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2014                
+POS_TIME 2683                
+POS_VISITOR 8109                
+POS_DAY 9070                
+POS_DOMAIN 3426                
+POS_LOGIN 3713                
+POS_ROBOT 3868                
+POS_WORMS 4684                
+POS_EMAILSENDER 4815                
+POS_EMAILRECEIVER 4958                
+POS_SESSION 9747                
+POS_SIDER 9915                
+POS_FILETYPES 5093                
+POS_DOWNLOADS 5246                
+POS_OS 5294                
+POS_BROWSER 5433                
+POS_SCREENSIZE 5696                
+POS_UNKNOWNREFERER 5770                
+POS_UNKNOWNREFERERBROWSER 5857                
+POS_ORIGIN 5939                
+POS_SEREFERRALS 6073                
+POS_PAGEREFS 6236                
+POS_SEARCHWORDS 6384                
+POS_KEYWORDS 6536                
+POS_MISC 2347                
+POS_ERRORS 6595                
+POS_CLUSTER 3569                
+POS_SIDER_404 6706                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20231001000054 113 25058 14684397775639
+FirstTime 0
+LastTime 20230930072333
+LastUpdate 20231001050049 113 0 112 0 0
+TotalVisits 46                  
+TotalUnique 13                  
+MonthHostsKnown 0                   
+MonthHostsUnknown 27                  
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+DirectorSupport 0 0 0
+TotalMisc 0 0 0
+FlashSupport 0 0 0
+QuickTimeSupport 0 0 0
+JavascriptDisabled 0 0 0
+PDFSupport 0 0 0
+RealPlayerSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+AddToFavourites 0 0 0
+JavaEnabled 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 0 0 0 352 411 1544
+1 2 2 2702 162 208 53404
+2 0 1 4149 214 261 52652
+3 2 2 2701 208 376 11109
+4 1 1 1351 455 502 51562
+5 2 2 4013 213 256 8545
+6 1 3 67506 278 320 50526
+7 2 2 2721 281 322 46075
+8 2 3 27642 216 257 6055
+9 2 2 2701 482 526 6153
+10 2 3 45769 264 297 51235
+11 2 2 2702 231 398 89652
+12 1 1 1355 385 410 627
+13 4 5 28050 176 223 2672
+14 0 4 90575 291 340 43889
+15 1 3 22201 168 204 4250
+16 122 122 10599320 397 450 45718
+17 0 0 0 389 433 1213
+18 3 3 4061 512 564 44500
+19 1 3 57877 378 437 217548
+20 2 7 106991 251 290 45547
+21 0 0 0 212 256 43886
+22 1 3 47963 158 450 48728
+23 2 2 2706 667 719 173299
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 5
+ru 121 121 10600630
+us 34 45 252019
+sg 0 6 218198
+cn 0 3 40507
+ca 0 1 13702
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 18
+DotBot/ 632 951185 20230930223254 610
+AhrefsBot/ 72 2016 20230930180113 72
+unknown 68 1652 20230930182651 68
+bot[\s_+:,\.\;\/\\-] 48 1156 20230929132307 48
+YandexBot/ 42 1008 20230929201926 42
+SemrushBot/ 20 480 20230912025205 20
+MJ12bot/ 20 480 20230930191706 20
+BLEXBot/ 18 432 20230929140832 18
+bingbot/ 17 43521 20230930002221 16
+zoominfobot 13 312 20230922220802 13
+SeznamBot/ 5 120 20230928160708 5
+facebookexternalhit/ 4 16596 20230929045535 0
+Go\-http\-client/ 2 48 20230920163439 2
+crawl 2 88 20230922050205 2
+Googlebot/ 2 56 20230924192300 2
+netEstate[\x20]NE[\x20]Crawler 1 24 20230921142458 1
+Sogou[\x20]web[\x20]spider/ 1 24 20230919072653 1
+robot 1 24 20230907001600 1
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 5
+jpg 12 290162 0 0
+png 1 7143 0 0
+js 8 181150 0 0
+Unknown 2 5362 0 0
+php 153 10641239 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 6
+win8 2 0
+macosx15 34 34
+linuxubuntu 7 0
+win8.1 3 0
+win7 3 0
+win10 127 121
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 11
+chrome110.0.12.54 2 2
+opera12.16 2 0
+firefox72.0 7 0
+chrome116.0.0.0 119 119
+chrome37.0.2049.0 2 0
+firefox36.0 1 0
+chrome103.0.0.0 34 34
+chrome41.0.2228.0 1 0
+msie10.0 1 0
+firefox50.0 1 0
+chrome78.0.1312.213 6 0
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 0
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 0
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 153 174
+From1 0 0
+From2 2 2
+From3 0 0
+From4 0 0
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 1
+www_google_com 2 2
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 0
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 3
+404 51 79853
+302 7871 1314
+101 4 0
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 23
+/sftp-config.json 5 -
+/wp-content/plugins/wp-mailinglist/css/colorbox.css 1 -
+/wp-content/plugins/uploader/uploadify/uploadify.css 1 -
+//.well-known/pki-validation/%20.php 1 -
+/dist/images/mask/guide/cn/step1.jpg 1 -
+/misc/drupal.js 2 -
+/products.json 1 -
+/wp-content/plugins/Tevolution/tmplconnector/monetize/templatic-custom_fields/css/jquery.lightbox-0.5.css 1 -
+/wp-content/plugins/simple-forum/resources/jscript/ajaxupload/ajaxupload.js 1 -
+http://bizimkoli.com/products.json 1 -
+/wp-content/plugins/videowhisper-video-conference-integration/vc/flash_detect_min.js 2 -
+/wp-content/plugins/front-end-editor/lib/aloha-editor/plugins/extra/draganddropfiles/demo/index.css 1 -
+/core/misc/drupal.js 2 -
+/wp-content/plugins/pica-photo-gallery/css/style.css 1 -
+/misc/ajax.js 15 -
+/wp-includes/css/buttons.css 1 -
+/wp-content/plugins/wp-property/third-party/uploadify/uploadify.css 1 -
+/sftp.json 3 -
+//.well-known/pki-validation/xmrlpc.php 1 -
+/wp-content/plugins/wp-front-end-repository/js/uploadify/uploadify.css 1 -
+/app.js 1 -
+//.well-known/pki-validation/dx.php 1 -
+/.vscode/sftp.json 6 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 27
+70.36.120.239 33 33 44616 20230930072333
+95.163.240.196 16 16 1442249 20230924162429
+46.183.163.160 16 16 1525428 20230924162158
+134.0.116.146 15 15 1265654 20230924162316
+194.67.87.245 14 14 1335690 20230924162430
+89.108.70.219 13 13 1199096 20230924162156
+194.67.86.207 12 12 1016152 20230924161937
+194.58.98.174 10 10 891270 20230924162156
+185.20.225.100 9 9 794777 20230924162317
+194.67.104.105 8 8 755747 20230924162314
+194.67.78.48 7 7 371868 20230929052255
+194.67.65.77 1 1 2699 20230910082450
+155.94.142.137 1 1 1355 20230910121353
+47.245.108.13 0 1 13702 
+35.86.91.97 0 1 33140 
+54.200.228.136 0 1 33140 
+35.90.22.254 0 1 3026 
+43.255.154.30 0 6 218198 
+34.222.59.151 0 1 52981 
+34.221.170.227 0 1 1428 
+113.207.1.133 0 2 26805 
+221.194.152.193 0 1 13702 
+34.219.157.244 0 1 52981 
+8.222.220.181 0 2 11196 
+71.18.255.79 0 1 13702 
+18.237.116.236 0 1 3026 
+54.69.192.56 0 1 1428 
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 30
+20230901 1 1 1349 1
+20230902 1 6 105621 1
+20230903 1 3 86979 1
+20230904 1 1 1353 1
+20230905 1 2 24947 1
+20230906 1 2 24004 1
+20230907 1 2 44168 1
+20230908 2 2 2694 2
+20230909 1 1 1358 1
+20230910 3 4 9459 3
+20230911 1 1 1348 1
+20230912 1 2 15060 1
+20230913 1 1 1355 1
+20230914 2 3 16406 2
+20230915 1 1 1352 1
+20230916 1 1 1356 1
+20230917 1 1 1356 1
+20230918 1 3 12640 1
+20230919 1 1 1346 1
+20230920 1 1 1349 1
+20230921 1 1 1350 1
+20230922 1 3 67508 1
+20230923 2 2 2707 2
+20230924 120 120 10596630 11
+20230925 1 1 1356 1
+20230926 1 1 1356 1
+20230927 1 1 1348 1
+20230928 1 5 91924 1
+20230929 2 2 4011 2
+20230930 1 1 1366 1
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 3
+2mn-5mn 1
+0s-30s 36
+5mn-15mn 9
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 9
+/catalog/model/checkout/nclmolbq.php 52 4860126 0 1
+/qpagedks.php 52 5092032 10 0
+/admin/index.php 34 45971 34 34
+/admin/view/stylesheet/paibeseq.php 4 184431 0 0
+/catalog/controller/affiliate/ndopwjxn.php 4 200929 0 3
+/admin/model/localisation/xoscpmgo.php 4 168657 0 3
+/admin/model/design/kjxxxcvm.php 3 89093 0 3
+//a4e0f8b4 1 2663 1 1
+//dc5c97d7 1 2699 1 1
+END_SIDER

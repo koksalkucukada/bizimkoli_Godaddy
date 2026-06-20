@@ -1,0 +1,53 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id w4uIM8fY9mmGdQ0Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 02 May 2026 22:10:31 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 02 May 2026 22:10:31 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wJP67-00000003hSQ-2paR
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 02 May 2026 22:10:31 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wJP67-00000003hSL-2iiE@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wJP67-00000003hSQ-2paR@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 02 May 2026 22:10:31 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?RGFyb25zZXcnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Sun, 03 May 2026 05:10:31 +0000
+From: =?UTF-8?B?RGFyb25zZXc=?=<kseniyakifume@mail.ru>
+Reply-To: =?UTF-8?B?RGFyb25zZXc=?=<kseniyakifume@mail.ru>
+Return-Path: kseniyakifume@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_e09617684479422630e5f64097586a54"
+Message-Id: <E1wJP67-00000003hSL-2iiE@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_e09617684479422630e5f64097586a54
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Прочность на сжатие от 60 до 110 Мпа 
+Ступени из яркого травертина Jurassic 
+Низкая устойчивость к кислотам 
+УХОД ЗА ПОВЕРХНОСТЯМИ ИЗ НАТУРАЛЬНОГО ТРАВЕРТИНА: 
+Обрабатываемость: гибкость в создании фактур 
+
+
+------=_NextPart_e09617684479422630e5f64097586a54--
+

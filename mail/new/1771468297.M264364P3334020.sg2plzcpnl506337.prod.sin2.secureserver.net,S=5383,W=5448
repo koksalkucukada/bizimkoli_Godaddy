@@ -1,0 +1,65 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id EAfVDgl2lmmE3zIAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 18 Feb 2026 19:31:37 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 18 Feb 2026 19:31:37 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vstpJ-0000000DzRJ-0dHl
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 18 Feb 2026 19:31:37 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vstpJ-0000000DzR9-0Xuz@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vstpJ-0000000DzRJ-0dHl@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 18 Feb 2026 19:31:37 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?RGFubnlGdXMnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Thu, 19 Feb 2026 02:31:37 +0000
+From: =?UTF-8?B?RGFubnlGdXM=?=<guerfupe@mail.ru>
+Reply-To: =?UTF-8?B?RGFubnlGdXM=?=<guerfupe@mail.ru>
+Return-Path: guerfupe@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_1bf5c247be184a683b13020359d5e073"
+Message-Id: <E1vstpJ-0000000DzR9-0Xuz@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_1bf5c247be184a683b13020359d5e073
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Автоматы газированной водой Россия https://vendavtomat.ru/kofejnyj-ostrovok-xs-kofepoint-kofe-korner-kofejnya-samoobsluzhianiya-v-komplekte-s-kofemashinoj-vend-corner-vci10?manufacturer_id=15
+ 
+К началу 1990-х годов автоматы с газировкой утратили былую популярность https://vendavtomat.ru/snekovyj_avtomat_tсn?manufacturer_id=17
+  Купить сладкий напиток можно было в любом коммерческом ларьке https://vendavtomat.ru/kofejnye_avtomaty_kofemashiny/jetinno_jl28
+  Многие аппараты так и стояли выключенными на улицах крупных городов, затем их постепенно убрали https://vendavtomat.ru/usloviya_garantii
+  Сейчас мода на подобные автоматы возвращается: современные модели или уцелевшие советские устройства устанавливают на улицах, в магазинах и торговых центрах, на вокзалах и в других общественных местах https://vendavtomat.ru/napolnitel_mekhanicheskih_avtomatov/dinoprilipaly
+ 
+В числе постоянных партнеров компании – правительственные и бизнес-организации из 68 регионов России – от Владивостока до Москвы https://vendavtomat.ru/zhevatelnaya_rezinka/ingredienty_kofejnyh_avtomatov_kofemashin/moloko_slivki_toppingi/moloko_aristokrat_topping 99
+ 
+Автомат газированной воды серии «АТЛАНТИКА» АТ-115 https://vendavtomat.ru/napolnitel_mekhanicheskih_avtomatov?page=2
+ 
+269000 руб https://vendavtomat.ru/napolnitel_mekhanicheskih_avtomatov/juice_tutti_frutti
+ 
+Основная отличительная особенность автоматов газированной воды серии Атлантика от продукции других производителей, высокое качество https://vendavtomat.ru/igrushki_v_kapsule_28mm_34mm/nasekomye_k28
+  Это обеспечивается высоким уровнем контроля при производстве корпусов, покраске, сборке автомата https://vendavtomat.ru/zhevatelnaya_rezinka/napolnitel_mekhanicheskih_avtomatov/nasekomye_k28
+  Перед выпуском с производства каждый автомат проходит тестовый запуск https://vendavtomat.ru/zhevatelnaya_rezinka/napolnitel_mekhanicheskih_avtomatov/lizun_mysh
+  Для производства автомата используются лучшие комплектующие известных мировых производителей https://vendavtomat.ru/zhevatelnaya_rezinka/napolnitel_mekhanicheskih_avtomatov/zhevatelnaya_rezinka_dlya_torgovyh_avtomatov_22_mm_vishnya_chereshnya
+  Аппараты газированной воды - недешевое оборудование, и для создания привлекательной цены мы не позволяем жертвовать качеством продукции! 
+
+------=_NextPart_1bf5c247be184a683b13020359d5e073--
+

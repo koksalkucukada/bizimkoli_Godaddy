@@ -1,0 +1,59 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id WAWYCuege2khIRUAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Thu, 29 Jan 2026 11:03:19 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Thu, 29 Jan 2026 11:03:19 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vlWMR-00000005oI0-0Gni
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Thu, 29 Jan 2026 11:03:19 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vlWMR-00000005oHq-047K@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vlWMR-00000005oI0-0Gni@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Thu, 29 Jan 2026 11:03:19 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRhTCdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Thu, 29 Jan 2026 18:03:18 +0000
+From: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Return-Path: natulya.fedosova.96@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_aabfd541f8b19b7e4fd47f1aab72429b"
+Message-Id: <E1vlWMR-00000005oHq-047K@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_aabfd541f8b19b7e4fd47f1aab72429b
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Вы можете недорого заказать доставку еды для кейтеринга частный дом, офис или локацию на природе https://shcherbinins.ru/
+  Выездное обслуживание предоставляется вне зависимости от масштаба банкета, стоимость фуршета рассчитывается на человека https://shcherbinins.ru/uslugy
+ 
+Наши клиенты https://shcherbinins.ru/aboutus
+ 
+Вы также можете самостоятельно сформировать меню, выбрав подходящие блюда в нашем каталоге https://shcherbinins.ru/contacts
+ 
+34 752 ? -18% 
+Кейтеринг экономит время на придумывание собственного меню и долгую готовку https://shcherbinins.ru/uslugy
+  Вам нужно лишь выбрать блюда из каталога и заказать фуршет с доставкой в необходимое место https://shcherbinins.ru/contacts
+ 
+Почему стоит выбрать CaterMe для заказа кейтеринга? 
+
+------=_NextPart_aabfd541f8b19b7e4fd47f1aab72429b--
+

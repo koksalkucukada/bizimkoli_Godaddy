@@ -1,0 +1,58 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id MHtjIWwRtGltsAsAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Fri, 13 Mar 2026 06:30:20 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Fri, 13 Mar 2026 06:30:20 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w12aq-00000003DHa-1hmw
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Fri, 13 Mar 2026 06:30:20 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w12aq-00000003DHR-1Zw6@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w12aq-00000003DHa-1hmw@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Fri, 13 Mar 2026 06:30:20 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?RGFubnlGdXMnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Fri, 13 Mar 2026 13:30:20 +0000
+From: =?UTF-8?B?RGFubnlGdXM=?=<guerfupe@mail.ru>
+Reply-To: =?UTF-8?B?RGFubnlGdXM=?=<guerfupe@mail.ru>
+Return-Path: guerfupe@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_ca38d7e43742396951fa5bd0bc76b9a7"
+Message-Id: <E1w12aq-00000003DHR-1Zw6@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_ca38d7e43742396951fa5bd0bc76b9a7
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Ретро стиль https://vendavtomat.ru/konfety/marmeladnaya_zhemchuzhina
+ 
+Другие модели https://vendavtomat.ru/braslet_kamuflyazh_k28?manufacturer_id=36
+ 
+Автомат газированной воды А-200 "АТЛАНТИКА" 
+Вся продукция сертифицирована, имеется гигиенический сертификат Съемный холодильный модуль, позволяет безпрепятственно обслуживать холодильный агрегат https://vendavtomat.ru/index.php?route=product/manufacturer/info&manufacturer_id=29
+ 
+За почти десятилетнюю историю развития, компания ООО «Промснабкомплект», превратилась в одного из лидеров производства оборудования для питьевого режима https://vendavtomat.ru/mashinka_willys
+  За время производства мы наладили бесперебойные прямые поставки комплектующих для оборудования, оптимизировали производственные процессы, накопили много опыта https://vendavtomat.ru/zhevatelnaya_rezinka/napolnitel_mekhanicheskih_avtomatov/igrushki_dlya_kapsul_28_34_mm
+ 
+Дети больше не покупают жвачку в ваших автоматах? Ее вкус одинаков, неприятен и не меняется в зависимости от цвета жвачки? Вы перестали зарабатывать на жвачке? 
+
+------=_NextPart_ca38d7e43742396951fa5bd0bc76b9a7--
+

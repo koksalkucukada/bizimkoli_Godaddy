@@ -1,0 +1,47 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id DvK7Gjf9uWnXzCUAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 17 Mar 2026 18:17:43 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 17 Mar 2026 18:17:43 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w2fXb-0000000AORM-1Nsn
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 17 Mar 2026 18:17:43 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w2fXb-0000000AOR2-1HDp@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w2fXb-0000000AORM-1Nsn@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 17 Mar 2026 18:17:43 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?RGFuaWVsd29tJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Wed, 18 Mar 2026 01:17:43 +0000
+From: =?UTF-8?B?RGFuaWVsd29t?=<kirvvv02@gmail.com>
+Reply-To: =?UTF-8?B?RGFuaWVsd29t?=<kirvvv02@gmail.com>
+Return-Path: kirvvv02@gmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_89a5fbe6cff1cb6269cfe76003f19bb6"
+Message-Id: <E1w2fXb-0000000AOR2-1HDp@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_89a5fbe6cff1cb6269cfe76003f19bb6
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Честно, всегда был против "серых" методов. Но статья заставляет задуматься. Автор приводит аргументы: если весь топ в нише использует накрутку поведенческих факторов, то честному сайту там делать нечего. Прямо цитата: "в таких условиях накрутка становится необходимой для достижения высоких позиций". Почитал про внешние ПФ, особенно про возврат в выдачу и длину клика, стало понятнее, за что вообще борются поисковики. Информация — пища для размышлений.
+------=_NextPart_89a5fbe6cff1cb6269cfe76003f19bb6--
+

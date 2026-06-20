@@ -1,0 +1,57 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id mAqzIjHrrWnv0DEAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sun, 08 Mar 2026 14:33:37 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sun, 08 Mar 2026 14:33:37 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1vzLkn-0000000Dhcd-24uy
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sun, 08 Mar 2026 14:33:37 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vzLkn-0000000DhcX-20Ch@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vzLkn-0000000Dhcd-24uy@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sun, 08 Mar 2026 14:33:37 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWFya3VzZ29uJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Sun, 08 Mar 2026 21:33:37 +0000
+From: =?UTF-8?B?TWFya3VzZ29u?=<profconbu_64@mail.ru>
+Reply-To: =?UTF-8?B?TWFya3VzZ29u?=<profconbu_64@mail.ru>
+Return-Path: profconbu_64@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_05fc2d26c7c53e40117f886bb7a45c26"
+Message-Id: <E1vzLkn-0000000DhcX-20Ch@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_05fc2d26c7c53e40117f886bb7a45c26
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Получите бесплатный расчет стоимости прямо сейчас! 
+Договор П0110-5385, делали потолок в кухне и коридоре https://skyprofi.ru/faq/page/2/
+  Очень оперативно взялись и качественно выполнили работу! 
+Материал - белый матовый Производитель - Бельгия (Polyplast) Углы 4 шт Освещение - световой профиль 10,5 м Светодиодная белая лента 10,5 м Монтаж "под ключ" 
+Классический https://skyprofi.ru/paryashhie-natyazhnye-potolki/
+ 
+Создайте комфортную и уютную атмосферу в своей спальне https://skyprofi.ru/oplata/
+ 
+Паряще-теневой натяжной потолок MSD Evolution с точечными светильниками-стаканами, гардиной и трек-системой https://skyprofi.ru/uslugi/sliv-vody-s-natyazhnogo-potolka/
+ 
+
+------=_NextPart_05fc2d26c7c53e40117f886bb7a45c26--
+

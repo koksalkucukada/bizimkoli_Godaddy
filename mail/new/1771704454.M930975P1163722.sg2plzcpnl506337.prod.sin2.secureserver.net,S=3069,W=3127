@@ -1,0 +1,58 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id oI9xNoYQmmnKwREAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 21 Feb 2026 13:07:34 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 21 Feb 2026 13:07:34 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1vttGI-00000004so7-3QIA
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 21 Feb 2026 13:07:34 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vttGI-00000004so0-3K9S@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vttGI-00000004so7-3QIA@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 21 Feb 2026 13:07:34 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRhTCdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Sat, 21 Feb 2026 20:07:34 +0000
+From: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Return-Path: natulya.fedosova.96@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_b5520528ec81c1531bd51560edc90c12"
+Message-Id: <E1vttGI-00000004so0-3K9S@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_b5520528ec81c1531bd51560edc90c12
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Вы также можете самостоятельно сформировать меню, выбрав подходящие блюда в нашем каталоге https://shcherbinins.ru/menu
+ 
+Фуршетный сет из 100 закусок на 5-10 персон https://shcherbinins.ru/contacts
+ 
+Заказывайте услуги выездного кейтеринга любой сложности https://shcherbinins.ru/uslugy
+ 
+Как заказать услугу кейтеринга? 
+Позвоните нашим менеджерам по телефонам указанным на сайте, или оставьте заявку https://shcherbinins.ru/contacts
+ 
+оперативность качество еды оформление и упаковка внимание к нашим пожеланиям вежливость четкость и стиль общения в доставке https://shcherbinins.ru/
+ 
+
+------=_NextPart_b5520528ec81c1531bd51560edc90c12--
+

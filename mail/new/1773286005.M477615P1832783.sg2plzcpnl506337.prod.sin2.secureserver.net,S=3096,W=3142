@@ -1,0 +1,46 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id uL1kG3UysmlP9xsAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 11 Mar 2026 20:26:45 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 11 Mar 2026 20:26:45 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w0WhB-00000007h2J-1Zj4
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 11 Mar 2026 20:26:45 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w0WhB-00000007h2C-1Tfj@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w0WhB-00000007h2J-1Zj4@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 11 Mar 2026 20:26:45 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWlndWVscmhpZ2gnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Thu, 12 Mar 2026 03:26:45 +0000
+From: =?UTF-8?B?TWlndWVscmhpZ2g=?=<kirvvv02@gmail.com>
+Reply-To: =?UTF-8?B?TWlndWVscmhpZ2g=?=<kirvvv02@gmail.com>
+Return-Path: kirvvv02@gmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_639dce48e93bc13bce528f8518ca3c46"
+Message-Id: <E1w0WhB-00000007h2C-1Tfj@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_639dce48e93bc13bce528f8518ca3c46
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+РљРѕР»Р»РµРіРё, С…РѕСЂРѕС€РёР№ РјР°С‚РµСЂРёР°Р» РїРѕ Р»РѕРєР°Р»СЊРЅРѕРјСѓ SEO РІ РќРѕРІРѕСЃРёР±РёСЂСЃРєРµ. РђРІС‚РѕСЂ РїРѕРґСЂРѕР±РЅРѕ РѕР±СЉСЏСЃРЅСЏРµС‚, РєР°Рє РїСЂР°РІРёР»СЊРЅРѕ РїСЂРёРІСЏР·Р°С‚СЊ СЃР°Р№С‚ Рє СЂРµРіРёРѕРЅСѓ: РѕС‚ РЅР°СЃС‚СЂРѕР№РєРё РІ РЇРЅРґРµРєСЃ.Р’РµР±РјР°СЃС‚РµСЂРµ РґРѕ СЃРѕР·РґР°РЅРёСЏ СЃС‚СЂР°РЅРёС† РїРѕРґ СЂР°Р·РЅС‹Рµ СЂР°Р№РѕРЅС‹. РўР°РєР¶Рµ Р·Р°С‚СЂРѕРЅСѓС‚Р° С‚РµРјР° СЃСЃС‹Р»РѕС‡РЅРѕРіРѕ РїСЂРѕРґРІРёР¶РµРЅРёСЏ СЃ РјРµСЃС‚РЅС‹С… СЂРµСЃСѓСЂСЃРѕРІ. РЎСЃС‹Р»РєР°: https://admtog.ru/stati/seo-v-no------=_NextPart_639dce48e93bc13bce528f8518ca3c46--
+

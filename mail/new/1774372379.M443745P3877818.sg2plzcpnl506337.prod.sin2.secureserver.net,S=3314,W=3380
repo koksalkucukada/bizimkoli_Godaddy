@@ -1,0 +1,66 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id YV3CGBvGwmm6KzsAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 24 Mar 2026 10:12:59 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 24 Mar 2026 10:12:59 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w55JL-0000000GGnB-1HS3
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 24 Mar 2026 10:12:59 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w55JL-0000000GGn3-1BVi@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w55JL-0000000GGnB-1HS3@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 24 Mar 2026 10:12:59 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?RWR3YXJkdmF3J2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Tue, 24 Mar 2026 17:12:59 +0000
+From: =?UTF-8?B?RWR3YXJkdmF3?=<kina3axjglime@bk.ru>
+Reply-To: =?UTF-8?B?RWR3YXJkdmF3?=<kina3axjglime@bk.ru>
+Return-Path: kina3axjglime@bk.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_5d9f9d4c58b0ef22b19c73cee77a8f76"
+Message-Id: <E1w55JL-0000000GGn3-1BVi@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_5d9f9d4c58b0ef22b19c73cee77a8f76
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Постпечатная обработка и дополнительные услуги https://print-classic.ru/canvas
+ 
+Плакаты, постеры, афиши от 300 р https://print-classic.ru/tape
+  Печать баннеров от 300 р./кв https://print-classic.ru/flaer
+ м Печать на фотобумаге от 200 р https://print-classic.ru/track
+  Печать на листовом пластике от 337 р https://print-classic.ru/poster
+  Дизайн-макет от 500 р https://print-classic.ru/apron
+ 
+2 https://print-classic.ru/blank
+  Качество печати в типографии на самом высоком уровне, цвета яркие и насыщенные https://print-classic.ru/polzovatelskoe-soglashenie
+ 
+9 https://print-classic.ru/nakleiki
+  При работе с типографией можно быть уверенным в конфиденциальности и безопасности своих данных и макетов https://print-classic.ru/blank
+ 
+Печать афиш https://print-classic.ru/handkerchief
+ 
+500 г/м; 75 кв https://print-classic.ru/canvas
+ м; 360 dpi; 13 500 рублей https://print-classic.ru/ploter
+ 
+
+------=_NextPart_5d9f9d4c58b0ef22b19c73cee77a8f76--
+

@@ -1,0 +1,48 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id sE86B23LXmmeISwAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 07 Jan 2026 14:09:01 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 07 Jan 2026 14:09:01 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.98.2)
+	id 1vdam5-0000000C8TX-07rz
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 07 Jan 2026 14:09:01 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vdam5-0000000C8TQ-0376@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vdam5-0000000C8TX-07rz@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 07 Jan 2026 14:09:01 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?QW1lbGlhcGVlcmU2OTA0J2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Wed, 07 Jan 2026 21:09:00 +0000
+From: =?UTF-8?B?QW1lbGlhcGVlcmU2OTA0?=<oliviahep382338@gmail.com>
+Reply-To: =?UTF-8?B?QW1lbGlhcGVlcmU2OTA0?=<oliviahep382338@gmail.com>
+Return-Path: oliviahep382338@gmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_bc3126eb4e9cbac171345d4a36d017c6"
+Message-Id: <E1vdam5-0000000C8TQ-0376@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_bc3126eb4e9cbac171345d4a36d017c6
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+  
+ "Egzotik siren, yasak ayartmanın heyecanını arzuluyor.“burada --  Kj3fz2f.short.gy/ueeSek?peere
+------=_NextPart_bc3126eb4e9cbac171345d4a36d017c6--
+

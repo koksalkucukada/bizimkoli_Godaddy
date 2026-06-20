@@ -1,0 +1,47 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id eA6OGGfVtGm5hx4Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Fri, 13 Mar 2026 20:26:31 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Fri, 13 Mar 2026 20:26:31 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w1Fe3-00000008P4B-1Lrd
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Fri, 13 Mar 2026 20:26:31 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w1Fe3-00000008P46-1FN5@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w1Fe3-00000008P4B-1Lrd@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Fri, 13 Mar 2026 20:26:31 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?SmFtZXNncmVtZSdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Sat, 14 Mar 2026 03:26:31 +0000
+From: =?UTF-8?B?SmFtZXNncmVtZQ==?=<kirvvv02@gmail.com>
+Reply-To: =?UTF-8?B?SmFtZXNncmVtZQ==?=<kirvvv02@gmail.com>
+Return-Path: kirvvv02@gmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_bf99be07403402d32ac0778228a5a1f7"
+Message-Id: <E1w1Fe3-00000008P46-1FN5@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_bf99be07403402d32ac0778228a5a1f7
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+В статье подробно разбирается, за счёт чего локальный бизнес может выиграть у федералов. Автор выделяет слабые стороны крупных игроков (низкая адаптация под регион, медленная реакция) и показывает, как этим пользоваться. Есть примеры локальных ключей и советы по работе с Яндексом. Рекомендую: https://lefmun.ru/stati/bitva-za-ural-kak-lokalnomu-biznesu-iz-ekaterinburga-vyigrat-u-federalnyh-gigantov-v-poiske/
+------=_NextPart_bf99be07403402d32ac0778228a5a1f7--
+

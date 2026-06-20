@@ -1,0 +1,63 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 8ALUGiPc0mk5swEAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sun, 05 Apr 2026 15:03:15 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sun, 05 Apr 2026 15:03:15 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w9VYp-00000000TPH-1QS6
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sun, 05 Apr 2026 15:03:15 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w9VYp-00000000TPA-1K2t@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w9VYp-00000000TPH-1QS6@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sun, 05 Apr 2026 15:03:15 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRpZXBlJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Sun, 05 Apr 2026 22:03:15 +0000
+From: =?UTF-8?B?TWljaGFlbGRpZXBl?=<yulyagabipo@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRpZXBl?=<yulyagabipo@mail.ru>
+Return-Path: yulyagabipo@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_fc0e255c38833d500781d9a92035068b"
+Message-Id: <E1w9VYp-00000000TPA-1K2t@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_fc0e255c38833d500781d9a92035068b
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Доступная стоимость услуг https://dez-spasatel.ru/deratizatsiya-unichtozhenie-gryzunov/kroty/
+ 
+Общая биологическая проверка https://dez-spasatel.ru/articles/kroty/
+ 
+Санэпидемстанция ЮЗАО https://dez-spasatel.ru/dezinsekciya/blokhi/
+ 
+Обработка офисных помещений https://dez-spasatel.ru/price/
+ 
+Площадь обработки Однократная обработка до 50 м2 от 3500 руб https://dez-spasatel.ru/dezinsekciya/tarakany/
+  от 50 до 100 м2 от 90 руб/м2 от 100 м2 от 85 руб/м2 https://dez-spasatel.ru/dezinfekciya/avtotransport/
+ 
+При обнаружении паразитов и насекомых обращайтесь в наш Центр дезинсекции, уничтожения паразитов https://dez-spasatel.ru/articles/tarakany/pomogaet-li-bornaya-kislota-ot-tarakanov/
+  Принимаем заявки на обработку, выезжаем на объект в день обращения по договоренности с клиентом https://dez-spasatel.ru/dezinsekciya/kleshchi/
+  Комплексная обработка занимает в среднем 20-60 минут https://dez-spasatel.ru/price/
+  До прихода дезинсектора подготовьте квартиру к дезинсекции https://dez-spasatel.ru/articles/authors/oksana-petrovna-zhitnikova/
+ 
+
+------=_NextPart_fc0e255c38833d500781d9a92035068b--
+

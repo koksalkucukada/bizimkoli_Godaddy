@@ -1,0 +1,93 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id uJK1Cnl2V2e9ygwAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Mon, 09 Dec 2024 16:00:09 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Mon, 09 Dec 2024 16:00:09 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.96.2)
+	id 1tKmjZ-003W5P-0K
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Mon, 09 Dec 2024 16:00:09 -0700
+X-Failed-Recipients: pigaodillan992@gmail.com
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1tKmjQ-003Vqu-1m@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Content-Type: multipart/report; report-type=delivery-status; boundary=1733785209-eximdsn-1348579962
+MIME-Version: 1.0
+Subject: Mail delivery failed: returning message to sender
+Message-Id: <E1tKmjZ-003W5P-0K@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Mon, 09 Dec 2024 16:00:09 -0700
+
+--1733785209-eximdsn-1348579962
+Content-type: text/plain; charset=us-ascii
+
+This message was created automatically by mail delivery software.
+
+A message that you sent could not be delivered to one or more of its
+recipients. This is a permanent error. The following address(es) failed:
+
+  pigaodillan992@gmail.com
+    host sg2nlshrout-v02.shr.prod.sin2.secureserver.net [182.50.132.241]
+    SMTP error from remote mail server after end of data:
+    552 5.2.0 KmjYtpHXNa7ce :: CPANEL :: Message rejected for spam or virus content ::
+    Please include this entire message when contacting support ::
+    v=2.4 cv=TqIchCXh c=1 sm=1 tr=0 ts=67577679 p=etJQl3llc-KQS8-7FtKG:22 a=1/nJbGE2Jkk2/4BuTv2NPw==:117 a=1/nJbGE2Jkk2/4BuTv2NPw==:17 a=MIqkwmGiAHQA:10 a=RZcAm9yDv7YA:10 a=5KLPUuaC_9wA:10 a=M51BFTxLslgA:10 a=AFRGn-FTAAAA:8 a=eOh5nTThfci3e7a1Q5MA:9 a=3ZKOabzyN94A:10 a=QEXdDO2ut3YA:10 a=OkZZbEtszA4A:10 a=ZXulRonScM0A:10 a=3zfSCmrQ0lLoULguL8-E:22 a=sE9UeeeQNb8EiZlLmjWE:22 ::
+    100.00
+
+--1733785209-eximdsn-1348579962
+Content-type: message/delivery-status
+
+Reporting-MTA: dns; sg2plzcpnl506337.prod.sin2.secureserver.net
+
+Action: failed
+Final-Recipient: rfc822;pigaodillan992@gmail.com
+Status: 5.0.0
+Remote-MTA: dns; sg2nlshrout-v02.shr.prod.sin2.secureserver.net
+Diagnostic-Code: smtp; 552 5.2.0 KmjYtpHXNa7ce :: CPANEL :: Message rejected for spam or virus content :: Please include this entire message when contacting support :: v=2.4 cv=TqIchCXh c=1 sm=1 tr=0 ts=67577679 p=etJQl3llc-KQS8-7FtKG:22 a=1/nJbGE2Jkk2/4BuTv2NPw==:117 a=1/nJbGE2Jkk2/4BuTv2NPw==:17 a=MIqkwmGiAHQA:10 a=RZcAm9yDv7YA:10 a=5KLPUuaC_9wA:10 a=M51BFTxLslgA:10 a=AFRGn-FTAAAA:8 a=eOh5nTThfci3e7a1Q5MA:9 a=3ZKOabzyN94A:10 a=QEXdDO2ut3YA:10 a=OkZZbEtszA4A:10 a=ZXulRonScM0A:10 a=3zfSCmrQ0lLoULguL8-E:22 a=sE9UeeeQNb8EiZlLmjWE:22 :: 100.00
+
+--1733785209-eximdsn-1348579962
+Content-type: message/rfc822
+
+Return-path: <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Received: from l4u55nh5f85p by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.96.2)
+	(envelope-from <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>)
+	id 1tKmjQ-003Vqu-1m
+	for pigaodillan992@gmail.com;
+	Mon, 09 Dec 2024 16:00:08 -0700
+To: pigaodillan992@gmail.com
+Subject: =?UTF-8?B?Yml6aW1rb2xpIC0gT25saW5lIGtvbGkgbWFya2V0aW5peiEgLSBPcnRha2zEsWsgUHJvZ3JhbcSx?=
+X-PHP-Script: www.bizimkoli.com/index.php for 115.84.91.74
+X-PHP-Filename: /home/l4u55nh5f85p/public_html/index.php REMOTE_ADDR: 115.84.91.74
+MIME-Version: 1.0
+Date: Mon, 09 Dec 2024 23:00:00 +0000
+From: =?UTF-8?B?Yml6aW1rb2xpIC0gT25saW5lIGtvbGkgbWFya2V0aW5peiE=?=<info@bizimkoli.com>
+Reply-To: =?UTF-8?B?Yml6aW1rb2xpIC0gT25saW5lIGtvbGkgbWFya2V0aW5peiE=?=<info@bizimkoli.com>
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_d66e9dcae3e7e2c2384d988993dc0af9"
+Message-Id: <E1tKmjQ-003Vqu-1m@sg2plzcpnl506337.prod.sin2.secureserver.net>
+X-BRAND: GoDaddy
+X-PRODUCT: cpanel-shz
+X-ENVIRONMENT: prod
+
+------=_NextPart_d66e9dcae3e7e2c2384d988993dc0af9
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+bizimkoli - Online koli marketiniz! ortaklık programına kayıt olduğunuz için teşekkür ederiz!
+
+Giriş yapmadan önce hesabınızın onaylanması gerekmektedir. Onaylandıktan sonra aşağıdaki URL kullanarak giriş yapabilirsiniz:
+https://www.bizimkoli.com/index.php?route=affiliate/login
+
+Giriş yaptıktan sonra, takip kodu oluşturabilir, ödeme bilgilerinizi ve hesap bilgilerinizi düzenleyebilirsiniz
+
+Teşekkürler,
+bizimkoli - Online koli marketiniz!
+------=_NextPart_d66e9dcae3e7e2c2384d988993dc0af9--
+
+
+--1733785209-eximdsn-1348579962--

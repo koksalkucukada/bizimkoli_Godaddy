@@ -1,0 +1,47 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id SPDJFlzKtWnqyzUAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 14 Mar 2026 13:51:40 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 14 Mar 2026 13:51:40 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w1VxU-0000000Enw9-17aw
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 14 Mar 2026 13:51:40 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w1VxU-0000000Enw2-0zBr@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w1VxU-0000000Enw9-17aw@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 14 Mar 2026 13:51:40 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?RWR3YXJkVHV0J2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Sat, 14 Mar 2026 20:51:40 +0000
+From: =?UTF-8?B?RWR3YXJkVHV0?=<kirvvv02@gmail.com>
+Reply-To: =?UTF-8?B?RWR3YXJkVHV0?=<kirvvv02@gmail.com>
+Return-Path: kirvvv02@gmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_d78e2c67a0b05ac973f43abe7cef322f"
+Message-Id: <E1w1VxU-0000000Enw2-0zBr@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_d78e2c67a0b05ac973f43abe7cef322f
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Ребята, кто работает в конкурентных нишах, советую изучить не только методы накрутки, но и способы защиты от неё. В этой статье есть отличный блок про Cloudflare и antibot.cloud: https://workspace.ru/blog/nakrutka-povedencheskih-faktorov-kak-nakrutit-pf_2/ . Конкуренты могут заказать негативную накрутку на ваш сайт, и это реальная угроза. Автор даёт конкретные настройки, как отсеивать ботов и защищать трафик. Очень вовремя наткнулся, уже взял на заметку.
+------=_NextPart_d78e2c67a0b05ac973f43abe7cef322f--
+

@@ -1,0 +1,61 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id sLEcLA4jtmnOMD4Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 14 Mar 2026 20:10:06 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 14 Mar 2026 20:10:06 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w1bri-0000000H7Az-2TXW
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 14 Mar 2026 20:10:06 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w1bri-0000000H7Au-2M1A@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w1bri-0000000H7Az-2TXW@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 14 Mar 2026 20:10:06 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?UGF0cmlja1JpeidkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Sun, 15 Mar 2026 03:10:06 +0000
+From: =?UTF-8?B?UGF0cmlja1Jpeg==?=<serj-luzan98@mail.ru>
+Reply-To: =?UTF-8?B?UGF0cmlja1Jpeg==?=<serj-luzan98@mail.ru>
+Return-Path: serj-luzan98@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_457c6ff68ca5b04a5fe8b7e24bc92efe"
+Message-Id: <E1w1bri-0000000H7Au-2M1A@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_457c6ff68ca5b04a5fe8b7e24bc92efe
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Длина прямого участка L = 1250 мм Диаметр D, мм Толщина t, мм Площадь, м2 100 1 0,393 125 1,0; 1,2 0,491 140 1,0; 1,2 0,55 160 1,0; 1,2 0,628 180 1,0; 1,2 0,707 200 От 1,0 до 2,0 0,785 225 От 1,0 до 2,0 0,884 250 От 1,0 до 3,0 0,982 280 От 1,0 до 3,0 1,1 315 От 1,0 до 3,0 1,237 355 От 1,0 до 3,0 1,394 400 От 1,0 до 3,0 1,571 450 От 1,0 до 3,0 1,767 500 От 1,0 до 3,0 1,963 560 От 1,0 до 3,0 2,199 630 От 1,0 до 3,0 2,474 710 От 1,0 до 3,0 2,788 800 От 1,0 до 3,0 3,141 900 От 1,0 до 3,0 3,534 1000 От 1,0 до 3,0 3,927 1120 От 1,0 до 3,0 4,398 1250 От 1,0 до 3,0 4,909 https://svk27.ru/about
+ 
+В наличии Опт / Розница 17 https://svk27.ru/contacts
+ 11 https://svk27.ru/katalog/deflektory
+ 25 https://svk27.ru/katalog/germodveri
+ 
+Воздуховоды прямоугольные сварные из чёрной стали Меньшая сторона, мм Большая сторона, мм Толщина металла, мм Длина 1500 мм Длина 1250 мм Площадь поверхности, м 2 Площадь поверхности, м 2 250 250 От 1,0 до 3,0 1,50 1,25 300 1,65 1,39 400 1,95 1,63 500 2,25 1,88 600 2,55 2,13 800 3,15 2,63 300 300 От 1,0 до 3,0 1,80 1,50 400 2,10 1,75 500 2,40 2,00 600 2,70 2,25 800 3,30 2,75 1000 3,90 3,25 400 400 От 1,0 до 3,0 2,40 2,00 500 2,70 2,25 600 3,00 2,50 800 3,60 3,00 1000 4,20 3,50 1200 4,80 4,00 1400 5,40 4,50 500 500 От 1,0 до 3,0 3,00 2,50 600 3,30 2,75 800 3,90 3,25 1000 4,50 3,75 1200 5,10 4,25 1400 5,70 4,75 600 600 От 1,0 до 3,0 3,60 3,00 800 4,20 3,50 1000 4,80 4,00 1200 5,40 4,50 1400 6,00 5,00 1600 6,60 5,50 1800 7,20 6,00 800 800 От 1,0 до 3,0 4,80 4,00 1000 5,40 4,50 1200 6,00 5,00 1400 6,60 5,50 1600 7,20 6,00 1  Стандартные длины данных воздуховодов 1250 мм и 1500 мм https://svk27.ru/katalog/izdeliya-iz-metalla-po-vashim-eskizam
+ 
+Применение: 
+от 900 руб /м2 https://svk27.ru/katalog/svarnye-vozduhovody-aspiraciya-dymoudalenie
+ 
+Материал и толщина материала используемые для изготовления: сталь рулонная холоднокатаная от 1,0 до 1,4 мм https://svk27.ru/katalog/drossel-klapany
+  сталь листовая горячекатаная от 1,5 до 5,0 мм https://svk27.ru/katalog/izdeliya-iz-metalla-po-vashim-eskizam
+ 
+
+------=_NextPart_457c6ff68ca5b04a5fe8b7e24bc92efe--
+

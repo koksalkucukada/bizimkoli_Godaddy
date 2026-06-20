@@ -1,0 +1,60 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id CLnIAkPKXGnkHTUAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 06 Jan 2026 01:39:31 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 06 Jan 2026 01:39:31 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.98.2)
+	id 1vd2bC-0000000EbaS-3w4N
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 06 Jan 2026 01:39:31 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vd2bC-0000000EbaM-3oYB@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vd2bC-0000000EbaS-3w4N@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 06 Jan 2026 01:39:30 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?QnVkZHlQcmFreSdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Tue, 06 Jan 2026 08:39:30 +0000
+From: =?UTF-8?B?QnVkZHlQcmFreQ==?=<dolnovam@mail.ru>
+Reply-To: =?UTF-8?B?QnVkZHlQcmFreQ==?=<dolnovam@mail.ru>
+Return-Path: dolnovam@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_9f368b83aa5452955d8b4814f7847d2e"
+Message-Id: <E1vd2bC-0000000EbaM-3oYB@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_9f368b83aa5452955d8b4814f7847d2e
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Очевидно, что если пользователь его ввел, то он хочет заказать доставку пиццы в том городе/местоположении, в котором он находится https://proffseo.ru/
+  К примеру, это может быть Москва или Санкт-Петербург https://proffseo.ru/privacy
+  На иллюстрации видно, что результаты выдачи абсолютно разные: 
+Это интересно https://proffseo.ru/
+ 
+Первый эффект от продвижения вашего сайта по России проявится сразу после оптимизации https://proffseo.ru/
+  Через 90 дней ожидаемая видимость ключевиков в поиске составит до 60-80%. 
+Link-менеджер https://proffseo.ru/prodvizhenie-sajtov-po-moskve
+ 
+Глубокое погружение в специфику бизнеса https://proffseo.ru/kontakty
+ 
+Этапы SEO-продвижения сайта компании в регионы и другие города России https://proffseo.ru/prodvizhenie-zarubezhnykh-sajtov
+ 
+
+------=_NextPart_9f368b83aa5452955d8b4814f7847d2e--
+

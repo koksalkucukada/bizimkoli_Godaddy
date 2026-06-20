@@ -1,0 +1,46 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id zNomO/mcuWnIPBkAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 17 Mar 2026 11:27:05 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 17 Mar 2026 11:27:06 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w2Z8D-00000006wGQ-3clb
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 17 Mar 2026 11:27:05 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w2Z8D-00000006wGH-3Wv2@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w2Z8D-00000006wGQ-3clb@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 17 Mar 2026 11:27:05 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?RmxveWRrZW0nZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Tue, 17 Mar 2026 18:27:05 +0000
+From: =?UTF-8?B?RmxveWRrZW0=?=<kirvvv02@gmail.com>
+Reply-To: =?UTF-8?B?RmxveWRrZW0=?=<kirvvv02@gmail.com>
+Return-Path: kirvvv02@gmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_ed46a25c9e987476acb680340e1a2d4b"
+Message-Id: <E1w2Z8D-00000006wGH-3Wv2@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_ed46a25c9e987476acb680340e1a2d4b
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Р’СЃРµРј РїСЂРёРІРµС‚! Р”РµР»СЋСЃСЊ РЅР°Р№РґРµРЅРЅС‹Рј РјР°С‚РµСЂРёР°Р»РѕРј. РЎС‚Р°С‚СЊСЏ РїСЂРѕ РїСЂРѕРґРІРёР¶РµРЅРёРµ СЃР°Р№С‚РѕРІ Рё СЂР°Р·РІРёС‚РёРµ Р±РёР·РЅРµСЃР° РІ РёРЅС‚РµСЂРЅРµС‚Рµ. РҐРѕСЂРѕС€РёР№ Р±Р°Р·РѕРІС‹Р№ РѕР±Р·РѕСЂ СЃ Р°РєС†РµРЅС‚РѕРј РЅР° РєРѕРјРїР»РµРєСЃРЅС‹Р№ РїРѕРґС…РѕРґ: SEO, РєРѕРЅС‚РµРєСЃС‚, SMM, Р°РЅР°Р»РёС‚РёРєР°. РћСЃРѕР±РµРЅРЅРѕ РїРѕСЂР°РґРѕРІР°Р» СЂР°Р·РґРµР» РїСЂРѕ С‡Р°СЃС‚С‹Рµ РѕС€РёР±РєРё вЂ” РїРѕР»РµР·РЅРѕ РґР»СЏ СЃР°РјРѕРїСЂРѕРІРµСЂРєРё. Р’РѕС‚ СЃСЃС‹Р»РєР° РґР»СЏ С‚РµС…------=_NextPart_ed46a25c9e987476acb680340e1a2d4b--
+

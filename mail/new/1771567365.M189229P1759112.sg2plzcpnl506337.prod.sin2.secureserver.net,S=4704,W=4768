@@ -1,0 +1,64 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id uKn9CQX5l2mI1xoAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Thu, 19 Feb 2026 23:02:45 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Thu, 19 Feb 2026 23:02:45 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vtJbB-00000007O0m-0LqI
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Thu, 19 Feb 2026 23:02:45 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vtJbB-00000007O0d-0GV7@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vtJbB-00000007O0m-0LqI@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Thu, 19 Feb 2026 23:02:45 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?RGFubnlGdXMnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Fri, 20 Feb 2026 06:02:44 +0000
+From: =?UTF-8?B?RGFubnlGdXM=?=<guerfupe@mail.ru>
+Reply-To: =?UTF-8?B?RGFubnlGdXM=?=<guerfupe@mail.ru>
+Return-Path: guerfupe@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_050a889d7fd9b25f2dc21572dc7fe23c"
+Message-Id: <E1vtJbB-00000007O0d-0GV7@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_050a889d7fd9b25f2dc21572dc7fe23c
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Ингредиенты для автомата: 
+• Выдача охлажденной газированной воды https://vendavtomat.ru/napolnitel_mekhanicheskih_avtomatov/zhevatelnaya_rezinka/zavodnoj_apelsin_22mm
+ 
+Производитель: Россия, ТУ-5151-002-30377972-2012 Артикул: Длина: 0 https://vendavtomat.ru/napolnitel_mekhanicheskih_avtomatov/zhevatelnaya_rezinka/zhevatelnaya_rezinka_dlya_torgovyh_avtomatov_22_mm_sladkaya_vata
+ 44 м Ширина: 0 https://vendavtomat.ru/zapchasti-i-raskhodniki-dlya-snekovyh-apparatov
+ 66 м Высота: 1 https://vendavtomat.ru/napolnitel_mekhanicheskih_avtomatov/lizun_mysh_k28
+ 65 м Вес: 120 кг https://vendavtomat.ru/zhivotnye
+ 
+Что можно сделать, если проблема повторяется https://vendavtomat.ru/mekhanicheskih-avtomatov
+ 
+Новости Аналитика Маркет Маркет Заполняшки Прайс-лист Компании на Яндекс https://vendavtomat.ru/zhevatelnaya_rezinka/napolnitel_mekhanicheskih_avtomatov/lizun_mysh
+ Карте Каталог компаний Вендинговое оборудование Инструкции Услуги Новинки Отзывы Оборудование с видео Акции Каталог вендингового оборудования Кофейные аппараты Снековые автоматы Вендинговые магазины Торговые автоматы пищевых продуктов Автоматы напитков Механические торговые автоматы Платежные терминалы и киоски Автоматы услуг Детские вендинговые автоматы Автоматы по продаже вещей Дополнительное оборудование Платежные системы Телеметрия Роботы Новинки Российские вендинговые аппараты О вендинговых аппаратах Вендинг для начин� Компас Вендинг-Форум Тендеры Компании на Яндекс https://vendavtomat.ru/napolnitel_mekhanicheskih_avtomatov/bahily_v_kapsule
+ Карте Сумма прописью Глобальный поиск по порталу Яндекс https://vendavtomat.ru/index.php?route=product/category&path=25_74
+ Поиск https://vendavtomat.ru/igrushki_v_kapsule_28mm_34mm/myach_futbolnyj_k28
+ 
+Автомат газированной воды «ИСТОК» АГВ-100 https://vendavtomat.ru/zhevatelnaya_rezinka
+ 
+
+------=_NextPart_050a889d7fd9b25f2dc21572dc7fe23c--
+

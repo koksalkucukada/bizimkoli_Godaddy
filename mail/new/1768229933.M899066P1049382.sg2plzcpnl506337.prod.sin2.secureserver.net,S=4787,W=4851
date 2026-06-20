@@ -1,0 +1,64 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id sHqHNC0MZWkmAxAAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Mon, 12 Jan 2026 07:58:53 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Mon, 12 Jan 2026 07:58:53 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.98.2)
+	id 1vfJNd-00000004P1M-3Lyb
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Mon, 12 Jan 2026 07:58:53 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vfJNd-00000004P1H-3Gmm@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vfJNd-00000004P1M-3Lyb@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Mon, 12 Jan 2026 07:58:53 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TGxveWRMaXAnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Mon, 12 Jan 2026 14:58:53 +0000
+From: =?UTF-8?B?TGxveWRMaXA=?=<deacren@mail.ru>
+Reply-To: =?UTF-8?B?TGxveWRMaXA=?=<deacren@mail.ru>
+Return-Path: deacren@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_e05d27b6e1aa900fed671793d832e19c"
+Message-Id: <E1vfJNd-00000004P1H-3Gmm@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_e05d27b6e1aa900fed671793d832e19c
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Изготовление кухни под заказ по вашему дизайн-проекту https://goldsosna.ru/foto/photo/stilnaya-polka-dlya-dachi-iz-sosny/
+ 
+Мебель из массива дерева https://goldsosna.ru/komod-grin-dey/
+ 
+Консультация специалиста https://goldsosna.ru/stul-neapol/
+ 
+При трудностях в выборе через интернет Вам помогут наши консультанты – свяжитесь со специалистом Мосдрев через форму обратной связи или по указанным телефонам https://goldsosna.ru/komod-valensiya-2-1/
+  Наш мебельный салон, где представлены выставочные образцы, консультанты также быстро придут на помощь и расскажут все о материалах, фурнитуре, а также возможных цветах корпуса и обивки https://goldsosna.ru/polka-knizhnaya-800x600-dobryy-master/
+ 
+Мебель, созданная нами — это уникальные изделия ручной работы, выполненные из массива дерева, украшенного искусной художественной резьбой, кованым металлом, витражным стеклом, керамикой и кожей https://goldsosna.ru/konsol-kr49/
+  При изготовлении, не используется ДСП, пластик или другие материалы искусственного происхождения https://goldsosna.ru/stol-pismennyy-rauna-08-2-kh-tumbovyy-belyy-vosk-ukv/
+  Наша мебель не только эксклюзивна — она экологична и абсолютно безопасна, поскольку мы являемся поставщиками https://goldsosna.ru/shkaf-nastennyy-30-gretta/
+  Сушка древесины производится в итальянских сушильных камерах до влажности 8-9% https://goldsosna.ru/krovat-sielo-77322-90x200/
+  Наносим профессиональные лакокрасочные материалы и масла от лучших итальянских и немецких производителей — Sayerlack, Borma, Herlac https://goldsosna.ru/blog/poleznye-svoystva-sosny/
+  Именно поэтому мы уверены в высочайшем качестве своих изделий! 
+Интернет-магазин мебели из массива дерева https://goldsosna.ru/tumba-razdelochnaya-billot-97/
+ 
+
+------=_NextPart_e05d27b6e1aa900fed671793d832e19c--
+

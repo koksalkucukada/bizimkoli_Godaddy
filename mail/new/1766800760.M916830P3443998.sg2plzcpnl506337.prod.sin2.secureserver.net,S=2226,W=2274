@@ -1,0 +1,48 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id eTd2NXg9T2kejTQAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Fri, 26 Dec 2025 18:59:20 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Fri, 26 Dec 2025 18:59:20 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.98.2)
+	id 1vZJaS-0000000ERw1-3G8M
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Fri, 26 Dec 2025 18:59:20 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vZJaS-0000000ERvu-3AAp@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vZJaS-0000000ERw1-3G8M@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Fri, 26 Dec 2025 18:59:20 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?SGVsZW56ZXInZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Sat, 27 Dec 2025 01:59:20 +0000
+From: =?UTF-8?B?SGVsZW56ZXI=?=<turkishop.p.ing.8@gmail.com>
+Reply-To: =?UTF-8?B?SGVsZW56ZXI=?=<turkishop.p.ing.8@gmail.com>
+Return-Path: turkishop.p.ing.8@gmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_5832a26c9bccb0b395f4b89b328e7982"
+Message-Id: <E1vZJaS-0000000ERvu-3AAp@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_5832a26c9bccb0b395f4b89b328e7982
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Harika soylendi! Vydal?! Ve son olarak - al?sveris planlar?ndaysa, Turk kurk atolyeleri ayr? bir ziyarete deger.
+
+------=_NextPart_5832a26c9bccb0b395f4b89b328e7982--
+

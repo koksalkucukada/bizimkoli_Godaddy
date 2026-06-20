@@ -1,0 +1,47 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 8ECOHQOdgGkH7wMAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Mon, 02 Feb 2026 05:48:03 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Mon, 02 Feb 2026 05:48:03 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vmtLX-000000016Ah-1fv5
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Mon, 02 Feb 2026 05:48:03 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vmtLX-000000016Aa-1aIK@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vmtLX-000000016Ah-1fv5@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Mon, 02 Feb 2026 05:48:03 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?SXNhYmVsbGFwZWVyZTE1ODMnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Mon, 02 Feb 2026 12:48:03 +0000
+From: =?UTF-8?B?SXNhYmVsbGFwZWVyZTE1ODM=?=<emmahep624465@hotmail.com>
+Reply-To: =?UTF-8?B?SXNhYmVsbGFwZWVyZTE1ODM=?=<emmahep624465@hotmail.com>
+Return-Path: emmahep624465@hotmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_d4bfb5be75a87956121d3379eec1df1c"
+Message-Id: <E1vmtLX-000000016Aa-1aIK@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_d4bfb5be75a87956121d3379eec1df1c
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Tired of being good, I want to show you my dark side.   -  telegra.ph/Enter-01-31?peere 
+------=_NextPart_d4bfb5be75a87956121d3379eec1df1c--
+

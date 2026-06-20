@@ -1,0 +1,52 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id SLF2MP4k6GlfPDsAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 21 Apr 2026 18:31:42 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 21 Apr 2026 18:31:42 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wFMRK-0000000GHzD-2yRM
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 21 Apr 2026 18:31:42 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wFMRK-0000000GHz8-2uKf@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wFMRK-0000000GHzD-2yRM@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 21 Apr 2026 18:31:42 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Zml4Vm94J2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Wed, 22 Apr 2026 01:31:42 +0000
+From: =?UTF-8?B?Zml4Vm94?=<raregreen@inbox.lv>
+Reply-To: =?UTF-8?B?Zml4Vm94?=<raregreen@inbox.lv>
+Return-Path: raregreen@inbox.lv
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_09219a6e03ec1345210b574d16fb54b2"
+Message-Id: <E1wFMRK-0000000GHz8-2uKf@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_09219a6e03ec1345210b574d16fb54b2
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+ 
+Между прочим, если вас интересует Пензенская область - районы, экономика и инфраструктура 2024, загляните сюда.  
+ 
+Вот, можете почитать: 
+ 
+https://obves63.ru/news/penzenskaya-oblast-rajony-ekonomika-i-infrastruktura-2024-sistemnyj-obzor/ 
+------=_NextPart_09219a6e03ec1345210b574d16fb54b2--
+

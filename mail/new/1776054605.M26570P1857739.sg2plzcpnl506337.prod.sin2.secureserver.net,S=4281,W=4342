@@ -1,0 +1,61 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id KI28OExx3GnLWBwAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sun, 12 Apr 2026 21:30:05 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sun, 12 Apr 2026 21:30:05 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wC8w0-00000007nQ3-2oxs
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sun, 12 Apr 2026 21:30:04 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wC8w0-00000007nPh-2VGS@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wC8w0-00000007nQ3-2oxs@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sun, 12 Apr 2026 21:30:04 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?QnJ5YW5Tb3VybydkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Mon, 13 Apr 2026 04:30:03 +0000
+From: =?UTF-8?B?QnJ5YW5Tb3Vybw==?=<nikolaii-shevcov@mail.ru>
+Reply-To: =?UTF-8?B?QnJ5YW5Tb3Vybw==?=<nikolaii-shevcov@mail.ru>
+Return-Path: nikolaii-shevcov@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_1bd197ee0ed334a7cda439ac76390fb9"
+Message-Id: <E1wC8w0-00000007nPh-2VGS@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_1bd197ee0ed334a7cda439ac76390fb9
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Дизайн-проект «Престижный» 
+Дизайн интерьера https://si-design.ru/reutov
+ 
+Полный дизайн-проект включает: — Обмерный план — План демонтажа (при необходимости) — План монтажа (при необходимости) — Обмерный план после перепланировки (ведомость дверей) — План расстановки мебели с размерами — План напольных покрытий — План теплого пола — Схема размещения санитарно-технического оборудования — План гидроизоляции влажных зон — План потолка — План Электроосвещения — План привязки к выключателям — План электрооборудования — Ведомость электротехнического оборудования — План развертки стен (по каждому помещению)  оборудования — Технические характеристики бытовой техники — Визуализации не менее 2 шт на 1 комнату https://si-design.ru/forest
+ 
+Переходите в Telegram, активируйте бота и скачайте руководство https://si-design.ru/nakhabino
+ 
+Дизайнеры ReRooms – команда профессионалов, знающих свое дело https://si-design.ru/page34457399.html
+  Мы тщательно проверяем навыки каждого специалиста https://si-design.ru/balance
+  Наши дизайнеры посещают профильные московские выставки и семинары, постоянно учатся и развивают свои навыки https://si-design.ru/eurodvushka
+  Это креативщики, влюбленные в свою работу https://si-design.ru/o-nas
+ 
+Цена за квартиру-студию https://si-design.ru/tushino-2018
+ 
+
+------=_NextPart_1bd197ee0ed334a7cda439ac76390fb9--
+

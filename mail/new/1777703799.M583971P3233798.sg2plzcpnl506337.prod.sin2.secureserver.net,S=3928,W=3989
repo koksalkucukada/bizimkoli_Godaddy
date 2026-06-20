@@ -1,0 +1,61 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 6Wd9Ineb9WkGWDEAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Fri, 01 May 2026 23:36:39 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Fri, 01 May 2026 23:36:39 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wJ3xv-0000000DZFX-1i0j
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Fri, 01 May 2026 23:36:39 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wJ3xv-0000000DZFE-1bdN@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wJ3xv-0000000DZFX-1i0j@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Fri, 01 May 2026 23:36:39 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?U2NvdHRCb3gnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Sat, 02 May 2026 06:36:39 +0000
+From: =?UTF-8?B?U2NvdHRCb3g=?=<margarita.stolyarova.26.05.1995@mail.ru>
+Reply-To: =?UTF-8?B?U2NvdHRCb3g=?=<margarita.stolyarova.26.05.1995@mail.ru>
+Return-Path: margarita.stolyarova.26.05.1995@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_3f15a840d303a1c1f7492962b3b6af99"
+Message-Id: <E1wJ3xv-0000000DZFE-1bdN@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_3f15a840d303a1c1f7492962b3b6af99
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Конечно, именно для этого сотрудник приедет к вам, осмотрит участок, отметит все его особенности, проведет съемку, после чего за дело возьмутся дизайнеры, которые «нарисуют» несколько эскизов и вышлют вам на согласование https://berezov-lsk.ru/
+  На самом деле, особых ограничений нет (за исключением каких-либо топографических характеристик) для реализации нет: вы сможете выбрать отдельные детали из всех планов и объединить их в один https://berezov-lsk.ru/
+  Наши специалисты с радостью обсудят с вами ваши задумки и помогут воплотить их в жизнь https://berezov-lsk.ru/
+ 
+Выбор и согласование используемых материалов https://berezov-lsk.ru/
+ 
+Комплекс мер по созданию условий для основных работ по озеленению и благоустройству загородного участка https://berezov-lsk.ru/
+  Сдача объекта Заказчику в назначенный срок с соблюдением всех дедлайнов https://berezov-lsk.ru/
+ 
+Работы выполнены 74 дня https://berezov-lsk.ru/
+ 
+Места, где вы мечтали побывать: 
+Выезд специалистов на объект для предварительного анализа, выполнение замеров https://berezov-lsk.ru/
+ 
+
+------=_NextPart_3f15a840d303a1c1f7492962b3b6af99--
+

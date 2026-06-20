@@ -1,0 +1,59 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id MKSKAGt3X2lf3j8Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Thu, 08 Jan 2026 02:22:51 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Thu, 08 Jan 2026 02:22:51 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.98.2)
+	id 1vdmEE-0000000HaBp-3nI3
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Thu, 08 Jan 2026 02:22:50 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vdmEE-0000000HaBi-3hsV@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vdmEE-0000000HaBp-3nI3@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Thu, 08 Jan 2026 02:22:50 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?QnVkZHlQcmFreSdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Thu, 08 Jan 2026 09:22:50 +0000
+From: =?UTF-8?B?QnVkZHlQcmFreQ==?=<dolnovam@mail.ru>
+Reply-To: =?UTF-8?B?QnVkZHlQcmFreQ==?=<dolnovam@mail.ru>
+Return-Path: dolnovam@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_39c60b094af38f8c587990d4f78345c0"
+Message-Id: <E1vdmEE-0000000HaBi-3hsV@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_39c60b094af38f8c587990d4f78345c0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Важно понимать – геоНЕзависимый проект в региональной выдаче изначально проигрывает всем местным сайтам и магазинам… https://proffseo.ru/
+ 
+Продвижение по России https://proffseo.ru/prodvizhenie-sajtov-po-rf
+ 
+Мы предлагаем финансовые гарантии достижения результата в раскрутке сайта в поисковых системах https://proffseo.ru/prodvizhenie-sajtov-po-rf
+  Прогноз роста позиций фиксируется в договоре, обеспечивая прозрачность и уверенность в наших обязательствах https://proffseo.ru/privacy
+ 
+Мы довольны результатами работы с командой i-Media https://proffseo.ru/prodvizhenie-angloyazychnykh-sajtov
+  Спасибо команде за бдительность и внимание к проекту! 
+Обращайтесь только к профессионалам https://proffseo.ru/prodvizhenie-sajtov-po-rf
+ 
+В нашей команде: 
+
+------=_NextPart_39c60b094af38f8c587990d4f78345c0--
+

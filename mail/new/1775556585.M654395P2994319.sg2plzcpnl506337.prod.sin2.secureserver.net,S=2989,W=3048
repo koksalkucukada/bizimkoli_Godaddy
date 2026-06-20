@@ -1,0 +1,59 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id ENOgJunX1GmPsC0Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 07 Apr 2026 03:09:45 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 07 Apr 2026 03:09:45 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wA3NR-0000000CZZE-25cn
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 07 Apr 2026 03:09:45 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wA3NR-0000000CZZ8-1vsB@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wA3NR-0000000CZZE-25cn@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 07 Apr 2026 03:09:45 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRpZXBlJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Tue, 07 Apr 2026 10:09:45 +0000
+From: =?UTF-8?B?TWljaGFlbGRpZXBl?=<yulyagabipo@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRpZXBl?=<yulyagabipo@mail.ru>
+Return-Path: yulyagabipo@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_9d43929076e306a5b093bc44b55512b3"
+Message-Id: <E1wA3NR-0000000CZZ8-1vsB@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_9d43929076e306a5b093bc44b55512b3
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Мы не даем гарантий сроком более 6 месяцев (такое обещают только мошенники), а также в случае обработки только одного помещения в пределах квартиры или дома https://dez-spasatel.ru/actions/
+ 
+Компетентность и мастерство Знание законодательства Ресурсы https://dez-spasatel.ru/dezinsekciya/mol/
+ 
+Дезинфекция квартир https://dez-spasatel.ru/articles/kleshchi/ukus-kleshcha/
+ 
+ПОДОРОБНЕЕ О СЭС ВАО https://dez-spasatel.ru/articles/tarakany/
+ 
+Уничтожение укрытий и заманивание грызунов https://dez-spasatel.ru/articles/tarakany/lovushki-dlya-tarakanov/
+ 
+Качественные препараты https://dez-spasatel.ru/articles/
+ 
+
+------=_NextPart_9d43929076e306a5b093bc44b55512b3--
+

@@ -1,0 +1,63 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id iNtMDF0ic2lr6gUAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Fri, 23 Jan 2026 00:25:17 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Fri, 23 Jan 2026 00:25:17 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vjBXh-00000001cqX-00qi
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Fri, 23 Jan 2026 00:25:17 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vjBXg-00000001cqH-47P8@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vjBXh-00000001cqX-00qi@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Fri, 23 Jan 2026 00:25:17 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRhTCdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Fri, 23 Jan 2026 07:25:16 +0000
+From: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Return-Path: natulya.fedosova.96@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_d50b96a02a73232958c9329f46de38d1"
+Message-Id: <E1vjBXg-00000001cqH-47P8@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_d50b96a02a73232958c9329f46de38d1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Напитки – от 100 рублей https://shcherbinins.ru/contacts
+ 
+Если при подготовке к конференции вы забыли об организации кофе-брейка, обратитесь в нашу кейтеринговую компанию https://shcherbinins.ru/contacts
+  В меню есть сеты фуршетных закусок и готовых блюд на любой вкус https://shcherbinins.ru/
+ 
+648 руб./чел https://shcherbinins.ru/uslugy
+ 
+Выездной фуршет https://shcherbinins.ru/
+ 
+Поиск кейтеринговых агентств: у нас свыше 1200 партнеров https://shcherbinins.ru/aboutus
+  Доставка кейтеринга в Москве: в меню более 11 000 блюд https://shcherbinins.ru/uslugy
+  Организация обслуживания на мероприятиях: включайте в заказ на кейтеринг работу официантов, барменов и поваров https://shcherbinins.ru/menu
+  Организация питания в офисах и на предприятиях: ваши сотрудники всегда будут сыты https://shcherbinins.ru/aboutus
+ 
+Обслуживание https://shcherbinins.ru/menu
+ 
+
+------=_NextPart_d50b96a02a73232958c9329f46de38d1--
+

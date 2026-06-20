@@ -1,0 +1,52 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id +OilLPkWsGmtyyUAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 10 Mar 2026 06:04:57 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 10 Mar 2026 06:04:57 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1vzwld-0000000AOMv-2Ws3
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 10 Mar 2026 06:04:57 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vzwld-0000000AOMp-2PCt@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vzwld-0000000AOMv-2Ws3@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 10 Mar 2026 06:04:57 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?UnRlQW50b3VyYSdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Tue, 10 Mar 2026 13:04:57 +0000
+From: =?UTF-8?B?UnRlQW50b3VyYQ==?=<222@2mail2.ru>
+Reply-To: =?UTF-8?B?UnRlQW50b3VyYQ==?=<222@2mail2.ru>
+Return-Path: 222@2mail2.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_7e86ff5937530b944b281f7ff3ac5ad1"
+Message-Id: <E1vzwld-0000000AOMp-2PCt@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_7e86ff5937530b944b281f7ff3ac5ad1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Det finnes boker du blar gjennom og glemmer neste dag. Og sa finnes det boker som far deg til a stoppe opp, puste ut og bare sitte der en stund. "Bykatter" av Yael Bergstein er den andre typen. Jeg apnet den en kveld, tenkte jeg skulle bla litt for leggetid. En time senere vaknet jeg opp med tarer i oynene og anelse om hvorfor. Det skjer ikke noe spesielt i den. Bare en katt pa et tak og en liten fugl. Men den treffer deg pa en eller annen mate.  
+ 
+ Det er hele historien. Ingen klissete lykkelig slutt, ingen heroisk redning. Bare hap om at varen en gang kommer. Og det er nok. Sa voksent for en barnebok, men uten a v?re for tungt. 
+ 
+ Teknikken fungerer, ingen lureri. QR-kodene er vevd inn i sidene, animasjonene er korte men stemningsfulle. Katten strekker seg virkelig, fuglen letter virkelig, lov virvler virkelig rundt. Helt sant. Flere detaljer her: . 
+ Har noen andre sett sanne boker? Hva syntes dere? Eller kanskje dere kjenner til lignende utgivelser? Del tankene deres.
+------=_NextPart_7e86ff5937530b944b281f7ff3ac5ad1--
+

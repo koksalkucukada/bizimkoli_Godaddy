@@ -1,0 +1,64 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 4EkUMA6ux2mKQj4Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 28 Mar 2026 03:31:42 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 28 Mar 2026 03:31:42 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w6QxC-0000000H7d3-2orR
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 28 Mar 2026 03:31:42 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w6QxC-0000000H7cv-2gek@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w6QxC-0000000H7d3-2orR@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 28 Mar 2026 03:31:42 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWFya3VzZ29uJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Sat, 28 Mar 2026 10:31:42 +0000
+From: =?UTF-8?B?TWFya3VzZ29u?=<profconbu_64@mail.ru>
+Reply-To: =?UTF-8?B?TWFya3VzZ29u?=<profconbu_64@mail.ru>
+Return-Path: profconbu_64@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_18dc9b1d1fc4153a322c151f846f4231"
+Message-Id: <E1w6QxC-0000000H7cv-2gek@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_18dc9b1d1fc4153a322c151f846f4231
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Мы применяем только высококачественную пленку, на которую распространяется 15-летняя гарантия https://skyprofi.ru/uslugi/peretjazhka-natjazhnogo-potolka/
+  Установив натяжные потолки в компании «Мастер БОБР», вы получите: 
+Выбор пользователей! Мы дорожим своей репутацией, и это не просто слова https://skyprofi.ru/tkanevye-natyazhnye-potolki/
+  В результате чего, наш рейтинг на Яндекс https://skyprofi.ru/rew/
+ Отзывах стал равен максимуму – 5-ти баллам https://skyprofi.ru/natyazhnye-potolki-zvezdnoe-nebo/
+ 
+Площадь помещения 10 м 2 12 м 2 14 м 2 16 м 2 18 м 2 20 м 2 22 м 2 24 м 2 Стоимость с установкой, руб https://skyprofi.ru/stati/tkanevye-natyazhnye-potolki-foto/
+  7450 5680 8560 6436 9670 7192 9980 7548 10990 8254 11600 8760 12570 9446 13540 10132 https://skyprofi.ru/tipovye-resheniya/natyazhnye-potolki-6m2/
+ 
+Классический https://skyprofi.ru/stati/natyazhnye-potolki-foto-dlya-zala/
+ 
+Оплата по завершении монтажа! 
+Боялись устанавливать натяжные потолки, т https://skyprofi.ru/magazin-natyazhnyh-potolkov/
+ к https://skyprofi.ru/potolki-v-rajonax/natyazhnye-potolki-sestroreck/
+  в квартире потолки очень низкие, а это ведь урезать еще больше https://skyprofi.ru/tipovye-resheniya/natyazhnye-potolki-9m2/
+  Но и красить каждый раз потолок надоело https://skyprofi.ru/3d-natyazhnye-potolki/
+ 
+
+------=_NextPart_18dc9b1d1fc4153a322c151f846f4231--
+

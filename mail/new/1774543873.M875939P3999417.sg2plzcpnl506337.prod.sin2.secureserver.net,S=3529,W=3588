@@ -1,0 +1,59 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id WNUmMwFkxWm5Bj0Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Thu, 26 Mar 2026 09:51:13 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Thu, 26 Mar 2026 09:51:13 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w5nvN-0000000GnKJ-38cp
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Thu, 26 Mar 2026 09:51:13 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w5nvN-0000000GnKB-32zD@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w5nvN-0000000GnKJ-38cp@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Thu, 26 Mar 2026 09:51:13 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?RGFubnlGdXMnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Thu, 26 Mar 2026 16:51:13 +0000
+From: =?UTF-8?B?RGFubnlGdXM=?=<guerfupe@mail.ru>
+Reply-To: =?UTF-8?B?RGFubnlGdXM=?=<guerfupe@mail.ru>
+Return-Path: guerfupe@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_1d9af951365e2aca24b8489ca34197ce"
+Message-Id: <E1w5nvN-0000000GnKB-32zD@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_1d9af951365e2aca24b8489ca34197ce
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Почему именно газированная вода? 
+Такой вариант вендингового бизнеса, придуманный еще во времена СССР, по достоинству оценили многие современные коммерсанты https://vendavtomat.ru/napolnitel_mekhanicheskih_avtomatov/nasekomye_k28
+  Всего один автомат по продаже газированной воды способен приносить своему владельцу существенные дивиденды, а владение одновременно несколькими моделями становятся отличным прибыльным делом https://vendavtomat.ru/zhevatelnaya_rezinka/napolnitel_mekhanicheskih_avtomatov?page=3
+ 
+Охлажденная https://vendavtomat.ru/catalog_torgovyh_avtomatov/mekhanicheskie_avtomaty/mekhanicheskij_torgovyj_avtomat_po_prodazhe_zhvachek_igrushek_myachej_konfet_kraft_cb16
+ 
+Масса: 95 кг https://vendavtomat.ru/siropy-dlya-avtomatov-gazirovannoj-vody?product_id=77
+ 
+Ополаскиватель стаканов – 3800,00 руб https://vendavtomat.ru/siropy-dlya-avtomatov-gazirovannoj-vody?product_id=77
+ 
+Kraft Carbo + Kraft Carbo Top Ингредиенты для автоматов газировки https://vendavtomat.ru/vidy_torgovyh_avtomatov/vendingovyj_kofejnyj_torgovyj_avtomat_vend_corner_i10_vci10
+ 
+
+------=_NextPart_1d9af951365e2aca24b8489ca34197ce--
+

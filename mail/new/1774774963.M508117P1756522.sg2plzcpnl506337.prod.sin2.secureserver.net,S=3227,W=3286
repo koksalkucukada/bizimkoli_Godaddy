@@ -1,0 +1,59 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id AHQJHrPqyGlqzRoAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sun, 29 Mar 2026 02:02:43 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sun, 29 Mar 2026 02:02:43 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w6m2d-00000007NCJ-1c8V
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sun, 29 Mar 2026 02:02:43 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w6m2d-00000007NCE-1Ukd@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w6m2d-00000007NCJ-1c8V@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sun, 29 Mar 2026 02:02:43 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRpZXBlJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Sun, 29 Mar 2026 09:02:43 +0000
+From: =?UTF-8?B?TWljaGFlbGRpZXBl?=<yulyagabipo@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRpZXBl?=<yulyagabipo@mail.ru>
+Return-Path: yulyagabipo@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_be558f0e069ff056852fad8598aed1a5"
+Message-Id: <E1w6m2d-00000007NCE-1Ukd@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_be558f0e069ff056852fad8598aed1a5
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Аккредитованы https://dez-spasatel.ru/articles/
+ 
+Обработка участков от насекомых https://dez-spasatel.ru/articles/klopy/kak-effektivno-izbavitsya-ot-klopov-v-matrase/
+ 
+Это два вида обработки помещения методом микродисперсного распределения по поверхностям специальных препаратов https://dez-spasatel.ru/dezinfekciya/virusy/
+  Мы используем сертифицированные в РФ и ЕС химикаты, которые в случае с недорогим холодным туманом распыляется микроскопическими капельками, а для горячего тумана используется пар (препараты разогреваются до точки кипения). 
+Услуги дезинсекции https://dez-spasatel.ru/dezinfekciya/ventilyatsiya/
+ 
+Уничтожение тараканов https://dez-spasatel.ru/dezinsekciya/
+ 
+Северный округ https://dez-spasatel.ru/articles/tarakany/
+ 
+
+------=_NextPart_be558f0e069ff056852fad8598aed1a5--
+

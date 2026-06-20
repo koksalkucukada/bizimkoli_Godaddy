@@ -1,0 +1,60 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id qDl8JINtbGm7/gQAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 17 Jan 2026 22:20:03 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 17 Jan 2026 22:20:03 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vhLCl-00000001NZI-1vou
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 17 Jan 2026 22:20:03 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vhLCl-00000001NZB-1lxj@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vhLCl-00000001NZI-1vou@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 17 Jan 2026 22:20:03 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Sm9zaHVhZXRlZGUnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Sun, 18 Jan 2026 05:20:03 +0000
+From: =?UTF-8?B?Sm9zaHVhZXRlZGU=?=<gunlekingovertcon@mail.ru>
+Reply-To: =?UTF-8?B?Sm9zaHVhZXRlZGU=?=<gunlekingovertcon@mail.ru>
+Return-Path: gunlekingovertcon@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_f0c288fc94caa19356314061c27e5b2d"
+Message-Id: <E1vhLCl-00000001NZB-1lxj@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_f0c288fc94caa19356314061c27e5b2d
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Ботанический сад https://giacintn.ru/services/terapiya/
+ 
+Брежо Ив Пьер (Франция) 
+м https://giacintn.ru/otzivi/
+  Чертановская https://giacintn.ru/service/gerudoterapija/
+ 
+Измайловская https://giacintn.ru/services/
+ 
+Врач-генетик, кандидат медицинских наук https://giacintn.ru/service/fototerapiya/
+  Стаж работы более 30 лет https://giacintn.ru/service/lechenie-pollinoza/
+ 
+Пн-Пт 00:00-24:00 https://giacintn.ru/service/ustanovka-skob-3to/
+ 
+
+------=_NextPart_f0c288fc94caa19356314061c27e5b2d--
+

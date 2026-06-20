@@ -1,0 +1,64 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id WEJtDKYd2Wky6w8Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Fri, 10 Apr 2026 08:56:22 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Fri, 10 Apr 2026 08:56:22 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wBEDW-00000004NbM-0PbL
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Fri, 10 Apr 2026 08:56:22 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wBEDW-00000004NbE-0IUt@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wBEDW-00000004NbM-0PbL@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Fri, 10 Apr 2026 08:56:22 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Um9uYWxkQXhvcmsnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Fri, 10 Apr 2026 15:56:21 +0000
+From: =?UTF-8?B?Um9uYWxkQXhvcms=?=<konstantinrovini@mail.ru>
+Reply-To: =?UTF-8?B?Um9uYWxkQXhvcms=?=<konstantinrovini@mail.ru>
+Return-Path: konstantinrovini@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_141f5e85bf34a78509509e9e90481a06"
+Message-Id: <E1wBEDW-00000004NbE-0IUt@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_141f5e85bf34a78509509e9e90481a06
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+3 https://kupefurnitur.ru/
+ 2 https://kupefurnitur.ru/
+ 1 https://kupefurnitur.ru/
+  Контрагенты Общества, представленные: 
+Опт 2: 25 https://kupefurnitur.ru/
+ 50р https://kupefurnitur.ru/price
+ 
+Фурнитура для мебели оптом https://kupefurnitur.ru/contact
+ 
+Ответы на часто задаваемые вопросы https://kupefurnitur.ru/
+ 
+Фурнитура для кухни https://kupefurnitur.ru/catalog
+ 
+Любые изделия с дверцами предполагают наличие ручек, продажа мебельной фурнитуры выполняется в обширном ассортименте https://kupefurnitur.ru/catalog
+  Изделия имеют вид кнопок, раковин, планок, они отличаются по размеру и дизайну https://kupefurnitur.ru/price
+  Большая нагрузка требует высокой прочности, поэтому чаще всего реализуют модели из металла https://kupefurnitur.ru/onas
+ 
+
+------=_NextPart_141f5e85bf34a78509509e9e90481a06--
+

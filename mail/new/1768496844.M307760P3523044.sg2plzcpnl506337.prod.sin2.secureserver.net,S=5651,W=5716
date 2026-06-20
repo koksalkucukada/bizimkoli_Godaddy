@@ -1,0 +1,65 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 6JgTEcweaWnkwTUAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Thu, 15 Jan 2026 10:07:24 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Thu, 15 Jan 2026 10:07:24 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vgQoe-0000000EmkP-0mfw
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Thu, 15 Jan 2026 10:07:24 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vgQoe-0000000EmkM-0gSz@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vgQoe-0000000EmkP-0mfw@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Thu, 15 Jan 2026 10:07:24 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?V2lsbGlzc2liJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Thu, 15 Jan 2026 17:07:24 +0000
+From: =?UTF-8?B?V2lsbGlzc2li?=<martakalinina84@mail.ru>
+Reply-To: =?UTF-8?B?V2lsbGlzc2li?=<martakalinina84@mail.ru>
+Return-Path: martakalinina84@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_5bc6d43de5e81292bd9d1c29d1adb376"
+Message-Id: <E1vgQoe-0000000EmkM-0gSz@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_5bc6d43de5e81292bd9d1c29d1adb376
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+ООО "НПО Техобеспечение" имеет самый большой ассортимент продукции: 
+Преимущества наших гидроцилиндров: Используемые материалы: проверены и мы можем гарантировать качество любого компонента Сертификатами качества https://hydcom.ru/politika-obrabotki-personal-nyh-dannyh
+  Для нас нет ограничений по диаметру поршня, штока, хода штока и грузоподъемности, так как наша компания собственными силами производит гидравлические компоненты для тяжелого машиностроения с больший опытом поставок https://hydcom.ru/politika-obrabotki-personal-nyh-dannyh
+ 
+Производство гидроцилиндров в России осуществляется нашим предприятием на протяжении тридцати лет https://hydcom.ru/politika-obrabotki-personal-nyh-dannyh
+  Созданное в 1989 году на базе Панковского опытного ремонтно-механического завода АО «Гидросила» специализируется на разработке и изготовлении гидроцилиндров на заказ для спецтехники и технологического оборудования, в том числе специальных и эксклюзивных https://hydcom.ru/politika-obrabotki-personal-nyh-dannyh
+ 
+Доставка нашей продукции осуществляется преимущественно до терминала транспортной компанией «Деловые линии», но по договоренности мы готовы осуществить доставку «до двери» вашей компании, включив её в стоимость поставки https://hydcom.ru/
+ 
+Мы изготавливаем качественные рукава высокого давления https://hydcom.ru/politika-obrabotki-personal-nyh-dannyh
+  Без рукавов высокого давления не возможна нормальная работа гидравлических систем и систем водо- и газоснабжения https://hydcom.ru/
+  Рукав высокого давления (рвд) является важнейшей деталью этих систем https://hydcom.ru/politika-obrabotki-personal-nyh-dannyh
+  Первоочередная функция, которую выполняют шланги высокого давления — это равномерное перемещение жидких субстанций под давлением https://hydcom.ru/politika-obrabotki-personal-nyh-dannyh
+  Изготовление рвд, в первую очередь, требует учета эксплуатационных характеристик насоса https://hydcom.ru/
+  Мы учитываем это при производстве рукавов высокого давления, поэтому среди всего ассортимента можно купить рвд, подходящий к тем или иным условиям эксплуатации https://hydcom.ru/
+ 
+КОМПЛЕКТУЮЩИЕ https://hydcom.ru/
+ 
+
+------=_NextPart_5bc6d43de5e81292bd9d1c29d1adb376--
+

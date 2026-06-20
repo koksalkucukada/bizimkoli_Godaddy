@@ -1,0 +1,55 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id aI57Gmsfc2nFlAUAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Fri, 23 Jan 2026 00:12:43 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Fri, 23 Jan 2026 00:12:43 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vjBLX-00000001XGd-1QGB
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Fri, 23 Jan 2026 00:12:43 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vjBLX-00000001XGT-1KcC@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vjBLX-00000001XGd-1QGB@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Fri, 23 Jan 2026 00:12:43 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?SmF6elBsYXlNb3Njb3dfbGFrJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Fri, 23 Jan 2026 07:12:43 +0000
+From: =?UTF-8?B?SmF6elBsYXlNb3Njb3dfbGFr?=<building.sa.l.e.s.ru@gmail.com>
+Reply-To: =?UTF-8?B?SmF6elBsYXlNb3Njb3dfbGFr?=<building.sa.l.e.s.ru@gmail.com>
+Return-Path: building.sa.l.e.s.ru@gmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_dc1e17084ab0d9b29d50952f34126d63"
+Message-Id: <E1vjBLX-00000001XGT-1KcC@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_dc1e17084ab0d9b29d50952f34126d63
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Добрый день! 
+Прошли интересные и долгие праздничные дни, настали рабочие и трудовые будни. 
+А для перезагрузки и восстановления от повседневных дней не хватает интересной и живой джазовой музыки. 
+Да, именно джазовая музыка и живые выступления джаз бэнда приводят в тонус и активируют защитные резервы организма для достижения новых высот в работе. 
+В общем, если вам интересно найти, джазовый коллектив, джаз, джаз бэнд, джаз группа, музыка джаз, джаз каверы и т.д., например: 
+песни группы джаз 
+Тогда вам нужно прямо сейчас перейти на сайт Джаз Плэй Jazz Play и узнать все подробности по концерт джаз оркестра, джаз кавер группа, джаз оркестр, музыканты на мероприятие, джаз концерт, джаз выступление, джаз мероприятие, джаз вечеринка, песни группы джаз в Москве, Московской области и т.д. https://jazzplay.ru/ . 
+Обязательно переходите на сайт джаз группы Jazz Play сохраняйте в закладки и изучайте информацию, не забудьте записать адрес сайта и номер телефона +7 (926) 286-29-24. 
+Всем пока!
+------=_NextPart_dc1e17084ab0d9b29d50952f34126d63--
+

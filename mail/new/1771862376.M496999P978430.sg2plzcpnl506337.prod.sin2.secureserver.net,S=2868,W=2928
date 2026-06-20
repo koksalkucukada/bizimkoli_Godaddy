@@ -1,0 +1,60 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id lnHpGmh5nGn+7Q4Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Mon, 23 Feb 2026 08:59:36 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Mon, 23 Feb 2026 08:59:36 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1vuYLQ-000000046Wt-1SQL
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Mon, 23 Feb 2026 08:59:36 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vuYLQ-000000046Wo-1L3f@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vuYLQ-000000046Wt-1SQL@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Mon, 23 Feb 2026 08:59:36 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Q3JhaWdyYWYnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Mon, 23 Feb 2026 15:59:36 +0000
+From: =?UTF-8?B?Q3JhaWdyYWY=?=<valerakimuvo@mail.ru>
+Reply-To: =?UTF-8?B?Q3JhaWdyYWY=?=<valerakimuvo@mail.ru>
+Return-Path: valerakimuvo@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_8bf7d8f973716b85f3b42038f0b407b6"
+Message-Id: <E1vuYLQ-000000046Wo-1L3f@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_8bf7d8f973716b85f3b42038f0b407b6
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Фабрика Tessarolo https://stosastudio.ru/modnye-italyanskie-kuhni-vzglyad-v-budushhee/
+ 
+Гарантия лучшей цены https://stosastudio.ru/category/stati/page/7/
+ 
+от 435 000 руб./п https://stosastudio.ru/vse-o-dizajne-italyanskoj-kuhni-kombiniruya-krasotu-i-praktichnost/
+  м https://stosastudio.ru/pochemu-kuhni-pod-potolok-populyarnyj-vybor/
+ 
+Быстрый просмотр https://stosastudio.ru/vpechatlyayushhie-kuhni-v-evropejskom-stile/
+ 
+Tessarolo, Италия, классический стиль На заказ https://stosastudio.ru/catalog/arrex-le-cucine-nora/
+ 
+Мебель от фабрики Tessarolo из Италии https://stosastudio.ru/sochetanie-teplyh-i-holodnyh-ottenkov-v-interere-kuhni-klyuch-k-garmonii-i-stilyu/
+ 
+
+------=_NextPart_8bf7d8f973716b85f3b42038f0b407b6--
+

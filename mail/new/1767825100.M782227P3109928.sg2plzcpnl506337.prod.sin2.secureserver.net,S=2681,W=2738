@@ -1,0 +1,57 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id rdCiLczeXmkodC8Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 07 Jan 2026 15:31:40 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 07 Jan 2026 15:31:40 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.98.2)
+	id 1vdc44-0000000D31s-2o4k
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 07 Jan 2026 15:31:40 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vdc44-0000000D31n-2jv5@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vdc44-0000000D31s-2o4k@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 07 Jan 2026 15:31:40 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?WmludGtyb3BEaWV4eSdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Wed, 07 Jan 2026 22:31:40 +0000
+From: =?UTF-8?B?WmludGtyb3BEaWV4eQ==?=<zintkrop@smallbutnaughty.com>
+Reply-To: =?UTF-8?B?WmludGtyb3BEaWV4eQ==?=<zintkrop@smallbutnaughty.com>
+Return-Path: zintkrop@smallbutnaughty.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_f973a33a395b4b367bb08068a2707ba5"
+Message-Id: <E1vdc44-0000000D31n-2jv5@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_f973a33a395b4b367bb08068a2707ba5
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hey there, reader, I just discovered something insanely awesome, I had to pause my life and share immediately. 
+ 
+This thing is a design explosion. It’s packed with color chaos, next-level thinking, and just the right amount of designer madness. 
+ 
+Think I’m kidding? Alright, go look right this moment! 
+ 
+Need more hype? Fine. Imagine a robot designer whipped up a site after reading memes. That’s the frequency this thing of wonder gives. 
+ 
+So don’t be shy, and tattoo the link. Because no lie, this is worth it. 
+ 
+You’re welcome.
+------=_NextPart_f973a33a395b4b367bb08068a2707ba5--
+

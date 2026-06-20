@@ -1,0 +1,58 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id Lm7zM+cKw2mdcwIAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 24 Mar 2026 15:06:31 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 24 Mar 2026 15:06:31 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w59tP-00000000fnC-3DKM
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 24 Mar 2026 15:06:31 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w59tP-00000000fn7-38MG@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w59tP-00000000fnC-3DKM@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 24 Mar 2026 15:06:31 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?RGFubnlGdXMnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Tue, 24 Mar 2026 22:06:31 +0000
+From: =?UTF-8?B?RGFubnlGdXM=?=<guerfupe@mail.ru>
+Reply-To: =?UTF-8?B?RGFubnlGdXM=?=<guerfupe@mail.ru>
+Return-Path: guerfupe@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_5a90c91cdfd44367c3376552aa61e671"
+Message-Id: <E1w59tP-00000000fn7-38MG@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_5a90c91cdfd44367c3376552aa61e671
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Этот стиль мы называем «ретро-хайтек»  https://vendavtomat.ru/snekovye_avtomaty/snekovyj_avtomat_tсn
+ 
+Главная Каталог Сатураторы для бесплатной выдачи воды Автомат газированной воды АГВ-Н-50П https://vendavtomat.ru/zhevatelnaya_rezinka/napolnitel_mekhanicheskih_avtomatov/zhevatelnaya_rezinka_Marshmellou_23mm
+ 
+Платежная система https://vendavtomat.ru/index.php?route=product/category&path=65
+ 
+Аппарат для газирования воды https://vendavtomat.ru/zhevatelnaya_rezinka/siropy-dlya-avtomatov-gazirovannoj-vody?product_id=71
+ 
+Дети больше не покупают жвачку в ваших автоматах? Ее вкус одинаков, неприятен и не меняется в зависимости от цвета жвачки? Вы перестали зарабатывать на жвачке? 
+Есть в наличии https://vendavtomat.ru/cofemachina_jetinno_jl22?manufacturer_id=32
+ 
+
+------=_NextPart_5a90c91cdfd44367c3376552aa61e671--
+

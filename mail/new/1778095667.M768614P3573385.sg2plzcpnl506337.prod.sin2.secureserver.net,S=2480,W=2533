@@ -1,0 +1,53 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 6/0VKzOW+2mJhjYAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 06 May 2026 12:27:47 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 06 May 2026 12:27:47 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wKhuN-0000000Ezaz-2KYD
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 06 May 2026 12:27:47 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wKhuN-0000000Ezat-2BZ0@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wKhuN-0000000Ezaz-2KYD@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 06 May 2026 12:27:47 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?RWR3YXJkIER1YmxpbidkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Wed, 06 May 2026 19:27:47 +0000
+From: =?UTF-8?B?RWR3YXJkIER1Ymxpbg==?=<newenergybrokers@gmail.com>
+Reply-To: =?UTF-8?B?RWR3YXJkIER1Ymxpbg==?=<newenergybrokers@gmail.com>
+Return-Path: newenergybrokers@gmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_69f2686c5cb49f3c5244531e2181303a"
+Message-Id: <E1wKhuN-0000000Ezat-2BZ0@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_69f2686c5cb49f3c5244531e2181303a
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Good morning, 
+I hope you are well. 
+I am reaching out to share a potential investment opportunity currently under consideration which I believe may be of interest to you. 
+If you would be open to learning more, I would welcome a brief reply so we can arrange a short introductory discussion. 
+Kind regards 
+Mr. Edward Dublin 
+edward@edwarddublin.com
+------=_NextPart_69f2686c5cb49f3c5244531e2181303a--
+

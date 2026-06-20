@@ -1,0 +1,63 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 6LyUOTiV42l48REAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 18 Apr 2026 07:29:12 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 18 Apr 2026 07:29:13 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wE6fY-00000004w1T-3fNC
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 18 Apr 2026 07:29:12 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wE6fY-00000004w1Q-3YhK@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wE6fY-00000004w1T-3fNC@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 18 Apr 2026 07:29:12 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?QnVkZHlQcmFreSdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Sat, 18 Apr 2026 14:29:12 +0000
+From: =?UTF-8?B?QnVkZHlQcmFreQ==?=<dolnovam@mail.ru>
+Reply-To: =?UTF-8?B?QnVkZHlQcmFreQ==?=<dolnovam@mail.ru>
+Return-Path: dolnovam@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_d3a9c6bd242d60b5327b244cc7747c5f"
+Message-Id: <E1wE6fY-00000004w1Q-3YhK@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_d3a9c6bd242d60b5327b244cc7747c5f
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Предлагайте проверенную и полезную, экспертную и уникальную информацию в исчерпывающих объемах https://proffseo.ru/prodvizhenie-sajtov-po-rf
+  Запустите всестороннее продвижение сайта по России при помощи: 
+Переходы, звонки и интернет-заказы с брендового трафика – бесплатно https://proffseo.ru/prodvizhenie-angloyazychnykh-sajtov
+ 
+Результаты наших клиентов https://proffseo.ru/kontakty
+ 
+заявок и заказов из поисковых систем https://proffseo.ru/
+ 
+Tagline Awards 2021 https://proffseo.ru/prodvizhenie-zarubezhnykh-sajtov
+ 
+Геозависимые запросы – органическая выдача (SERP) разная для всех регионов https://proffseo.ru/kontakty
+  Пользователи увидят или не увидят ваш сайт в зависимости от того, из какого региона России исходит поисковый запрос https://proffseo.ru/prodvizhenie-angloyazychnykh-sajtov
+  В Яндексе официально заявлено порядка 1250 регионов, но по факту их меньше – приблизительно 90 шт https://proffseo.ru/prodvizhenie-sajtov-po-rf
+  ГеоНЕзависимые запросы – выдача одинакова во всех регионах https://proffseo.ru/prodvizhenie-sajtov-po-rf
+  Это поисковые фразы, которые не привязаны к городам и областям России, универсальны https://proffseo.ru/privacy
+  Также геоНЕзависимая выдача отображается редким пользователям, у которых невозможно определить регион (информация об IP-адресе по каким-то причинам недоступна поисковой системе). 
+
+------=_NextPart_d3a9c6bd242d60b5327b244cc7747c5f--
+

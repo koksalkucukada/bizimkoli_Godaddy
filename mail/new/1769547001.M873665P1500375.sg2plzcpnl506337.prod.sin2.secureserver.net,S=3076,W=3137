@@ -1,0 +1,61 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id kBCAL/kkeWnX5BYAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 27 Jan 2026 13:50:01 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 27 Jan 2026 13:50:01 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vkq0f-00000006MEq-2Hoo
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 27 Jan 2026 13:50:01 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vkq0f-00000006MDn-25Oz@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vkq0f-00000006MEq-2Hoo@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 27 Jan 2026 13:50:01 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRhTCdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Tue, 27 Jan 2026 20:50:01 +0000
+From: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Return-Path: natulya.fedosova.96@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_c2fddee5f0202796d0b455d593539107"
+Message-Id: <E1vkq0f-00000006MDn-25Oz@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_c2fddee5f0202796d0b455d593539107
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+685 руб./чел https://shcherbinins.ru/menu
+ 
+1 080 руб./чел https://shcherbinins.ru/uslugy
+ 
+Бургер-бум на 10 персон https://shcherbinins.ru/menu
+ 
+Ольга, компания Яндекс https://shcherbinins.ru/menu
+ 
+Предоставляем недорогой кейтеринг https://shcherbinins.ru/aboutus
+  Наши цены не превышают среднерыночные, а качество еды неизменно остается на самом высоком уровне https://shcherbinins.ru/aboutus
+ 
+Мы тщательно проверяем предприятия, желающие стать нашими партнерами, поэтому можем смело гарантировать высокое качество услуг https://shcherbinins.ru/menu
+  Это распространяется на любые форматы мероприятий https://shcherbinins.ru/aboutus
+ 
+
+------=_NextPart_c2fddee5f0202796d0b455d593539107--
+

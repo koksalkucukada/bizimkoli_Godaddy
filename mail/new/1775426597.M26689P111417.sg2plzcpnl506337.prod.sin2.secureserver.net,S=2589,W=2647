@@ -1,0 +1,58 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id YFxlASXc0mk5swEAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sun, 05 Apr 2026 15:03:17 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sun, 05 Apr 2026 15:03:17 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w9VYq-00000000TQs-3t2y
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sun, 05 Apr 2026 15:03:16 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w9VYq-00000000TQm-3nrS@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w9VYq-00000000TQs-3t2y@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sun, 05 Apr 2026 15:03:16 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?UGF0cmlja1JpeidkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Sun, 05 Apr 2026 22:03:16 +0000
+From: =?UTF-8?B?UGF0cmlja1Jpeg==?=<serj-luzan98@mail.ru>
+Reply-To: =?UTF-8?B?UGF0cmlja1Jpeg==?=<serj-luzan98@mail.ru>
+Return-Path: serj-luzan98@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_da447cd0c1d50cdc76e43bad6ea460a7"
+Message-Id: <E1w9VYq-00000000TQm-3nrS@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_da447cd0c1d50cdc76e43bad6ea460a7
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Сварные воздуховоды для систем дымоудаления и аспирации https://svk27.ru/
+ 
+Под заказ от 2 дней https://svk27.ru/manufacturing
+ 
+Новосибирск https://svk27.ru/katalog/svarnye-vozduhovody-aspiraciya-dymoudalenie
+ 
+от 1200 руб /м2 https://svk27.ru/katalog/zonty-vytyazhnye
+ 
+от 400 руб https://svk27.ru/katalog/izdeliya-iz-metalla-po-vashim-eskizam
+ 
+Труба вентиляционная 1200 мм (м) 
+
+------=_NextPart_da447cd0c1d50cdc76e43bad6ea460a7--
+

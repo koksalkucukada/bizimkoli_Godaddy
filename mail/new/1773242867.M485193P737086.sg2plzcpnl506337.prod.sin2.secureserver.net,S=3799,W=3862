@@ -1,0 +1,63 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id CAa+GvOJsWk+PwsAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 11 Mar 2026 08:27:47 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 11 Mar 2026 08:27:47 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w0LTP-0000000362e-1MHV
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 11 Mar 2026 08:27:47 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w0LTP-0000000362X-1GK1@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w0LTP-0000000362e-1MHV@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 11 Mar 2026 08:27:47 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWFya3VzZ29uJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Wed, 11 Mar 2026 15:27:47 +0000
+From: =?UTF-8?B?TWFya3VzZ29u?=<profconbu_64@mail.ru>
+Reply-To: =?UTF-8?B?TWFya3VzZ29u?=<profconbu_64@mail.ru>
+Return-Path: profconbu_64@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_35a98799bb04c7469ed2584c7b4e2afa"
+Message-Id: <E1w0LTP-0000000362X-1GK1@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_35a98799bb04c7469ed2584c7b4e2afa
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+У нас довольно интересный ремонт и нам нужны были стильные подходящие потолки https://skyprofi.ru/stati/natjazhnoj-potolok-v-detskoj-komnate/
+ 
+Хит от 1550? м https://skyprofi.ru/trekovoe-osveshhenie-dlya-natyazhnyx-potolkov/
+ п Световые линии на натяжном потолке Хит от 185? м2 Матовые потолки Хит 1290? м https://skyprofi.ru/stati/natyazhnye-potolki-iz-belgii-evropejskoe-kachestvo/
+ п Cкрытый карниз в натяжном потолке Новинка --> 350? м https://skyprofi.ru/garantii/
+ п Контурные потолки 2000? м2 Натяжные тканевые потолки Descor 1300? м https://skyprofi.ru/potolki-v-rajonax/natyazhnye-potolki-v-murino/
+ п Натяжные потолки Eurokraab 1190? м https://skyprofi.ru/stati/natyazhnoj-potolok-v-koridore/
+ п Парящие потолки с подсветкой от 10 000? --> Найди своё решение https://skyprofi.ru/potolki-v-rajonax/natyazhnye-potolki-v-murino/
+ 
+Современный натяжной потолок с треками swg, скрытым карнизом Подробнее https://skyprofi.ru/uslugi/remont-natyazhnyx-potolkov/
+ 
+Долговечность, качество, стиль и приятная стоимость - это про «Невадо»! 
+Прокладку электропроводки и подключение освещения мы сделаем сами https://skyprofi.ru/tipovye-resheniya/natyazhnye-potolki-7m2/
+ 
+Сатиновые потолки https://skyprofi.ru/uslugi/peretjazhka-natjazhnogo-potolka/
+ 
+
+------=_NextPart_35a98799bb04c7469ed2584c7b4e2afa--
+

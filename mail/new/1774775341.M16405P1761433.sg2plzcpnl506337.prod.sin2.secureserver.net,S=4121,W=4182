@@ -1,0 +1,61 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 4IhuAC3syGmZ4BoAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sun, 29 Mar 2026 02:09:01 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sun, 29 Mar 2026 02:09:01 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w6m8i-00000007PAo-3kiZ
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sun, 29 Mar 2026 02:09:00 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w6m8i-00000007PAi-3do8@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w6m8i-00000007PAo-3kiZ@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sun, 29 Mar 2026 02:09:00 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?RGFubnlGdXMnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Sun, 29 Mar 2026 09:09:00 +0000
+From: =?UTF-8?B?RGFubnlGdXM=?=<guerfupe@mail.ru>
+Reply-To: =?UTF-8?B?RGFubnlGdXM=?=<guerfupe@mail.ru>
+Return-Path: guerfupe@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_91391ed0e42602bc2c9b41a5d35f1b53"
+Message-Id: <E1w6m8i-00000007PAi-3do8@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_91391ed0e42602bc2c9b41a5d35f1b53
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Есть в наличии https://vendavtomat.ru/index.php?route=product/manufacturer/info&manufacturer_id=17
+ 
+Возможности https://vendavtomat.ru/zhevatelnaya_rezinka/napolnitel_mekhanicheskih_avtomatov/nasekomye
+ 
+Нет в наличии https://vendavtomat.ru/zhevatelnaya_rezinka/ingredienty_kofejnyh_avtomatov_kofemashin
+ 
+— Запустить проверку антивирусом https://vendavtomat.ru/zavodnoj_apelsin_22mm
+ 
+Сироп для газировки Натуральные ингредиенты Производство: Автоматторг, Россия Упаковка: 5 л (канистра) 
+Специалисты нашей компании предлагают полный спектр услуг по подключению и обслуживанию автоматов газированной воды https://vendavtomat.ru/dinoprilipaly_k28
+  Для вашего удобства и за очень доступную стоимость мы не только установим автоматы газводы, но и подсоединим к водопроводной сети и канализации https://vendavtomat.ru/catalog_torgovyh_avtomatov/kofejnye_avtomaty_kofemashiny/vendingovyj_kofejnyj_torgovyj_avtomat_vend_corner_i10_vci10
+  Заказывая услуги сервисного обслуживания, вы можете быть уверены: точно в срок наш сотрудник будет проводить регулярную проверку, санитарную обработку и профилактику автоматов газировки https://vendavtomat.ru/napolnitel_mekhanicheskih_avtomatov/igrushki_v_kapsule_28mm_34mm/lapki_k28
+  Смена картриджей в системе фильтрации также входит в услуги, которые мы предоставляем https://vendavtomat.ru/zhevatelnaya_rezinka/napolnitel_mekhanicheskih_avtomatov/igrushki_dlya_kapsul_28_34_mm/mashinka_willys
+ 
+
+------=_NextPart_91391ed0e42602bc2c9b41a5d35f1b53--
+

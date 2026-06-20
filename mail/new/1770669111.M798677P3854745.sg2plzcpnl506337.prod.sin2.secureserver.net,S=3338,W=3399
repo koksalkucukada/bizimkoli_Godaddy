@@ -1,0 +1,61 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id mNVYLzdEimmZ0ToAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Mon, 09 Feb 2026 13:31:51 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Mon, 09 Feb 2026 13:31:51 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vpXvD-0000000GAqp-2vYR
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Mon, 09 Feb 2026 13:31:51 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vpXvD-0000000GAqk-2q9X@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vpXvD-0000000GAqp-2vYR@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Mon, 09 Feb 2026 13:31:51 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRhTCdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Mon, 09 Feb 2026 20:31:51 +0000
+From: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Return-Path: natulya.fedosova.96@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_b5e46c5b02e519f0751a4fda87dd8d00"
+Message-Id: <E1vpXvD-0000000GAqk-2q9X@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_b5e46c5b02e519f0751a4fda87dd8d00
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+760 руб./чел https://shcherbinins.ru/uslugy
+ 
+Благодарим Янг Кейтеринг за хорошую работу, красивую еду и обаятельный персонал! 
+Техническая организация https://shcherbinins.ru/menu
+ 
+Выездной кейтеринг в Москве https://shcherbinins.ru/aboutus
+ 
+Заказывали фуршет на свадьбу в Мосфуршет - остались в восторге! Блюда были свежие, вкусные и красиво оформленные https://shcherbinins.ru/
+  Особенно понравились канапе с лососем и мини-бургеры - гости уплетали за обе щеки https://shcherbinins.ru/aboutus
+  Отдельное спасибо за оперативность: всё привезли вовремя, сервировка была безупречной https://shcherbinins.ru/contacts
+  Обслуживание на высшем уровне - официанты работали быстро и ненавя https://shcherbinins.ru/contacts
+ 
+Выезд менеджера на площадку https://shcherbinins.ru/uslugy
+ 
+
+------=_NextPart_b5e46c5b02e519f0751a4fda87dd8d00--
+

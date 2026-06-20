@@ -1,0 +1,47 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id SP9dMlEaxmkaoxQAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Thu, 26 Mar 2026 22:49:05 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Thu, 26 Mar 2026 22:49:05 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w6049-00000005gkU-31Zn
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Thu, 26 Mar 2026 22:49:05 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w6049-00000005gkK-2u8M@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w6049-00000005gkU-31Zn@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Thu, 26 Mar 2026 22:49:05 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?SXNhYWNib2InZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Fri, 27 Mar 2026 05:49:05 +0000
+From: =?UTF-8?B?SXNhYWNib2I=?=<morrisonsean608@gmail.com>
+Reply-To: =?UTF-8?B?SXNhYWNib2I=?=<morrisonsean608@gmail.com>
+Return-Path: morrisonsean608@gmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_bc6b2bf789cefe14ee588d988921f98f"
+Message-Id: <E1w6049-00000005gkK-2u8M@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_bc6b2bf789cefe14ee588d988921f98f
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+URGENT! You've earned this $25,000 promo code https://x11.pw/rWXgi
+------=_NextPart_bc6b2bf789cefe14ee588d988921f98f--
+

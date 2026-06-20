@@ -1,0 +1,64 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id IH+hCj7l3WkJYgAAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Mon, 13 Apr 2026 23:57:02 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Mon, 13 Apr 2026 23:57:02 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wCXhl-000000006eo-49If
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Mon, 13 Apr 2026 23:57:02 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wCXhl-000000006eb-3yvF@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wCXhl-000000006eo-49If@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Mon, 13 Apr 2026 23:57:01 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?QnJ5YW5Tb3VybydkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Tue, 14 Apr 2026 06:57:01 +0000
+From: =?UTF-8?B?QnJ5YW5Tb3Vybw==?=<nikolaii-shevcov@mail.ru>
+Reply-To: =?UTF-8?B?QnJ5YW5Tb3Vybw==?=<nikolaii-shevcov@mail.ru>
+Return-Path: nikolaii-shevcov@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_55a436d9c65ad329f01b1c7f1d61ff01"
+Message-Id: <E1wCXhl-000000006eb-3yvF@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_55a436d9c65ad329f01b1c7f1d61ff01
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Обмеры помещения https://si-design.ru/lime
+  Варианты планировочных решений и расстановки мебели (от 3-х до 10-ти вариантов). Фотореалистичная визуализация интерьера в 3D, с реальными материалами и мебелью (2-3 варианта). Полный альбом подробной документации к дизайн-проекту https://si-design.ru/nikulinskaya
+  Комплектация объекта, выбор отделок/тканей (тендер на лучших условиях). 
+ул https://si-design.ru/vse-o-design
+  Октябрьской революции, г https://si-design.ru/living-room
+  Уфа https://si-design.ru/the_girls_bedroom
+ 
+Или запишитесь у секретаря https://si-design.ru/contact
+ 
+Ремонт без ошибок Наши специалисты разработают и предоставят грамотную документацию и инженерную спецификацию, и при необходимости осуществят авторский надзор https://si-design.ru/building-survey
+  Мы предоставим полное сопровождение проекта https://si-design.ru/laim70
+  На каждом этапе – от создания концепции и проработки дизайна интерьера до монтажа мебели и текстиля – вас будут консультировать специалисты фабрики https://si-design.ru/lime74m2
+ 
+Планировочный https://si-design.ru/river-park
+ 
+Дом, таунхаус *за этаж https://si-design.ru/nikulinskaya
+ 
+
+------=_NextPart_55a436d9c65ad329f01b1c7f1d61ff01--
+

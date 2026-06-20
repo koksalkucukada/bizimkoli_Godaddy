@@ -1,0 +1,61 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id QLHgI8lDwGlaGz0Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sun, 22 Mar 2026 12:32:25 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sun, 22 Mar 2026 12:32:25 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w4OXB-0000000Goe6-2536
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sun, 22 Mar 2026 12:32:25 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w4OXB-0000000Godz-1zxw@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w4OXB-0000000Goe6-2536@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sun, 22 Mar 2026 12:32:25 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRpZXBlJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Sun, 22 Mar 2026 19:32:25 +0000
+From: =?UTF-8?B?TWljaGFlbGRpZXBl?=<yulyagabipo@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRpZXBl?=<yulyagabipo@mail.ru>
+Return-Path: yulyagabipo@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_9c5cc98dfb9deda0ddbf70a510bcbd1c"
+Message-Id: <E1w4OXB-0000000Godz-1zxw@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_9c5cc98dfb9deda0ddbf70a510bcbd1c
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Юго-Восточный округ https://dez-spasatel.ru/deratizatsiya-unichtozhenie-gryzunov/myshi/
+ 
+СЭС Москвы проводит дератизацию, дезинфекцию, дезинсекцию и фумигацию, а аккредитованная лаборатория выдает точные результаты лабораторных исследований https://dez-spasatel.ru/articles/tarakany/kak-nayti-gnezdo-tarakanov-v-kvartire/
+  Вместе с нами вы сможете надежно защитить свой дом или бизнес https://dez-spasatel.ru/dezinfekciya/obrabotka-ot-pleseni/
+ 
+Подробнее о СЭС ЮАО https://dez-spasatel.ru/akaritsidnaya-obrabotka/
+ 
+Как проходит дезинфекция в СЭС Москвы https://dez-spasatel.ru/articles/tarakany/pomogaet-li-bornaya-kislota-ot-tarakanov/
+ 
+Восточный округ https://dez-spasatel.ru/actions/skidka-15-dlya-lgotnykh-kategoriy-grazhdan/
+ 
+Московская Санитарная служба имеет мобильную лабораторию, потому мы оперативно приезжаем по вызову клиента https://dez-spasatel.ru/gerbitsidnaya-obrabotka/
+  Кроме химических анализов мы замеряем уровень шума, освещённость, определяем характеристики микроклимата https://dez-spasatel.ru/unichtozhenie-zapakhov/zapakh-trupa/
+ 
+
+------=_NextPart_9c5cc98dfb9deda0ddbf70a510bcbd1c--
+

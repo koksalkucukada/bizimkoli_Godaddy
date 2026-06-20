@@ -1,0 +1,61 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id AHzAIuPFxmn++SgAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Fri, 27 Mar 2026 11:01:07 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Fri, 27 Mar 2026 11:01:07 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w6BUZ-0000000BGcv-26QX
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Fri, 27 Mar 2026 11:01:07 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w6BUZ-0000000BGcq-21cR@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w6BUZ-0000000BGcv-26QX@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Fri, 27 Mar 2026 11:01:07 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?RWR3YXJkdmF3J2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Fri, 27 Mar 2026 18:01:07 +0000
+From: =?UTF-8?B?RWR3YXJkdmF3?=<kina3axjglime@bk.ru>
+Reply-To: =?UTF-8?B?RWR3YXJkdmF3?=<kina3axjglime@bk.ru>
+Return-Path: kina3axjglime@bk.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_10a13c552ea589cae996f12a07207aa6"
+Message-Id: <E1w6BUZ-0000000BGcq-21cR@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_10a13c552ea589cae996f12a07207aa6
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Подходит для рекламных афиш, анонсов мероприятий, листовок и буклетов https://print-classic.ru/buklet
+ 
+КАЧЕСТВО: 
+Печать на бэклите Площадь изображения Цена Менее 0,5м2 800 руб/шт 0,5 https://print-classic.ru/badge
+  1м2 1000 руб/шт 1 https://print-classic.ru/canvas
+  5м2 850 руб/м2 5 https://print-classic.ru/katalogi
+  25м2 750 руб/м2 25 https://print-classic.ru/popup
+  50м2 650 руб/м2 https://print-classic.ru/tape
+ 
+8 (499) 653 - 66 - 33 (многоканальный) , 8 (495) 627 - 61 - 86 (круглосуточно) 
+Наши работы https://print-classic.ru/dostavka-i-oplata
+ 
+Ламинация > 70 м? 1 Самоклеющаяся плёнка 205 150 2 Белая пленка Orajet M/G 255 200 3 Ламинация напольная Oraguard 250AS 790 685 https://print-classic.ru/katalogi
+ 
+
+------=_NextPart_10a13c552ea589cae996f12a07207aa6--
+

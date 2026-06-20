@@ -1,0 +1,58 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id neY1BcA1+GkDxisAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sun, 03 May 2026 22:59:28 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sun, 03 May 2026 22:59:28 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wJmL1-0000000C2Hj-3gpc
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sun, 03 May 2026 22:59:28 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wJmL1-0000000C2HZ-3VSt@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wJmL1-0000000C2Hj-3gpc@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sun, 03 May 2026 22:59:27 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?U2NvdHRCb3gnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Mon, 04 May 2026 05:59:27 +0000
+From: =?UTF-8?B?U2NvdHRCb3g=?=<margarita.stolyarova.26.05.1995@mail.ru>
+Reply-To: =?UTF-8?B?U2NvdHRCb3g=?=<margarita.stolyarova.26.05.1995@mail.ru>
+Return-Path: margarita.stolyarova.26.05.1995@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_da3d6259104ac40daff6525140212bac"
+Message-Id: <E1wJmL1-0000000C2HZ-3VSt@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_da3d6259104ac40daff6525140212bac
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+К/П "Идиллия" 
+Автополив для газона https://berezov-lsk.ru/
+ 
+Работы выполнены https://berezov-lsk.ru/
+ 
+Или мы можем перезвонить Вам сами https://berezov-lsk.ru/
+ 
+Работы https://berezov-lsk.ru/
+ 
+Разрабатываем рабочие чертежи, которые служат основой для реализации проекта https://berezov-lsk.ru/
+ 
+
+------=_NextPart_da3d6259104ac40daff6525140212bac--
+

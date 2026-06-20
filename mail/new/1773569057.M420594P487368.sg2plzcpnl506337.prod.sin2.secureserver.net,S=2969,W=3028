@@ -1,0 +1,59 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id cFYhGCGEtmnIbwcAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sun, 15 Mar 2026 03:04:17 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sun, 15 Mar 2026 03:04:17 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w1iKX-000000023D2-1FNn
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sun, 15 Mar 2026 03:04:17 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w1iKX-000000023Cu-19P6@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w1iKX-000000023D2-1FNn@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sun, 15 Mar 2026 03:04:17 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWFya3VzZ29uJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Sun, 15 Mar 2026 10:04:17 +0000
+From: =?UTF-8?B?TWFya3VzZ29u?=<profconbu_64@mail.ru>
+Reply-To: =?UTF-8?B?TWFya3VzZ29u?=<profconbu_64@mail.ru>
+Return-Path: profconbu_64@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_c6529f54cb749b0d9be6e2b820c1216e"
+Message-Id: <E1w1iKX-000000023Cu-19P6@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_c6529f54cb749b0d9be6e2b820c1216e
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+СПБ, линия 11-я В https://skyprofi.ru/servisnoe-obsluzhivanie/
+ О., д 44 Световые линии на сатиновом потолке 18,7 м https://skyprofi.ru/tipovye-resheniya/natyazhnye-potolki-9m2/
+ кв https://skyprofi.ru/dvuhurovnevye-natyazhnye-potolki/
+ 
+Огромное количество людей уже давно наслаждается нашими натяжными потолками https://skyprofi.ru/stati/tkanevye-potolki-plyusy-minusy/
+ 
+При замене потолка мы демонтируем старый потолок бесплатно https://skyprofi.ru/dvuhurovnevye-natyazhnye-potolki/
+ 
+Тканевые потолки https://skyprofi.ru/stati/matovyj-natyazhnoj-potolok-photo/
+ 
+Заказать потолок - это просто! 
+Световые линии на потолке в спальне 13 м? 
+
+------=_NextPart_c6529f54cb749b0d9be6e2b820c1216e--
+

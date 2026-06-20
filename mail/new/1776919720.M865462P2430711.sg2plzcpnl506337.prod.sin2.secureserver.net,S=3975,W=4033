@@ -1,0 +1,58 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id Bm/4Mqik6Wn3FiUAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 22 Apr 2026 21:48:40 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 22 Apr 2026 21:48:40 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wFlzU-0000000ACKd-2oRp
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 22 Apr 2026 21:48:40 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wFlzU-0000000ACKY-2jNi@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wFlzU-0000000ACKd-2oRp@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 22 Apr 2026 21:48:40 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Um9uYWxkQXhvcmsnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Thu, 23 Apr 2026 04:48:40 +0000
+From: =?UTF-8?B?Um9uYWxkQXhvcms=?=<konstantinrovini@mail.ru>
+Reply-To: =?UTF-8?B?Um9uYWxkQXhvcms=?=<konstantinrovini@mail.ru>
+Return-Path: konstantinrovini@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_ce2f154edf648822d8301258c2ff4472"
+Message-Id: <E1wFlzU-0000000ACKY-2jNi@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_ce2f154edf648822d8301258c2ff4472
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Принимаем к оплате https://kupefurnitur.ru/onas
+ 
+Согласие дано Оператору для совершения следующих действий с моими персональными данными с использованием средств автоматизации и/или без использования таких средств: сбор, систематизация, накопление, хранение, уточнение (обновление, изменение), использование, обезличивание, а также осуществление любых иных действий, предусмотренных действующим законодательством РФ как неавтоматизированными, так и автоматизированными способами https://kupefurnitur.ru/onas
+ 
+Эстетичный вид мягкой и корпусной мебели напрямую зависит от качества отделочных и кромочных материалов, а также их сочетания с основными элементами гарнитура https://kupefurnitur.ru/
+  В интернет-магазине РосАкс вы можете купить оптом современные материалы для отделки мебели: 
+Склад нашей компании находится в Москве, но доставку мы осуществляем в любой регион Российской Федерации https://kupefurnitur.ru/
+ 
+Крупнейшие производители https://kupefurnitur.ru/
+ 
+Почему с Фурнимакс? Выбирая купить фурнитуру для мебели оптом в нашем магазине, вы получаете: 
+
+------=_NextPart_ce2f154edf648822d8301258c2ff4472--
+

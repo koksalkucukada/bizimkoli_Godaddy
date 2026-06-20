@@ -1,0 +1,361 @@
+AWSTATS DATA FILE 7.7 (build 20180105)
+# If you remove this file, all statistics for date 202202 will be lost/reset.
+# Last config file used to build this data file was /home/l4u55nh5f85p/tmp/awstats/awstats.bizimkoli.com.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2014                
+POS_TIME 2683                
+POS_VISITOR 7770                
+POS_DAY 8670                
+POS_DOMAIN 3463                
+POS_LOGIN 3750                
+POS_ROBOT 3905                
+POS_WORMS 4742                
+POS_EMAILSENDER 4873                
+POS_EMAILRECEIVER 5016                
+POS_SESSION 9174                
+POS_SIDER 9321                
+POS_FILETYPES 5151                
+POS_DOWNLOADS 5319                
+POS_OS 5367                
+POS_BROWSER 5617                
+POS_SCREENSIZE 6475                
+POS_UNKNOWNREFERER 6549                
+POS_UNKNOWNREFERERBROWSER 6636                
+POS_ORIGIN 6718                
+POS_SEREFERRALS 6852                
+POS_PAGEREFS 7015                
+POS_SEARCHWORDS 7163                
+POS_KEYWORDS 7315                
+POS_MISC 2347                
+POS_ERRORS 7374                
+POS_CLUSTER 3606                
+POS_SIDER_404 7461                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20220301000800 219 49358 11132143730972
+FirstTime 0
+LastTime 20220227015647
+LastUpdate 20220301051235 219 0 218 0 0
+TotalVisits 17                  
+TotalUnique 11                  
+MonthHostsKnown 0                   
+MonthHostsUnknown 27                  
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+AddToFavourites 0 0 0
+FlashSupport 0 0 0
+TotalMisc 0 0 0
+RealPlayerSupport 0 0 0
+JavascriptDisabled 0 0 0
+QuickTimeSupport 0 0 0
+JavaEnabled 0 0 0
+PDFSupport 0 0 0
+DirectorSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 18 21 98007 599 680 114348
+1 2 3 5498 437 524 49321
+2 0 0 0 483 567 130016
+3 18 21 129226 324 387 109794
+4 0 4 94998 2467 2516 90750
+5 19 19 72551 371 423 104477
+6 21 21 77666 297 360 102408
+7 0 2 86070 149 202 212918
+8 0 8 422300 238 296 1452
+9 0 0 0 316 375 172062
+10 0 3 89342 272 329 129686
+11 19 21 80757 327 391 74730
+12 0 1 13294 200 279 127871
+13 1 11 231476 253 296 90467
+14 1 5 97863 167 234 43501
+15 0 2 45227 207 274 159077
+16 0 1 4051 243 307 85504
+17 0 1 25997 214 294 2112
+18 1 3 11817 297 347 173132
+19 34 36 145062 294 344 58482
+20 0 1 4040 182 238 44379
+21 1 1 1299 189 249 44473
+22 17 17 64910 167 223 73212
+23 0 0 0 236 294 128776
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 5
+us 110 129 716337
+gb 19 19 72551
+za 14 14 53461
+ru 9 9 10832
+sg 0 31 948270
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 19
+DotBot/ 711 1972507 20220228234924 665
+unknown 291 6984 20220228185924 291
+SemrushBot/ 113 2712 20220228150850 113
+MJ12bot/ 96 2304 20220228210830 96
+bingbot/ 85 109345 20220227230216 77
+bot[\s_+:,\.\;\/\\-] 71 9292 20220228081647 69
+AhrefsBot/ 44 1056 20220228053719 44
+(firefox/)([0-9]\.|[0-1][0]\.) 37 141279 20220208193149 0
+Googlebot/ 14 616 20220228115716 14
+BLEXBot/ 14 336 20220228141857 14
+oBot/ 12 7882 20220228192511 10
+crawl 7 168 20220215003746 7
+YandexBot/ 6 144 20220219173539 6
+no_user_agent 5 17734 20220217224752 0
+spider 4 15277 20220208193149 0
+facebookexternalhit/ 4 35072 20220222110952 0
+SeznamBot/ 4 96 20220226012313 4
+Applebot/ 4 96 20220224125812 4
+robot 2 48 20220205021719 2
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 6
+css 2 64528 0 0
+php 150 555142 0 0
+png 3 21429 0 0
+Unknown 2 1739 0 0
+js 8 402211 0 0
+jpg 37 756402 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 15
+winlong 9 8
+ios_iphone 5 3
+win2003 1 1
+blackberry 3 3
+linuxandroid 4 3
+winxp 74 74
+win10 37 2
+win8 1 1
+linux 5 3
+macosx9 3 2
+win2000 6 6
+win7 45 43
+win8.1 1 0
+macosx11 5 0
+macosx7 3 3
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 45
+msie6.0 10 10
+firefox72.0 2 0
+firefox50.0 1 0
+chrome56.0.2952.97 1 1
+msie9.0 2 2
+chrome55.0.2923.89 1 1
+opera9.64 1 1
+opera11.60 2 2
+msie5.5 1 1
+opera11.52 4 4
+chrome74.0.3729.157 2 0
+chrome9.0.570.1 5 5
+chrome6.0.472.62 1 1
+firefox36.0 1 0
+chrome15.0.874.106 2 2
+chrome50.0.2681.28 1 1
+safari13.1.1 2 0
+safari5.1.1 3 3
+safari11.1.2 5 0
+msie7.0 19 18
+chrome64.0.3282.186 1 0
+msie8.0 56 56
+chrome68.0.3440.106 1 0
+chrome93.0.4577.63 2 2
+firefox51.0 1 1
+firefox47.0 1 1
+chrome16.0.912.77 3 3
+msie10.0 1 0
+opera11.61 3 3
+opera11.51 2 2
+opera10.61 2 2
+chrome18.0.1025.7 1 1
+netscape4.79 3 3
+chrome15.0.874.122 1 1
+chrome88.0.4324.181 1 0
+opera10.54 6 6
+firefox49.0 1 1
+chrome2.0.172.40 4 4
+chrome10.0.648.204 6 6
+safari7.0.3 1 0
+chrome78.0.1312.213 31 0
+opera12.00 2 2
+firefox48.0 1 1
+opera9.01 2 2
+android 3 3
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 0
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 0
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 150 200
+From1 0 0
+From2 2 2
+From3 0 0
+From4 0 0
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 1
+www_google_com 2 2
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 0
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 1
+302 8891 0
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 0
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 27
+107.180.109.61 20 20 76367 20220203062034
+198.71.234.22 19 19 72547 20220208193149
+198.199.82.150 19 19 72555 20220207112314
+217.112.44.93 19 19 72551 20220207052105
+52.86.111.113 18 18 68740 20220208033655
+68.183.172.72 17 17 64910 20220202220615
+199.188.200.86 17 17 64918 20220202001953
+154.0.175.30 14 14 53461 20220207192443
+91.190.117.149 7 7 9093 20220214183109
+194.67.90.41 1 1 1692 20220218140613
+185.46.9.103 1 1 47 20220227015647
+20.109.241.97 0 1 7143 
+35.85.148.82 0 2 86121 
+18.232.158.41 0 1 7143 
+52.185.105.244 0 1 4053 
+20.109.241.81 0 1 4028 
+52.12.69.222 0 1 1428 
+54.188.19.50 0 1 3026 
+43.255.154.30 0 31 948270 
+20.109.241.82 0 2 8102 
+52.250.79.5 0 1 42635 
+52.185.105.245 0 1 4149 
+20.109.241.96 0 2 11194 
+3.81.185.32 0 1 13702 
+52.250.41.248 0 1 42905 
+20.106.28.17 0 2 17854 
+52.250.42.3 0 1 42817 
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 21
+20220201 2 2 2598 2
+20220202 34 36 159194 2
+20220203 21 23 123756 2
+20220204 0 1 41817 0
+20220205 0 2 46681 0
+20220206 1 2 44464 1
+20220207 52 55 288342 3
+20220208 38 50 654370 3
+20220210 0 1 13294 0
+20220211 1 3 87051 1
+20220212 0 1 13702 0
+20220213 0 5 141748 0
+20220214 1 3 9390 1
+20220215 0 7 36129 0
+20220216 0 2 47227 0
+20220217 0 3 15345 0
+20220218 1 1 1692 1
+20220220 0 1 4149 0
+20220221 0 2 46755 0
+20220224 0 1 23700 0
+20220227 1 1 47 1
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 1
+0s-30s 17
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 3
+/admin/index.php 150 555142 15 15
+//65dbb1fb 1 1692 1 1
+//c1f3edb9 1 47 1 1
+END_SIDER

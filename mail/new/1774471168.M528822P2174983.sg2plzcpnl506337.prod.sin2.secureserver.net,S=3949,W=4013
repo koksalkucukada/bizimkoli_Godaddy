@@ -1,0 +1,64 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id KGNrHQBIxGkHMCEAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 25 Mar 2026 13:39:28 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 25 Mar 2026 13:39:28 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w5V0i-000000098MB-1abX
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 25 Mar 2026 13:39:28 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w5V0i-000000098M4-1STG@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w5V0i-000000098MB-1abX@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 25 Mar 2026 13:39:28 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?RWR3YXJkdmF3J2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Wed, 25 Mar 2026 20:39:28 +0000
+From: =?UTF-8?B?RWR3YXJkdmF3?=<kina3axjglime@bk.ru>
+Reply-To: =?UTF-8?B?RWR3YXJkdmF3?=<kina3axjglime@bk.ru>
+Return-Path: kina3axjglime@bk.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_2ca83b11e6d770da7830768c06f64fb6"
+Message-Id: <E1w5V0i-000000098M4-1STG@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_2ca83b11e6d770da7830768c06f64fb6
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Высокое качество Участие в тендерах Доставка Соблюдение сроков Скидки постоянным клиентам https://print-classic.ru/rollup
+ 
+Баннер бэклит литой https://print-classic.ru/xlbanner
+  (транслюц., светорасс.) 
+Выражаю огромную благодарность компании LowCostPrint за оперативную и, главное, качественную помощь https://print-classic.ru/blank
+  Ребята изготовили пресс-уолл всего за 3,5 часа, предварительно изменив макет https://print-classic.ru/bannery
+  Один из спонсоров отказался от участия в мероприятии за день до начала https://print-classic.ru/tantamareski
+  Казалось бы, мелочь, но это противоречит правилам ассоциации https://print-classic.ru/evacuationplans
+  Из-за одного логотипа мы рисковали потерять и репутацию в международном сообществе и крупные финансовые суммы https://print-classic.ru/politic
+  Но мастера рекламного производства проявили себя как большие профессионалы, что вызывает огромное уважение https://print-classic.ru/popup
+  Думаю, вопрос о дальнейшем сотрудничестве не стоит https://print-classic.ru/presswall
+  Будем работать вместе! 
+Широкий спектр форматов https://print-classic.ru/poduchki
+ 
+Баннер литой 510 г/м? 
+Интерьерная печать https://print-classic.ru/xlbanner
+ 
+
+------=_NextPart_2ca83b11e6d770da7830768c06f64fb6--
+

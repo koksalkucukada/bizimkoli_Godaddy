@@ -1,0 +1,63 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 5bbEAK8X82mefToAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Thu, 30 Apr 2026 01:49:51 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Thu, 30 Apr 2026 01:49:51 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wIN5i-0000000G5CG-3QuY
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Thu, 30 Apr 2026 01:49:50 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wIN5i-0000000G5CA-3Gxd@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wIN5i-0000000G5CG-3QuY@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Thu, 30 Apr 2026 01:49:50 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?VGVycnkgR3JlZydkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Thu, 30 Apr 2026 08:49:50 +0000
+From: =?UTF-8?B?VGVycnkgR3JlZw==?=<mrsmatabangula@gmail.com>
+Reply-To: =?UTF-8?B?VGVycnkgR3JlZw==?=<mrsmatabangula@gmail.com>
+Return-Path: mrsmatabangula@gmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_04cc8c331dd50f3ed8af042a7b453799"
+Message-Id: <E1wIN5i-0000000G5CA-3Gxd@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_04cc8c331dd50f3ed8af042a7b453799
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hello Dear, 
+ 
+My name is Mr Terry Greg, I was the Head of Equity Investment with Credit Suisse Bank, I wish to state that I am impressed with your brief profile details on the internet network and I feel that it will 
+be good to share this cooperation with you. 
+ 
+I represent an Investment interest totalling ?126.5 million (One Hundred and Twenty Six Million, Five Hundred Thousand British pounds sterling) and would like to deploy in your area of expertise in your 
+country and under an investment project supervised by you. 
+ 
+I hope this cooperation will be of interest to you and we can go ahead with the details upon your response to my email : Terrygreg@protonmail.ch 
+ 
+ 
+Regards 
+Mr Terry Greg 
+ 
+ 
+1 Cabot Square, Canary Wharf, London E14 4QJ 
+The Consultant. All Rights Reserved. | © 2000-2026
+------=_NextPart_04cc8c331dd50f3ed8af042a7b453799--
+

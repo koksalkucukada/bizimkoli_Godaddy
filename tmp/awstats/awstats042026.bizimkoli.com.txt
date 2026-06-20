@@ -1,0 +1,770 @@
+AWSTATS DATA FILE 8.0 (build 20240604)
+# If you remove this file, all statistics for date 202604 will be lost/reset.
+# Last config file used to build this data file was /home/l4u55nh5f85p/tmp/awstats/awstats.bizimkoli.com.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2085                
+POS_TIME 2767                
+POS_VISITOR 6660                
+POS_DAY 6816                
+POS_DOMAIN 3494                
+POS_LOGIN 3735                
+POS_ROBOT 3890                
+POS_WORMS 4022                
+POS_EMAILSENDER 4153                
+POS_EMAILRECEIVER 4296                
+POS_SESSION 7534                
+POS_FILESIZE 41366               
+POS_REQUESTTIME 41492               
+POS_SIDER 7682                
+POS_FILETYPES 4431                
+POS_DOWNLOADS 4517                
+POS_OS 4565                
+POS_BROWSER 4658                
+POS_SCREENSIZE 4746                
+POS_UNKNOWNREFERER 4820                
+POS_UNKNOWNREFERERBROWSER 4945                
+POS_ORIGIN 5065                
+POS_SEREFERRALS 5199                
+POS_PAGEREFS 5343                
+POS_SEARCHWORDS 5491                
+POS_KEYWORDS 5643                
+POS_MISC 2430                
+POS_ERRORS 5702                
+POS_CLUSTER 3591                
+POS_SIDER_404 5810                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20260501001108 117 27798 9414193355589
+FirstTime 20260401001110
+LastTime 20260430211108
+LastUpdate 20260501054706 117 0 116 0 0
+TotalVisits 241                 
+TotalUnique 2                   
+MonthHostsKnown 0                   
+MonthHostsUnknown 2                   
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+TotalMisc 0 0 0
+QuickTimeSupport 0 0 0
+AddToFavourites 0 32 0
+JavascriptDisabled 0 0 0
+PDFSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+DirectorSupport 0 0 0
+JavaEnabled 0 0 0
+RealPlayerSupport 0 0 0
+FlashSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 60 60 3840 144 172 51316
+1 0 0 0 1106 1127 330793
+2 0 0 0 2709 2736 847175
+3 60 60 3840 120 144 42524
+4 0 0 0 155 180 54720
+5 0 0 0 176 213 62423
+6 60 60 3840 151 184 53987
+7 0 0 0 363 385 112452
+8 0 0 0 1520 1545 461361
+9 60 60 3840 2861 2889 889448
+10 0 0 0 131 152 39051
+11 0 0 0 330 357 84867
+12 60 60 3840 182 203 48419
+13 0 0 0 208 229 36477
+14 1 1 35090 185 211 47570
+15 60 60 3840 161 192 40045
+16 0 0 0 105 136 39998
+17 0 0 0 143 177 46903
+18 60 60 3840 145 187 49034
+19 0 0 0 147 168 51402
+20 0 0 0 393 419 121560
+21 60 60 3840 145 168 50107
+22 0 0 0 260 277 79730
+23 0 0 0 125 149 45058
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 2
+sg 480 480 30720
+ru 1 1 35090
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 1
+Unknown 481 65810 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 2
+winlong 1 1
+Unknown 480 480
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 2
+Unknown 480 480
+chrome41.0.2227.1 1 1
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 1
+Cpanel-HTTP-Client/1.0 20260430211108
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 1
+Cpanel-HTTP-Client/1.0 20260430211108
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 481 481
+From1 0 0
+From2 0 0
+From3 0 0
+From4 0 0
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 0
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 0
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 2
+301 12501 3563581
+404 67 113833
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 13
+/.well-known/pki-validation/admin.php 5 -
+/.well-known/pki-validation/index.php 5 -
+/.well-known/pki-validation/moon.php 5 -
+/.well-known/pki-validation/install.php 5 -
+/.well-known/pki-validation/mariju.php 6 -
+/.well-known/pki-validation/webdb.php 5 -
+/.well-known/pki-validation/xmrlpc.php 5 -
+/.well-known/pki-validation/kur.php 5 -
+/.well-known/pki-validation/2index.php 5 -
+/.well-known/pki-validation/1.php 5 -
+/.well-known/pki-validation/ 6 -
+/.well-known/pki-validation/server.php 5 -
+/.well-known/pki-validation/class_api.php 5 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 2
+43.255.154.30 480 480 30720 20260430211108
+185.184.192.211 1 1 35090 20260424144202
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 30
+20260401 16 16 1024 8
+20260402 16 16 1024 8
+20260403 16 16 1024 8
+20260404 16 16 1024 8
+20260405 16 16 1024 8
+20260406 16 16 1024 8
+20260407 16 16 1024 8
+20260408 16 16 1024 8
+20260409 16 16 1024 8
+20260410 16 16 1024 8
+20260411 16 16 1024 8
+20260412 16 16 1024 8
+20260413 16 16 1024 8
+20260414 16 16 1024 8
+20260415 16 16 1024 8
+20260416 16 16 1024 8
+20260417 16 16 1024 8
+20260418 16 16 1024 8
+20260419 16 16 1024 8
+20260420 16 16 1024 8
+20260421 16 16 1024 8
+20260422 16 16 1024 8
+20260423 16 16 1024 8
+20260424 17 17 36114 9
+20260425 16 16 1024 8
+20260426 16 16 1024 8
+20260427 16 16 1024 8
+20260428 16 16 1024 8
+20260429 16 16 1024 8
+20260430 16 16 1024 8
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 1
+0s-30s 241
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 481
+/.well-known/acme-challenge/-KA5QM0IJL0UC6UW7FV3ER88L_DOOUHX 1 64 1 0
+/.well-known/acme-challenge/-9ACSYL13-ZFYHSW4RPJSLITHB_VWLW0 1 64 0 1
+/.well-known/acme-challenge/OSSR9C_A4_45MRHA22-EZ_RKGGF44044 1 64 1 0
+/.well-known/acme-challenge/2EOW99RSQ4PAXQH5MYK8YC-L7X22-9BE 1 64 1 0
+/.well-known/acme-challenge/2M-9PRFMQ-BMO4OC1YSGXTWKJCRF-UGW 1 64 0 1
+/.well-known/acme-challenge/165812R-_A5R4I-5SU9X-8XB_DY5HYB4 1 64 1 0
+/.well-known/acme-challenge/38OSCLM6IASIQ4DSQXFYWR8SV_PXJS4S 1 64 1 0
+/.well-known/acme-challenge/3V3HJ6S_HI_U_TX8OH77WQ18MPK_39NO 1 64 0 1
+/.well-known/acme-challenge/5LLIVJH6QMDGG8HKSZCXK2LLGP0FINGW 1 64 1 0
+/.well-known/acme-challenge/XWNO602RVFFUS8N3QPDVC45AEJWX6XLQ 1 64 1 0
+/.well-known/acme-challenge/VYVU-4_1GG043TZI73CP8AM6YOQCIBQK 1 64 1 0
+/.well-known/acme-challenge/3YOCI9Q8RX7H3X26_L9XPVKN5SJ_T476 1 64 0 1
+/.well-known/acme-challenge/QY2_R0IYTTKETO0N74RJQ3_ZWFHYWJEY 1 64 0 1
+/.well-known/acme-challenge/-2IIEDDDCHW-TBQWZJY9TEJ6UJ3EX4O- 1 64 1 0
+/.well-known/acme-challenge/RPZN2DV-31IR4BWZ696AM2LQATPMOXS8 1 64 0 1
+/.well-known/acme-challenge/AYX81F4FF_SICLMIYXWE1W1-KWT2DF67 1 64 0 1
+/.well-known/acme-challenge/U2HJI2NJG_EKGFWSYDM94DKF49P2KLJ4 1 64 1 0
+/.well-known/acme-challenge/B-WDI_UU__62KBMCPBV0H2P9UB640A8U 1 64 0 1
+/.well-known/acme-challenge/3L2PM0FVDXG9ZI-33VWG4YYELN7XWEJ6 1 64 1 0
+/.well-known/acme-challenge/IJ7BAXF5DQRL1HELZ20SQWZM0GRGZFE1 1 64 0 1
+/.well-known/acme-challenge/D2L6JP1N5YYFJG_MA1AIMQJF2W9QP-NO 1 64 0 1
+/.well-known/acme-challenge/SUZOY_WYO0P0EDABORLPVXD7ZMGB56W5 1 64 0 1
+/.well-known/acme-challenge/GEHO7_WAMQ28_M-G8A-8ZHQNSUO824W_ 1 64 1 0
+/.well-known/acme-challenge/A1E1OWYPJD3KGFNB0UTF3RQP0BM9I_LL 1 64 0 1
+/.well-known/acme-challenge/47QBFQRXS35NY85KX-G2B40RHB0MTFX_ 1 64 0 1
+/.well-known/acme-challenge/41F-AVW6NUDFJJS3DA7W4VOX6TCIZB0C 1 64 0 1
+/.well-known/acme-challenge/VJQ18SD7A859915HYP88PP8JL7PM0ZW4 1 64 0 1
+/.well-known/acme-challenge/0LTXQGIQJ-EAA-CE0WAZRFULH84GY41N 1 64 0 1
+/.well-known/acme-challenge/QIFOJ-M0OSFVBW2S-H_S_0-A5UG4FO6S 1 64 1 0
+/.well-known/acme-challenge/KFQG7WSDOLULG37GD_3O0M-VAH3ZPE7A 1 64 1 0
+/.well-known/acme-challenge/AQD0RAHYDBA8-QBUV8RVS9G1J0070TL1 1 64 1 0
+/.well-known/acme-challenge/WG7A120-6J42A4K7261WY9SV7O6YTNGY 1 64 1 0
+/.well-known/acme-challenge/NY6DT13N6HBPS2-YZ76TUZ9H4XC-5-T- 1 64 1 0
+/.well-known/acme-challenge/ZI00VW1LHC-DX7LXOOUC195SYYFL7Q79 1 64 1 0
+/.well-known/acme-challenge/MA_TSD0I_HI31GS8G-_3J__HZNB1QM7L 1 64 0 1
+/.well-known/acme-challenge/ZB45_FX429TDJVM7M3U34OOU-Q5_L9OA 1 64 1 0
+/.well-known/acme-challenge/_FAE3Z8TR2WZ9M58E4-VUUJBJV2ZD9BF 1 64 0 1
+/.well-known/acme-challenge/W8ZMFKYWRVE56-DJI6AYWW6JI96UG5SP 1 64 0 1
+/.well-known/acme-challenge/VC-3S00WE_HVIZAAV89HKGH0SFZ-0-6U 1 64 0 1
+/.well-known/acme-challenge/QYGC9AYYGTB1I5OLEGM6NWZG_SL3J-X1 1 64 1 0
+/.well-known/acme-challenge/ECCJ-BGWA4URP-GX4KLTTEGM250O5J17 1 64 0 1
+/.well-known/acme-challenge/N72ONKFLROA4R4-PVVV4I9M2MP4A3BCZ 1 64 0 1
+/.well-known/acme-challenge/2OCNWYC97NM6V9C_1IEAUNQUWF-21QOJ 1 64 1 0
+/.well-known/acme-challenge/ZT19L24I1MY5IOFHNMTPBWM8SWT6PJAU 1 64 0 1
+/.well-known/acme-challenge/RR0BVPI8ZBZBGRRGG_BKB8NF03TDM0OE 1 64 0 1
+/.well-known/acme-challenge/BCC6WRE2O4JKZAR58Z8E8-T1LLYM42PI 1 64 0 1
+/.well-known/acme-challenge/JPSCSL76OR4MX4HD4NKL-Y6IR-DQ94EG 1 64 0 1
+/.well-known/acme-challenge/7IVJK13FGRXT_DY_JEG9ABR3Y8WVIFMZ 1 64 1 0
+/.well-known/acme-challenge/BHE8HVT-CX2R6KRSKZS2ANLXERS31SLL 1 64 1 0
+/.well-known/acme-challenge/H-Q5PMTI18TTD_6TXHGUP29DEPUZA1SP 1 64 0 1
+/.well-known/acme-challenge/AGMKXC0E4K1VEVX4ELKA1WD-OL3XYX06 1 64 0 1
+/.well-known/acme-challenge/1FHTWY3YP4XD-HIYIDT6WDCGA8MVOYC6 1 64 0 1
+/.well-known/acme-challenge/FZ5ZL5Z5P5BJNX--GTFX3VVMJX-MK8KK 1 64 1 0
+/.well-known/acme-challenge/_YLOKPP4IPAZEPJ354P9M2Z7_TQMRFLR 1 64 1 0
+/.well-known/acme-challenge/PRM7HVTHYSRI672U5TW_SBE377H76H05 1 64 1 0
+/.well-known/acme-challenge/RQ_BWWOEEVFLNG10U883Q2P3A7R39UAG 1 64 0 1
+/.well-known/acme-challenge/DR1_AA51CQROZ8VQO48LWSGRDBY_E1XN 1 64 1 0
+/.well-known/acme-challenge/HA2_T9AZYRS_J9ZJ7UIR-4XRGGR3R4UW 1 64 1 0
+/.well-known/acme-challenge/VTT-K0CY08FH1KN5TNJO3XWJ7AW21UZY 1 64 0 1
+/.well-known/acme-challenge/AJ9H3DMWAO6PJZ5XQY4GRSBQ617__OVT 1 64 1 0
+/.well-known/acme-challenge/IJHSPN_053ZXJVXGUZL07_B4HY-6X3IJ 1 64 1 0
+/webmail 1 35090 1 1
+/.well-known/acme-challenge/15RZUEGPCS5_CN_9OWGM6FIKEYUEQEZ4 1 64 1 0
+/.well-known/acme-challenge/_TSJUJ60W6NEQ5S2-RJQWFG_GF9I5N2J 1 64 1 0
+/.well-known/acme-challenge/XKLZM6OD2INEBMODULRM819KXZBCBV5_ 1 64 1 0
+/.well-known/acme-challenge/94X5LBPS50H-2P61DRJ4P9HYS6BVGCAL 1 64 1 0
+/.well-known/acme-challenge/XFAQ5W4CI1CJ769MVSLLLSZU9IB6P3SQ 1 64 1 0
+/.well-known/acme-challenge/5CW-JGZXSL69SX_PL6-JP6TG3HITC8EL 1 64 1 0
+/.well-known/acme-challenge/8X0QBR1_ONG6PJEDO358SXP99LWHWY5R 1 64 1 0
+/.well-known/acme-challenge/72BBPO8UHET1GCONF026AUTYNFAIUZ2C 1 64 1 0
+/.well-known/acme-challenge/9Z6570NUHY6ZV4ZBEFFVZRI8I71DUB6R 1 64 1 0
+/.well-known/acme-challenge/1CAMMOYBPQ70KDASEDZC3EWH5ZXW6NX4 1 64 0 1
+/.well-known/acme-challenge/K576L_-Q-MBRM2WLDI1ZC4P9AAAL-R3A 1 64 1 0
+/.well-known/acme-challenge/7I6M4ZJR5997O2HGPI558OIPEDJSACDP 1 64 1 0
+/.well-known/acme-challenge/Y905S_MSXUQE2KQ29G17VML6QE8NY7B_ 1 64 1 0
+/.well-known/acme-challenge/4CRTKB9Q9MURWKIN3BI2JF4PULK6B7A0 1 64 0 1
+/.well-known/acme-challenge/MX5ZR84Z9T3RWO4GTYR8GTGDU11DI37U 1 64 1 0
+/.well-known/acme-challenge/PAE6YNI0Y2-CXQVG_1_PFBL5_UANS36B 1 64 1 0
+/.well-known/acme-challenge/M7R-71S-2OCW73DPZH2TJ8K1G8GURB32 1 64 0 1
+/.well-known/acme-challenge/QR8V3-07C0JK_E1HIZ45PNE7GQNZG5CB 1 64 0 1
+/.well-known/acme-challenge/E3ULRUPDJKG7A46X1J0DEH-DH3XW5ZUL 1 64 1 0
+/.well-known/acme-challenge/0Z46FE8UCT5F1KDIJKBAW7E16QSNGOIQ 1 64 1 0
+/.well-known/acme-challenge/QIED19R3VF8T0DS8C13U27XTUI-IJQIA 1 64 0 1
+/.well-known/acme-challenge/8FYOGC4C__PZRNBO-M-DOWU4DEQLS4VJ 1 64 0 1
+/.well-known/acme-challenge/_ZBXR71ZKWKLI9YECV5PZW7FCVCD1HU5 1 64 0 1
+/.well-known/acme-challenge/SKWKQTZ4G90WQCUR-LMW06EJKT3RG6FF 1 64 0 1
+/.well-known/acme-challenge/BP5YT_8W53BAB-048IR2QKV2Q7UYFGVM 1 64 1 0
+/.well-known/acme-challenge/-V07A5ZD-DZ-2CMCLJGWU556LXDMLR_N 1 64 0 1
+/.well-known/acme-challenge/UHCX02YBUH05H0GMNP27V89K3UUOTXP- 1 64 0 1
+/.well-known/acme-challenge/KKVJZV7PBPDV-7ULAAQ8PFJVLD3PXA4R 1 64 0 1
+/.well-known/acme-challenge/9J2WJF9DYVUGTRTEQ-FAP0ZO2VRO8PMK 1 64 0 1
+/.well-known/acme-challenge/H1FWW_OU2T2KBHP64OV03HM7W68AX-DE 1 64 0 1
+/.well-known/acme-challenge/WB15M0OG3AO4FS1YI6DC9Y0NFZTN0-AP 1 64 0 1
+/.well-known/acme-challenge/XCRCLEYNQEWY5_6BNG_98OLH0-3-47YK 1 64 0 1
+/.well-known/acme-challenge/KWM01JXP4KOKX3CJCXY2JQEFPYQ8N-WX 1 64 1 0
+/.well-known/acme-challenge/INSB6DTORX4V4I68A7YF_K2RUW6CP_0T 1 64 1 0
+/.well-known/acme-challenge/XW93ARNQ6_JC9KC30WQHKZQFMT4DFNCW 1 64 1 0
+/.well-known/acme-challenge/DU_9Q75_36U_JOLP9STBONJH8_HVT-TA 1 64 1 0
+/.well-known/acme-challenge/LH09N4GCHDFO-29BA3PQ-L6Y9ANX8LP- 1 64 0 1
+/.well-known/acme-challenge/OHC3TESL-20KACFTH1Q-EHVAIB-ILV9F 1 64 0 1
+/.well-known/acme-challenge/1E_H8CWNIJ95OKBDWGR4KXLBBF6JSJ2L 1 64 0 1
+/.well-known/acme-challenge/41G5YPMFPYNX3HQI4L9_RV9J1RU_D3F3 1 64 1 0
+/.well-known/acme-challenge/KAE2VMSZCBRNFNO429L242OHRZ0NM39T 1 64 0 1
+/.well-known/acme-challenge/6YZ75HI2RHWQR1ZXJH3EKKXI-53GH7GI 1 64 1 0
+/.well-known/acme-challenge/1LHRX3C1IWVL216L4NMLR7ETXNAYBP5E 1 64 0 1
+/.well-known/acme-challenge/0UCMKFQS4WW8DM3H9NUDFTKISZ0BHTAZ 1 64 1 0
+/.well-known/acme-challenge/LSSF4DMDTY-FY8GL6SZV6Q039CJM8E9F 1 64 1 0
+/.well-known/acme-challenge/53JATWVA2X5FOADDO9CG3CDISE55XFOW 1 64 0 1
+/.well-known/acme-challenge/HNXQF95LI4A_0TF608H6SCYSD2TAKWAS 1 64 0 1
+/.well-known/acme-challenge/4I1B5G9V6CYAWJO7J2W4GA7HWKNJBCAP 1 64 0 1
+/.well-known/acme-challenge/QFMKF51TJHA6OU13U8R6CT9V-FLFBL_O 1 64 1 0
+/.well-known/acme-challenge/XOEG2EKCF_MQ0CQGLKIK445MDO4F_ZP5 1 64 0 1
+/.well-known/acme-challenge/53DSNV73PL4QEAANEXH3IDIUT1WKN7A_ 1 64 0 1
+/.well-known/acme-challenge/ZGLV7G6LTNW2CSKZ3FEF2KDAEGC51Z-F 1 64 1 0
+/.well-known/acme-challenge/KG8PDFDOEQLS3FZV9OYEAB6IKIOOPMUR 1 64 0 1
+/.well-known/acme-challenge/FAVT-NV49A8MFQPEV4TNYWRUJ3FHFSTF 1 64 0 1
+/.well-known/acme-challenge/-8GJP8SGX20Y6SYCQCF9803_DSPR-X3C 1 64 1 0
+/.well-known/acme-challenge/2C6OCDT_5UJYSRNW8W7R28STOSQCG8ZW 1 64 1 0
+/.well-known/acme-challenge/EXJPWA0MQWZT98TAD4CUXKKXR5KSH_27 1 64 0 1
+/.well-known/acme-challenge/04X-ABXHHX_6SDOUOV1DJXNQS3AO1VPJ 1 64 1 0
+/.well-known/acme-challenge/5X6XIAEW_YYBGWDBZ95JX7-OSHP7W8AG 1 64 1 0
+/.well-known/acme-challenge/D_6XMS1QHI9_EC21_NH9VDQ2GKG_50-9 1 64 0 1
+/.well-known/acme-challenge/XJ1JP3H23AS2DCZOGM2CHWJCUA1ZFV7E 1 64 0 1
+/.well-known/acme-challenge/BPWTMJVXZ3UQPQ2675D8T2O98A0DYATP 1 64 0 1
+/.well-known/acme-challenge/Z6ZGRRGKBSMMW0V4GA2_YGSH-X0CFQNP 1 64 1 0
+/.well-known/acme-challenge/JTTBTP-A_BO8VH1W84METBQCBK2YNSNO 1 64 0 1
+/.well-known/acme-challenge/H6JHF8V4WCR1VN88LU4DMXT7IYJ00TUI 1 64 0 1
+/.well-known/acme-challenge/RFRFE9B9PHVVXVH92IOSMVBY3NQX1MWH 1 64 0 1
+/.well-known/acme-challenge/PKBIQBCRCKX3CSXO1SGD4_5HGB82B6VP 1 64 1 0
+/.well-known/acme-challenge/7NGIVAUWPPODJQF9V6OM-R6BJMLY4X_Q 1 64 1 0
+/.well-known/acme-challenge/BZ4F78R544D87D08NKI0CICRKUV3UW7Y 1 64 1 0
+/.well-known/acme-challenge/N0VDMK-R5GB81SSA4P4SEQJOI9ZU85XR 1 64 0 1
+/.well-known/acme-challenge/F4IPZQQZZP4CE0-EM5B_DTUDLJQRN0NZ 1 64 1 0
+/.well-known/acme-challenge/3UC3S2_AN9MYWOG8VL438IHE0X98047L 1 64 1 0
+/.well-known/acme-challenge/S7FTKPKTIYVBWI5U_HUJA6U81DNVS_T6 1 64 1 0
+/.well-known/acme-challenge/RJ7A4OW_9YTZG_ZTUDJITG8PN6A89Y_X 1 64 0 1
+/.well-known/acme-challenge/H2OG4B1XUS5MQI8WE7C5NN5JR5B8-95H 1 64 1 0
+/.well-known/acme-challenge/A1R21VVJUQAGKD1C877FW11S_EGU_D-6 1 64 1 0
+/.well-known/acme-challenge/YLMHDS2O-UV29WD2DQNRGXQNBHV08R-I 1 64 0 1
+/.well-known/acme-challenge/UJHVEO3SQ3I_CTPK0CMU7TQ2IFDFKNLM 1 64 1 0
+/.well-known/acme-challenge/7A-__O0-7DMDZWK6AF1-_85IASPR5WJ5 1 64 1 0
+/.well-known/acme-challenge/4BF3XLRRXYXI4SVZIYQSIOALF3VU5KEB 1 64 1 0
+/.well-known/acme-challenge/MANSNX23299VUFMJCU_DALG-VCNMU23Q 1 64 0 1
+/.well-known/acme-challenge/ISBLMRFMJ84VJAV-B_RMM2X-867QYWDM 1 64 0 1
+/.well-known/acme-challenge/Y5UO3NTVZQE5TWKYC3VICZBWCWNO06PL 1 64 0 1
+/.well-known/acme-challenge/R-JN9GTG11C-DS-G4P-8-WFOAMTHN3ZI 1 64 0 1
+/.well-known/acme-challenge/VLC0440DLA5DSVCCHB872-F347IFE8U- 1 64 1 0
+/.well-known/acme-challenge/Z639XPXJAP550M24V435-6FSOTXDUSTO 1 64 0 1
+/.well-known/acme-challenge/_M5U25E69P5WM8V1-K_63_6SGW0NDK8Q 1 64 1 0
+/.well-known/acme-challenge/JCE8PG1JSLXBC8QX-9HZ0CD-2V1WJ2TX 1 64 1 0
+/.well-known/acme-challenge/0KAUUP4FZO4XIQKK9NWQ1YKGUYQ1TJQC 1 64 0 1
+/.well-known/acme-challenge/H4M4B84U--ZR4WE04A91VPAJ5F66BFN0 1 64 1 0
+/.well-known/acme-challenge/3VUZ5ZN5YQ3Y4K7UCKA811Y1RTPJV3N3 1 64 1 0
+/.well-known/acme-challenge/MUO802C9_-B7QUFBZJQSOQD4SE61SRDX 1 64 1 0
+/.well-known/acme-challenge/TSVWZBESGQQ0QGE3MQV9GFFVIUSFWKHW 1 64 1 0
+/.well-known/acme-challenge/QPOJCY8IJVSW758EWK1B03G6__IUSGB7 1 64 1 0
+/.well-known/acme-challenge/RGJ6LGB13TCMFYWEEPM_4FEA9YZ7JJU- 1 64 1 0
+/.well-known/acme-challenge/99KEM71XGGB2QNHE4UT8RFRY3FLAHBD6 1 64 0 1
+/.well-known/acme-challenge/VSHK9CENMSADPWRS7080VB6LY_TET0TK 1 64 1 0
+/.well-known/acme-challenge/UPTGCSC53EXBFGLOW6V_VEW1BVIMQCDZ 1 64 1 0
+/.well-known/acme-challenge/VVKPQ7RPMHYGFS4VK-FDW7-68OQO9XZS 1 64 0 1
+/.well-known/acme-challenge/W_DZMTT6M0OTKJ9I7DIGG1TR9RI49U7W 1 64 0 1
+/.well-known/acme-challenge/LX413ZUMWR40PIXMGVB_CR8RI3NMFRJS 1 64 0 1
+/.well-known/acme-challenge/TO6_NEBAVLHJHCU5Y3C4ZBTR_Y2RRV-O 1 64 0 1
+/.well-known/acme-challenge/QV33Q4DTJ7WH1IX7LIFMQFHO7FG-GWAF 1 64 1 0
+/.well-known/acme-challenge/QYLUNALL8K_VLGHP0JC05VYQFUE6A105 1 64 0 1
+/.well-known/acme-challenge/TC16J5QEPCGULESJ2TQ2C3R5QN05LFPU 1 64 1 0
+/.well-known/acme-challenge/AJURGLVRQ56G2ZS502AL0MSLMWOFZG4E 1 64 1 0
+/.well-known/acme-challenge/F4_70-H2E111IF30X6UYDZXQEGWAJPC0 1 64 0 1
+/.well-known/acme-challenge/ZPH9G71-YJSD0XD2-2C_G2SSEM2HUJ23 1 64 0 1
+/.well-known/acme-challenge/N4JQ8J-YC57JG8X_O8O4AAB5TLDS4KGS 1 64 1 0
+/.well-known/acme-challenge/E5VBN71G7P4-MKYJ7RIOTUUY-CJ3VTDH 1 64 0 1
+/.well-known/acme-challenge/VFL6V449II-ZCV47M-_E22ZKXYDCQRHW 1 64 1 0
+/.well-known/acme-challenge/VIG2WKQDEP9P5JNQNJ_YFEBCA_X6XH3L 1 64 1 0
+/.well-known/acme-challenge/F5BRB50SGI_X5Q0UIY22GBSQ6GHV0971 1 64 0 1
+/.well-known/acme-challenge/IA8DRTFGX6ELH6YQ5ID5CNG95VWFIIIC 1 64 0 1
+/.well-known/acme-challenge/GQUV4BNV-2PMADDN0YK1R7O-FGNN_REJ 1 64 0 1
+/.well-known/acme-challenge/Q3VIUMOJRR079HUX2CY2ET3PEL9H020S 1 64 0 1
+/.well-known/acme-challenge/WLIEWX7NZH7_EQO5HZL_JK3SR9X421_1 1 64 1 0
+/.well-known/acme-challenge/3O7D4WVB-UKWYE-_G5SZBLLVK81UX6QF 1 64 1 0
+/.well-known/acme-challenge/5ULSPW69K5WAVFX3TXMGB2F18PBRTRCG 1 64 1 0
+/.well-known/acme-challenge/KQV2TUZN7WAOYYPU_5RJS5YHASCZ05U1 1 64 1 0
+/.well-known/acme-challenge/-MVRUP2FD2357JYZOL3BJH3BQQ9Y08RC 1 64 0 1
+/.well-known/acme-challenge/7BZ4CYHQ1ZXFS_W4MTZSCOYMXPGMYFHD 1 64 1 0
+/.well-known/acme-challenge/7F_2525SG-UU11987XNU2GVBEKWB2IYQ 1 64 1 0
+/.well-known/acme-challenge/J7YCMU_O8CHEU73CSFXO089UU8YF-NC0 1 64 0 1
+/.well-known/acme-challenge/XGM812UDG_0ZFI1VH9HF1U23FAJ6_RXL 1 64 0 1
+/.well-known/acme-challenge/SCYYOXX8Z2Z3ITKOSTAD6SFW7_QKSX32 1 64 0 1
+/.well-known/acme-challenge/U8XTZO24QY32G3--99M1LU_2AITLOXN4 1 64 0 1
+/.well-known/acme-challenge/_8YJF86XH014J8MNCZZ7CKY20F995L59 1 64 1 0
+/.well-known/acme-challenge/YYXQJDQESMMC6PX8FCTZ42E4869FYIB1 1 64 1 0
+/.well-known/acme-challenge/Q5D5-SVBCOZ9-9GR85Q4MBG4--SVZM3M 1 64 0 1
+/.well-known/acme-challenge/3JKPUKMS1NUEPDN2HQPG7ILD4548PH4D 1 64 1 0
+/.well-known/acme-challenge/T16N69OLFH6J373-_1D58O-P3O7B3X1A 1 64 1 0
+/.well-known/acme-challenge/RN-X8YSE8Q98868V1ZJWEG50JCPKS_ZR 1 64 1 0
+/.well-known/acme-challenge/6VOQAB-S3JHD7JS3ZI32G5H2NN-GI327 1 64 1 0
+/.well-known/acme-challenge/UE8YD6BUSFS0O4L0OWF9OH42Y5U180WX 1 64 1 0
+/.well-known/acme-challenge/C_RBVG3C9TOD8E6OPZCPLZD79357F50J 1 64 1 0
+/.well-known/acme-challenge/QP973PMWLHVBIIQAR-UL7D0C0H2KJN59 1 64 1 0
+/.well-known/acme-challenge/NWF6U4FC23G8AA25QSXWBSD79IUPWN96 1 64 0 1
+/.well-known/acme-challenge/98IOUQ6IZ-JQK7P5V_4AVB09LJ40237U 1 64 0 1
+/.well-known/acme-challenge/0TFS0P0LRQ6UB5BK32Q1SKQLND7K7_FG 1 64 1 0
+/.well-known/acme-challenge/SFIG68251N8EYEJ_VXTYCEETH626DB-8 1 64 1 0
+/.well-known/acme-challenge/4AW1RC1T3ZJ0_GU7EC--2XF_7YBVOGPA 1 64 1 0
+/.well-known/acme-challenge/TWV8W5T1CDW9YDM4N8BX-6FQNIEUZ--R 1 64 0 1
+/.well-known/acme-challenge/2XGUSAAOEA6QO41BJC0ERPEO1MD6GRHK 1 64 1 0
+/.well-known/acme-challenge/MVJSKSQ3H9485WF6_NZY3IQT73AJ0H6S 1 64 1 0
+/.well-known/acme-challenge/VX881O2JQ7767_QB53IOWMFT2EGNXQP5 1 64 0 1
+/.well-known/acme-challenge/WCAMANEIHPYV-E814SG1EJ-JRPNOSVDR 1 64 1 0
+/.well-known/acme-challenge/2BHV31SSKXVGQ9K1F1S0GH66H-LRPOE5 1 64 0 1
+/.well-known/acme-challenge/YQHWN4WGHYFJ4BMX31V2OW63L229-70B 1 64 0 1
+/.well-known/acme-challenge/HG_TVQ02ODVR1BIGAMHKRV9U1P7C0CPV 1 64 1 0
+/.well-known/acme-challenge/7JSY0WOLNSB1MS1UN3WJC13--PXB55H5 1 64 0 1
+/.well-known/acme-challenge/27PLGP6PC2-_09O-MWQOTV6U9V5LMYVF 1 64 1 0
+/.well-known/acme-challenge/U6T-KP1R60IO5R6NZ52LSPYKGPJ24JW7 1 64 0 1
+/.well-known/acme-challenge/2SQM2W9LWAXW5_PLKUM_G4P2G6_13ZSZ 1 64 0 1
+/.well-known/acme-challenge/L5YHYPUAN2U_M-FAN5LKDXRP11AEOCMG 1 64 1 0
+/.well-known/acme-challenge/9DWVL0XRBVAMRUS2XG-9Y5UZXLFSNR4L 1 64 1 0
+/.well-known/acme-challenge/0TUGVG8AZD-CKZ6L1T3D9C2TJIVAI9CT 1 64 0 1
+/.well-known/acme-challenge/MPXQSRT5H4KTOR6YROM60KXAFXA18QJK 1 64 1 0
+/.well-known/acme-challenge/DW_7CUQAB1BZCTW92NWKRNXM3KQVZ7FX 1 64 1 0
+/.well-known/acme-challenge/UK17AB26SPOWW8T8DMXIG9WSMKGA1U76 1 64 0 1
+/.well-known/acme-challenge/NN49J7MF8Z_2D6CFT43UW_GSHQRDB5K8 1 64 0 1
+/.well-known/acme-challenge/_ZNW5BPO87ZME7F3HRVP37JGG3A7IYMF 1 64 0 1
+/.well-known/acme-challenge/HONOKWE9FW6M3IJD1-0XIBLXO85O1FZ7 1 64 0 1
+/.well-known/acme-challenge/4LTQA348O4VXIOBGZH3TNN3W6CTT_FZ3 1 64 0 1
+/.well-known/acme-challenge/H0N0MMA5Y12S2PBOGL_B5N8FPDV77YTI 1 64 0 1
+/.well-known/acme-challenge/HR00ZFI317RQ0_0V6W4I65K2XRDMH3SL 1 64 1 0
+/.well-known/acme-challenge/QZDEKZNP0HQUT09CIQ23X75_UBVGB-O4 1 64 1 0
+/.well-known/acme-challenge/TRWN4E62TSK--7EVV7XHG1EEALJ3L58H 1 64 0 1
+/.well-known/acme-challenge/5H27IWO64T2EI5J9UC5ZOD1PZNG29ZRH 1 64 0 1
+/.well-known/acme-challenge/6CYIIMF7C63S9CD8R53AQN1N8RK8M1WB 1 64 0 1
+/.well-known/acme-challenge/6SQ_T7TLWV-_ED1XLRNK42A3DE_0ZD7Z 1 64 1 0
+/.well-known/acme-challenge/J6A5QAWNL60ZL3T_QZ74ZTDJMPXNI8CO 1 64 0 1
+/.well-known/acme-challenge/8T6OI29AHK7_1E8DN_V04260J4AV5FLZ 1 64 1 0
+/.well-known/acme-challenge/NEJWIW4AGOVFN4RK2M7RCGCA0QRZTBK9 1 64 1 0
+/.well-known/acme-challenge/U-EPYLYM3AC3XV2RFS-K-2CCLIS0TIN3 1 64 1 0
+/.well-known/acme-challenge/B1QFZJROQKWR6ZDSY5NGLHQP1UHMORBG 1 64 0 1
+/.well-known/acme-challenge/NUZ2VEYAAL9XV8XPUG477KJS6YDN671V 1 64 1 0
+/.well-known/acme-challenge/5H0S_UQ-Y3UHHECN-Z_STBCC_5F7HPD_ 1 64 1 0
+/.well-known/acme-challenge/-V_F4QHHCCHBFXM00X2OADIBTKD8YJNV 1 64 1 0
+/.well-known/acme-challenge/FAF6_K7REPLKX5NFM-KYQELGM7Z1X_LV 1 64 0 1
+/.well-known/acme-challenge/DNB6K24XXIQ0EIE14ATOWFQ_GW8-V7-A 1 64 1 0
+/.well-known/acme-challenge/RHV4JHT-U9UV4_684RTX6FI6UNG9L0FX 1 64 1 0
+/.well-known/acme-challenge/VS8QLVUTBWSTSAVDTYA6L74UO34TQ4AF 1 64 0 1
+/.well-known/acme-challenge/KPPKLJQ7ATWGHU51_H38JWA-NOS3_89J 1 64 0 1
+/.well-known/acme-challenge/DRPSP3YSYEFOGTPNY44NAEXYU97VN2Y3 1 64 1 0
+/.well-known/acme-challenge/KMUFRBOY7OJ24TJQHOBZJA74ADS7C9MJ 1 64 1 0
+/.well-known/acme-challenge/WGPMC_I_7YHT4UV7E10MET2DKQKWT021 1 64 0 1
+/.well-known/acme-challenge/6JH0_WNYMEFZM-KWZ7ES8H92KFJA93LJ 1 64 0 1
+/.well-known/acme-challenge/5HCBEGNTALQGPWQXVJ8T5MEGBRKW8KSV 1 64 0 1
+/.well-known/acme-challenge/Q1ZRW3GKK1_5H1S37BTSV1W33_C2PWYP 1 64 1 0
+/.well-known/acme-challenge/4A6DOXE37G0J9QVZRLN1TLOA6C30HRHY 1 64 1 0
+/.well-known/acme-challenge/3W-U2LSMKL6D60HQ7D6ICSSNF5X-F8GJ 1 64 0 1
+/.well-known/acme-challenge/T3GXBYDP3EV56OZU4BCN9I6TWA7HOCZ_ 1 64 1 0
+/.well-known/acme-challenge/OHO05_AF3S20ALHL5QUBEFIQ0ISXAR-2 1 64 1 0
+/.well-known/acme-challenge/S-DYNPGAJVTONE4LP58FWDTSR6_-YXEQ 1 64 1 0
+/.well-known/acme-challenge/7-BNNS2I6R-L6IW4T-42YW-JCQMDDR1W 1 64 1 0
+/.well-known/acme-challenge/BZA9CXRQ8OZECE-ESZLY1A8109CCOVW_ 1 64 1 0
+/.well-known/acme-challenge/QR119ZMQQU_-XNE6ZK6MN-P394ECJZE3 1 64 1 0
+/.well-known/acme-challenge/M2GKCZMLKLU3TY1FNN3Z0W_1CQT9NEMY 1 64 1 0
+/.well-known/acme-challenge/Z0AGXU2VTY_2AW9MBB3KO6EA233CD9P8 1 64 1 0
+/.well-known/acme-challenge/XA48S0I4W7PDJYO88KIAT1UN_1YUW27L 1 64 1 0
+/.well-known/acme-challenge/75CSQL35OUOUP6IHZYLJP1V-T0W87LNQ 1 64 0 1
+/.well-known/acme-challenge/R48YXD5A2EYOBZ-P16CV1W6U0BNQG5PW 1 64 1 0
+/.well-known/acme-challenge/TQI5SLO_GYSX520QYTJHDUEA73Z0EPB4 1 64 0 1
+/.well-known/acme-challenge/2X2UDBTK971TK4AHFY3I7RH20MC6AGBR 1 64 1 0
+/.well-known/acme-challenge/ZYIR-3FUOSV8NIKSRFWH-_O7U0GGM72I 1 64 0 1
+/.well-known/acme-challenge/3GPRYBBNASTGVM9NBCA-2CVKI0473_XV 1 64 1 0
+/.well-known/acme-challenge/1SFKFIJJAAV9BQ62XK4Q51M2WN459QD3 1 64 0 1
+/.well-known/acme-challenge/2VPBVVAQ9VPLGTRYFBNITZEP_0U7-CY- 1 64 1 0
+/.well-known/acme-challenge/X7K-XCB53YWYW31MIPQINIPY8HP5_NKN 1 64 0 1
+/.well-known/acme-challenge/SW37R-SP2_47DXVF6ZR9TPWCXXUMPT-6 1 64 1 0
+/.well-known/acme-challenge/WYXJ_K1_L2U5MI6D0_61B1G9V11M5EDQ 1 64 1 0
+/.well-known/acme-challenge/_CSXKB_-7LAIF0HR151-AL4RWSK8Y97A 1 64 1 0
+/.well-known/acme-challenge/BU-8X8GHFZROQ_XHGE_HB8ZWQ62W4QUV 1 64 0 1
+/.well-known/acme-challenge/36KNJLC0K3OTJFDPUQ2_XHG-NUK_AP_M 1 64 0 1
+/.well-known/acme-challenge/6H_696PBIXPUS42OZYTBU83WX7AT12EW 1 64 1 0
+/.well-known/acme-challenge/7EPH8S4ZZHV7FK229HDQ2D-TIILT0S2H 1 64 1 0
+/.well-known/acme-challenge/HGU6YSZUW1S1WPT_9H86DUMNDYPGXNHM 1 64 0 1
+/.well-known/acme-challenge/E92ZT3IDGCTQG_UIFPMRDNM2V6CHJYXY 1 64 0 1
+/.well-known/acme-challenge/_S38X2038WD-DFH1YLF6IVPG7PRC71ST 1 64 1 0
+/.well-known/acme-challenge/KPPQRJJTB23_UP3GC9GTDQ8M6W7O25CJ 1 64 0 1
+/.well-known/acme-challenge/PB5D6K5RA9PSQYOSICZ7PHLWD9PLIFC3 1 64 0 1
+/.well-known/acme-challenge/Y3LXOCYXQ886TM368WRHMQ0A0L6P1L85 1 64 0 1
+/.well-known/acme-challenge/P_PA3ILEWUS6G7264B_69--A7S_KNC20 1 64 0 1
+/.well-known/acme-challenge/W9IL2-25Y3CG_N5UFNBICYPCYMX9TZVR 1 64 0 1
+/.well-known/acme-challenge/O-VWY_BUP4FT75XROTF08Z-F0QYG3L28 1 64 1 0
+/.well-known/acme-challenge/BCV64-ELL-6FN2FRSI_A_6UUPT_TFQBD 1 64 1 0
+/.well-known/acme-challenge/TTDFUNULJAOIUFKLWVE-PXIX4ML6VND4 1 64 1 0
+/.well-known/acme-challenge/UJDHGS25TW9YFOMCTXCYUW9Z1BH_ZLC2 1 64 1 0
+/.well-known/acme-challenge/UNJTU01-GXWRAQ1WZLXZ_-ZXR8EBHAQ_ 1 64 0 1
+/.well-known/acme-challenge/I2ABOUS94U64OMA5ZL9BMDLGFEJ-ULTM 1 64 0 1
+/.well-known/acme-challenge/789VQ17YNZO8AMJDRU20_T3STXFUF8T9 1 64 1 0
+/.well-known/acme-challenge/8Z8E3-EGACRVCTX54IPAM8SUIGK5ERUE 1 64 1 0
+/.well-known/acme-challenge/_IRZIP4SXQ2N7ZV-TMB1792AY8CE4V-- 1 64 1 0
+/.well-known/acme-challenge/M_0MB-ZHLPHTRNZYFJZZHA11QQ5NO69Y 1 64 0 1
+/.well-known/acme-challenge/ARKXZWQX19FAH9ILSCBGOQM4FORS_QFM 1 64 1 0
+/.well-known/acme-challenge/G8JIAMGN650EFQXX53H3I_B9U-E7AQPT 1 64 1 0
+/.well-known/acme-challenge/-0_VCOIT9UEOOM3XX-9AJRCIZ3A4WJF4 1 64 1 0
+/.well-known/acme-challenge/JPFU8YWOL6XGCI1OTB4_GJF4KQ5A-53L 1 64 0 1
+/.well-known/acme-challenge/STO15E0D3GDS-BT3V3FWTDWS56MVUQ4S 1 64 0 1
+/.well-known/acme-challenge/DE_08LIA4F2H2VUKH8K_47REM4AAQFTF 1 64 0 1
+/.well-known/acme-challenge/F4JSHU4ZMJ25IJTLEXRKFTSL938FWKNU 1 64 0 1
+/.well-known/acme-challenge/D5IBRW82A9HYNBC59EXXQV87TRFO1FN7 1 64 0 1
+/.well-known/acme-challenge/JXSC21EG-YLPPU-NH1T4NX9DU5NSCHG5 1 64 1 0
+/.well-known/acme-challenge/MHXSTONMLPCLW5E2PQO4DPVEFXVL3TJJ 1 64 0 1
+/.well-known/acme-challenge/D1VR3179ZK-Q9E2HV_ENEE1UH9ZQ_UIB 1 64 0 1
+/.well-known/acme-challenge/3DR64A9IVHZYKKUE6OIFM6V1631_G6NX 1 64 1 0
+/.well-known/acme-challenge/Y7OK_JDHOCF9BB946PG4Y23ASI2M0PW_ 1 64 0 1
+/.well-known/acme-challenge/YVLNQG60XKGH3KMWN1C3DJ-XOZI_XT4B 1 64 0 1
+/.well-known/acme-challenge/LKU5HCCPC5Q4NHRTT5_U_E0WMSH08BNP 1 64 0 1
+/.well-known/acme-challenge/NWDTCPDK6NZ2F6TQ59_NYOWFTZ5UQLJR 1 64 1 0
+/.well-known/acme-challenge/NA8LUATDOUUBOF-GUOJPJ_VJZ-HUPSGE 1 64 0 1
+/.well-known/acme-challenge/ILNG0DT4SK5-IF28VNR-HN_HM8E7RTP4 1 64 0 1
+/.well-known/acme-challenge/T3RGDMEX-9JQ1ID7F37FUW1F7WDJFHPS 1 64 1 0
+/.well-known/acme-challenge/X0OUOA4RJ18NEENPDDJFLL2MWYTC-7NW 1 64 0 1
+/.well-known/acme-challenge/5NUUAEL0BKMK8BX4NA20MSA6ODYVW6VV 1 64 0 1
+/.well-known/acme-challenge/9OXPSTMHX_LYXU6E3ZR7GK8_X18B05RV 1 64 1 0
+/.well-known/acme-challenge/47I8GZAFC5K9J-BTPUROKZI5KVSVXRU_ 1 64 1 0
+/.well-known/acme-challenge/V2GHAQT24NCD51GKEMCORU29OQ5LEUSA 1 64 1 0
+/.well-known/acme-challenge/4CI303KUAWXC-TMWHJL6LLFUF-URZ-39 1 64 0 1
+/.well-known/acme-challenge/RGZUZDO2SI8JF80ZHNFQLXBO0EFMBB1G 1 64 1 0
+/.well-known/acme-challenge/MO7AA7OTR2NRI8A4JVSQ6X0MILJQQS9X 1 64 0 1
+/.well-known/acme-challenge/OW0LJEQHA4U4QBGL3HFP238ASFSXQQFT 1 64 0 1
+/.well-known/acme-challenge/EB-B1Q0SM_8HRWXIT92QQ0YCSN-H3NGA 1 64 0 1
+/.well-known/acme-challenge/S09JCQQH0IAVGDWIWJUN5L59373Z_-N3 1 64 0 1
+/.well-known/acme-challenge/VIUF21K1HO7WGCH8LEJBTIETM6MV4JRQ 1 64 0 1
+/.well-known/acme-challenge/VCORNPOGZFTH4Y027PTHTJVOWWGO9ETI 1 64 0 1
+/.well-known/acme-challenge/H16ERO17FWE92F_YH-83UP8L_1UD2Z63 1 64 1 0
+/.well-known/acme-challenge/D_B03BLJ-7VRKCTDEFYBVRUZU59YRCXE 1 64 1 0
+/.well-known/acme-challenge/5WCKRMXLCQL801J-C890X7ME5NG8FTYY 1 64 0 1
+/.well-known/acme-challenge/-ARMQEHE0KAAN8SKKQIV-UFZ28IH-72O 1 64 1 0
+/.well-known/acme-challenge/06_SLPSF6F1YY2X-8XLZQ84723LTSC3- 1 64 0 1
+/.well-known/acme-challenge/W4ZII0RAXLHDT48ZRL2A21K-QX01RXGC 1 64 0 1
+/.well-known/acme-challenge/6VXT2TB0RQEOKVQS13J30U9FWD2MUX2_ 1 64 0 1
+/.well-known/acme-challenge/ZEKFJLGZQAR0AI2QZVIPSKZ-R5FLCZ_5 1 64 1 0
+/.well-known/acme-challenge/S488M9UXD21V3P13398K8J2N2ZDU0G_0 1 64 0 1
+/.well-known/acme-challenge/L7_MQG-H6Y9HGJ4M10G6M4650N1R9GR- 1 64 1 0
+/.well-known/acme-challenge/7WW03KMNSD46_25A_3T86AMQUDWC0VYO 1 64 1 0
+/.well-known/acme-challenge/93BT3YSYTEDD_T4L_LXXXTPF_QCY9DME 1 64 0 1
+/.well-known/acme-challenge/M-DFGJU9YJE8Z8G1MFG41O8JZTNEX3NQ 1 64 1 0
+/.well-known/acme-challenge/QJE2TCEZEQB49WSV8OVXYZDYD19KZPX3 1 64 1 0
+/.well-known/acme-challenge/-I1-GPEBMDNTQ_K8PKZGDT9GIKHJBTN2 1 64 0 1
+/.well-known/acme-challenge/UF26OH5M74JIPKXR5YGT65EYTJ6SDXN6 1 64 1 0
+/.well-known/acme-challenge/-HEULDDSYNX5B25WEGN_A-F_PLE01H4T 1 64 1 0
+/.well-known/acme-challenge/0IS4D-R0LD1ES85B7F-Q5RD1MG6IMUIH 1 64 1 0
+/.well-known/acme-challenge/3NC6MZZ99M1L3H-0YZKUMEVZ9XFO71ZI 1 64 1 0
+/.well-known/acme-challenge/9-YPYR-N1_OQND96QHBXGCGGF7L1WWXI 1 64 1 0
+/.well-known/acme-challenge/-DKPAIIV28HEWSYTMN-C46OM4O6ZNMZA 1 64 0 1
+/.well-known/acme-challenge/7ZJFPZHPEWJ99U_1A20GI-8-QAF2YW2Y 1 64 0 1
+/.well-known/acme-challenge/YEQHLC6CHFJ0SQJ8A_MEI5_K7J-TTIVN 1 64 0 1
+/.well-known/acme-challenge/Q8_7K8QYLEAR_OXGTNUP8HJ0X-65TPJH 1 64 1 0
+/.well-known/acme-challenge/U2Y4MODG4G44YS74Q5XQBRR_XOP8GO0F 1 64 0 1
+/.well-known/acme-challenge/KJBGKW259DWB06CUO7F19JLCDV420NMI 1 64 1 0
+/.well-known/acme-challenge/LTBMSGMGIXGK2GEFCSB62H3DQ0FDO9A0 1 64 0 1
+/.well-known/acme-challenge/K2Q7K5ED6NI7XRF-KZ1N1HH5PVCOK0T7 1 64 0 1
+/.well-known/acme-challenge/WPCVXX87D33II7FUV92SF2VFO8PQWMAS 1 64 1 0
+/.well-known/acme-challenge/L0GDUXTKS7XRI8TG4NGMJBZ1JKC_B013 1 64 0 1
+/.well-known/acme-challenge/XI8V5ERMCRW1G945MFP5DCFCYD7I3ZP_ 1 64 0 1
+/.well-known/acme-challenge/IBES233DG6GXURJDK3T1Q0TIJ-85GJ_A 1 64 1 0
+/.well-known/acme-challenge/TC-PDQGO9GU91EBUFJVST_9FD8MI2BXV 1 64 0 1
+/.well-known/acme-challenge/HMS6ND91OK4AAK2O44-9WBR14JD_JJG2 1 64 1 0
+/.well-known/acme-challenge/H4R-RFJ4869L_6W9C7CMUE3TZP5PRA4I 1 64 1 0
+/.well-known/acme-challenge/7NFW-F2AJFGFRNTWH-S7JF3FRPL9L_28 1 64 0 1
+/.well-known/acme-challenge/GY8SO4I2FZAHK5M26H3VD9YE49QR6X0D 1 64 1 0
+/.well-known/acme-challenge/3F-FI1O2MB6SH-U_6GE6JMDV54Z1YYZ_ 1 64 0 1
+/.well-known/acme-challenge/Q99NQXO7KYXQ4Z3AMG6CL7-F-659SFEL 1 64 0 1
+/.well-known/acme-challenge/RWJQZZ-B7BHUU7TPS_XFWS4L59P0CYFS 1 64 0 1
+/.well-known/acme-challenge/DXDJ17YC_YBIG7HFRCOSWP8FHAJ477RW 1 64 1 0
+/.well-known/acme-challenge/K0P0X-9V0SGC_BA-KB3K86EF9BCHDNHO 1 64 0 1
+/.well-known/acme-challenge/GF1I4-KEBFZSVBMWF2EMMPKJISZD5HB8 1 64 1 0
+/.well-known/acme-challenge/V9_UM827X858SWESYB7H7_3GKES0LUMZ 1 64 1 0
+/.well-known/acme-challenge/U_LW8Y7ZWMPY-UVQI0N5O8_AE-BL2S2H 1 64 0 1
+/.well-known/acme-challenge/4OT7ALXKAEG12WVVRWZAS0RSLR8ZTNKK 1 64 0 1
+/.well-known/acme-challenge/FFNPP28ZIKA5X_SOFZKRB_XY9GXD3TQ2 1 64 1 0
+/.well-known/acme-challenge/AIT1IJ1ECFWRLEH2VEKHAT0OVY_9E-DC 1 64 0 1
+/.well-known/acme-challenge/K11P930G44DTSMCH_BBHJBW9WOYNRV4D 1 64 0 1
+/.well-known/acme-challenge/-FJR097ML34ZYWJV8LA21T5D9JXTMTV6 1 64 1 0
+/.well-known/acme-challenge/PE341-O6F4WXB364VOAZNE-6QCRM3AEW 1 64 0 1
+/.well-known/acme-challenge/43LRFSEJLXQVCSAHOIY6OKZJM16P-_6U 1 64 1 0
+/.well-known/acme-challenge/NDK0EJIH_VIE_DHMZAKZGD4L52S76S4S 1 64 0 1
+/.well-known/acme-challenge/S2CYHM3097DDBE72CO1F3-DYY0UE-P7O 1 64 1 0
+/.well-known/acme-challenge/VS1VLPHQWN0435IYS6JZC3Q0B17QICJS 1 64 0 1
+/.well-known/acme-challenge/HNS8S9FNLEXG2YM6HM4V1Z25W8JAGRZ3 1 64 0 1
+/.well-known/acme-challenge/FGMMY2LF1M3JZU_7S4_MV-18LLXTZ89M 1 64 0 1
+/.well-known/acme-challenge/BZ01FUXIYH0Z-L8AW4P7JMBXB2OOY69D 1 64 1 0
+/.well-known/acme-challenge/W8A243HXEGFNOSIQJADPLFRZ0QIR5X0G 1 64 1 0
+/.well-known/acme-challenge/IBFXBTRY50QNA3VGEWZBML_OAUNS809O 1 64 1 0
+/.well-known/acme-challenge/5R_KE5A6UICXB2GWJZW-QK9I2P4E78KS 1 64 0 1
+/.well-known/acme-challenge/5HZ4GQFESCAP2-0KEN_P_WCV-4QAU-7_ 1 64 0 1
+/.well-known/acme-challenge/_QL47HEV3RW_O9J2Q_P_ZM5PUZ28FXL0 1 64 0 1
+/.well-known/acme-challenge/BKJ0SBZ59CUKEAPTKFCQTXDJ0ZIOSS41 1 64 0 1
+/.well-known/acme-challenge/DQTMN5I1YAC1XIKWZ0145OYSVK1I_JBR 1 64 1 0
+/.well-known/acme-challenge/G46D2F6QDUL9YC1MKG1_AR1HHT4-RQVP 1 64 0 1
+/.well-known/acme-challenge/LT7X_6M-MADAY87VOHP88QXT6RFX_WT_ 1 64 0 1
+/.well-known/acme-challenge/EMY-EM-0CZ5Z-W1GZGCRCWOLX6PNSJAP 1 64 0 1
+/.well-known/acme-challenge/FGAS3YYNRY15655JRAABUMPU__CMQ149 1 64 0 1
+/.well-known/acme-challenge/6656U1SY1BM7HXA10-GWSD22XXRW05CO 1 64 1 0
+/.well-known/acme-challenge/KRUX6IUXIUD_7_LS4HKX-O0S5VED82YE 1 64 0 1
+/.well-known/acme-challenge/4IYJOM440ZNZI61URMBB7TMF3PR77H8H 1 64 0 1
+/.well-known/acme-challenge/STB2J1VO9O9RG47RT2-DV6_D32TDWRG6 1 64 1 0
+/.well-known/acme-challenge/3_BIDTRNFVQP3RGJGWYJPL6P0Y1K4F__ 1 64 0 1
+/.well-known/acme-challenge/73LI1QJCSDUG_K-HSGYY7YUO58XWITS1 1 64 0 1
+/.well-known/acme-challenge/OST9UUH6ZGYFTFCS0CJCGQEELMDIA_RD 1 64 0 1
+/.well-known/acme-challenge/KFBBH54CYSEBE39RK-_AX8Z7UGG1X36G 1 64 0 1
+/.well-known/acme-challenge/WLTR7KH4BSQCTXEUV-W_-GL1JXXH6MS3 1 64 1 0
+/.well-known/acme-challenge/N0JXK48K9PGAAV9FPYCW1K82714U4JAA 1 64 0 1
+/.well-known/acme-challenge/EYGGJ85GHG_5E-SD9_CTN_ZTM2AJIKCB 1 64 0 1
+/.well-known/acme-challenge/PJ6BA32UPMH56P6IW4TJ4916WUA7LS6C 1 64 1 0
+/.well-known/acme-challenge/KUS11GX8_E4-6KBJUKGW5ZHXY3IB74W5 1 64 0 1
+/.well-known/acme-challenge/GVH42BFX_86XFVMQFE7CFS_73GTYBRL2 1 64 1 0
+/.well-known/acme-challenge/GS7UG0YC1CQDG7A4LSTONUZYCYCX61JZ 1 64 1 0
+/.well-known/acme-challenge/WNGUP5O059NM8KXABI60CWN79S09ID5- 1 64 1 0
+/.well-known/acme-challenge/E06MEA2883EYSHB9E6X4DS95EGEG7YG7 1 64 0 1
+/.well-known/acme-challenge/Z4BYJCZRZNJ7-YJDITD7JW_PCYE7E7_B 1 64 0 1
+/.well-known/acme-challenge/4ZOARH4LEV9_VUEEKD3PODAEWFARZ4ZH 1 64 1 0
+/.well-known/acme-challenge/I45M8_1JJUW6JSUYIFCS0IFYP6_UG6YT 1 64 0 1
+/.well-known/acme-challenge/VCZKJG4-GGJ53-ZNHV3P9UW6KOI-MJJ- 1 64 1 0
+/.well-known/acme-challenge/ETSS3PE5EFC-7RYLGJ2HIHXF7FKBLSTQ 1 64 1 0
+/.well-known/acme-challenge/6IESDAKX7VVYZQF58ZPBRPUO10F951F9 1 64 0 1
+/.well-known/acme-challenge/9XTWNGMMIHK76XKS5X50II4I7OWKBZG3 1 64 1 0
+/.well-known/acme-challenge/AP4PKYE8M6HWJL6CQ-LEAWY4I3QITNBN 1 64 0 1
+/.well-known/acme-challenge/SSKLNZZN2V9649RMAG1Y89WU47RG-CCH 1 64 1 0
+/.well-known/acme-challenge/7EO3_LPLZYQT--D0BKLSC80C6INS9SB3 1 64 1 0
+/.well-known/acme-challenge/L0Y5V0ZQAJ3TKQSCA8YAVZD_KNSDH7Q0 1 64 1 0
+/.well-known/acme-challenge/NF20XSJ2HOSBE-5Y7LB6ZVDE-C4UU87X 1 64 1 0
+/.well-known/acme-challenge/76QUV_MDIEF4O6MLODPK6Y81M7MC-ZQG 1 64 1 0
+/.well-known/acme-challenge/8KAGAS9BLGJMEKTGNN5RKZZE51FO2J_U 1 64 1 0
+/.well-known/acme-challenge/IR3WH1N33FER7BGPST-47K5NQ9Y_RYP5 1 64 1 0
+/.well-known/acme-challenge/V52I5Q2YP00KNMD6OK31N_K6OI636QC6 1 64 0 1
+/.well-known/acme-challenge/KUN23F5LLBVVM5K09TAY7F6YI64VI_6X 1 64 0 1
+/.well-known/acme-challenge/85SMH2_W9IO3X6ZY0_18WEIRTZM2QDM5 1 64 0 1
+/.well-known/acme-challenge/LMT4YOU6KU31VLFHBIEU5O_ZZL2DHTTU 1 64 1 0
+/.well-known/acme-challenge/ISCIYYQK3G16TQ-79TSBEI4VIJCJI1ZJ 1 64 1 0
+/.well-known/acme-challenge/JOZ-Y5DRALI0B8IWO342ZRJS8ANA5S77 1 64 0 1
+/.well-known/acme-challenge/08BIQRSF_WCTOJ-ZSABDQ152-SQGW6IJ 1 64 0 1
+/.well-known/acme-challenge/1_0Z2RQ-I9ZMC_IXPNYF4TM8-DL6YLT- 1 64 0 1
+/.well-known/acme-challenge/8E1XE-CXUQ5Z228H1-YH-WLLFPSD7EF6 1 64 0 1
+/.well-known/acme-challenge/-HTSSDGPMI_2HMCQQA1LI_TAQQ2Q-ZQG 1 64 0 1
+/.well-known/acme-challenge/XO80KEP0O9P4J8EXT4NTLDPDRKSSSJ1F 1 64 1 0
+/.well-known/acme-challenge/DGKCG95920NA_YEVCR_3PSL_BHVLM-1F 1 64 0 1
+/.well-known/acme-challenge/JUYKMXOEDCWI42QXGB9L_3X3YKZUINKE 1 64 1 0
+/.well-known/acme-challenge/9L0DKRMK6YQDXJ1G9M0YLLRTQFP4P5A2 1 64 1 0
+/.well-known/acme-challenge/P6C8T_34P51VH12W9CV_BIB_BN9BM5N7 1 64 0 1
+/.well-known/acme-challenge/A0J0N6DQ2AV6X_RRU8O255NDBIQHXZMJ 1 64 0 1
+/.well-known/acme-challenge/DPIIIGDYCM08VBF_C1MANHIP0UYSYSNM 1 64 0 1
+/.well-known/acme-challenge/2DI3K_NHGCJ53SR_7LNQT_Q3I3V43RRT 1 64 0 1
+/.well-known/acme-challenge/7LZ5COBZOFNWJLPZVRXIWP_Y4GWJXP5S 1 64 0 1
+/.well-known/acme-challenge/5V94CXY27GD1ZFLVL9KTYL3-E9Y84DYP 1 64 1 0
+/.well-known/acme-challenge/U1U9_NGOHN__ZH4JAQW_9FNI685H5CMO 1 64 0 1
+/.well-known/acme-challenge/7KIP_D-K3L0P3QX4SY5H4EOHC92624FN 1 64 1 0
+/.well-known/acme-challenge/GA-16018HOOSH-VPF2NPWXQQ29LZMWP2 1 64 1 0
+/.well-known/acme-challenge/9KB8XBQO_R5H0XI4DKOTGOM64XYFLDZP 1 64 0 1
+/.well-known/acme-challenge/IGPPD-V4W-EDDAYJBK6-W8WNCLGCHDHW 1 64 1 0
+/.well-known/acme-challenge/DVQDS_Q6DEYJGEN515EP-O3TDSE1Q1M5 1 64 1 0
+/.well-known/acme-challenge/-2T2HNUYMW0T3W-MX00KKWIT5LJ3_-66 1 64 1 0
+/.well-known/acme-challenge/6EFF5PSZFWJ27PP624ARTCU7L46CD7DI 1 64 1 0
+/.well-known/acme-challenge/-7VOGNZOK2H5T__R5H1YDKJZU_NUDU69 1 64 1 0
+/.well-known/acme-challenge/9LEUGPF6KM4FRFEWWNM2QS1TB6XWRQY8 1 64 1 0
+/.well-known/acme-challenge/B_2OFD2ZAG2SIMODFS1B4_389NM32CMA 1 64 0 1
+/.well-known/acme-challenge/L5LMP8-UZEE_4KGEN0GWQEN0_JELQ5ZP 1 64 0 1
+/.well-known/acme-challenge/80D1ORM-LG1E1R0FNIATTENJ3FWFVDB4 1 64 0 1
+/.well-known/acme-challenge/PU2U1VG4P__GUXRLXB62V7CZMJQB_3CA 1 64 1 0
+/.well-known/acme-challenge/D4XI-RTERIPFD8Z68Q1LOSWG6CY9XTLO 1 64 1 0
+/.well-known/acme-challenge/W6L-PEJRRKYYJDV7NA7FKFZZ2X8FSAZP 1 64 0 1
+/.well-known/acme-challenge/3LD_P5GC2SGC9R7QJR7CB_48VENPF3R_ 1 64 1 0
+/.well-known/acme-challenge/K_79CR6QGM_NJ-PT321OFTVGZS0BRH4L 1 64 0 1
+/.well-known/acme-challenge/OW_2O8COV02YLBKR946YJ2A7YECLQTZC 1 64 1 0
+/.well-known/acme-challenge/L3TD8IG7K64LVJ_32QE5G0M0WJD9SLRU 1 64 0 1
+/.well-known/acme-challenge/6_2GS5QVJ0J-GBBAMINR7KNXGKMJZ83O 1 64 0 1
+/.well-known/acme-challenge/0-25FVQ_P78A0UMN0HNGX318YAC9ZAUP 1 64 1 0
+/.well-known/acme-challenge/LVZWL5M7XGHOPOWS_UM3S2VWXS0X82YC 1 64 0 1
+/.well-known/acme-challenge/U62I66B79-MSB8I83SSW0QWVABRQZLBH 1 64 1 0
+/.well-known/acme-challenge/4CMZMDCT5ZH-VVLS0W06G84ME_PQ5CU9 1 64 0 1
+/.well-known/acme-challenge/C6XPRQDTDW83CS6X1MBYE6-DG4AEW33T 1 64 0 1
+/.well-known/acme-challenge/PECP7VVN4MHE-YM4VVMUW172CRQMCVZL 1 64 0 1
+/.well-known/acme-challenge/XVP-9J3M82AV8_JDPTC63LJ8IISC0BJN 1 64 0 1
+/.well-known/acme-challenge/ZNNTESCR-O24CEM8WNCIQU1F4OXLHJF4 1 64 1 0
+/.well-known/acme-challenge/R9GMF860443A27IFDZM_TOZ1OEDI3M1U 1 64 1 0
+/.well-known/acme-challenge/NUKQDUF5HU-GQ3MV3UWD-M6W526WJ_NL 1 64 0 1
+END_SIDER
+
+# Payload Range - Payload Frequency
+BEGIN_FILESIZE 5
+44-100 480
+0-44 445
+100-500 12088
+5K+ 1
+1K-2K 67
+END_FILESIZE
+
+# Request Time Range - Request Time Frequency
+BEGIN_REQUESTTIME 0
+END_REQUESTTIME

@@ -1,0 +1,71 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id GOf3Nc5gvmnjiBMAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 21 Mar 2026 02:11:42 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 21 Mar 2026 02:11:42 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w3sMw-00000005NRB-3Nsl
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 21 Mar 2026 02:11:42 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w3sMw-00000005NR6-3Haa@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w3sMw-00000005NRB-3Nsl@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 21 Mar 2026 02:11:42 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRpZXBlJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Sat, 21 Mar 2026 09:11:42 +0000
+From: =?UTF-8?B?TWljaGFlbGRpZXBl?=<yulyagabipo@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRpZXBl?=<yulyagabipo@mail.ru>
+Return-Path: yulyagabipo@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_708a8847a6e4e7209727af57cd48b8f9"
+Message-Id: <E1w3sMw-00000005NR6-3Haa@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_708a8847a6e4e7209727af57cd48b8f9
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+«Центр гигиены и эпидемиологии в городе Москве» (далее – Центр) является некоммерческой организацией – федеральным бюджетным учреждением здравоохранения Федеральной службы по надзору в сфере защиты прав потребителей и благополучия человека https://dez-spasatel.ru/dezinfekciya/podezdy/
+  Сокращенное название: ФБУЗ «Центр гигиены и эпидемиологии в городе Москве» https://dez-spasatel.ru/unichtozhenie-zapakhov/zapakh-gari/
+  Место нахождения Центра: Графский переулок, дом 4 кор https://dez-spasatel.ru/articles/tarakany/sredstva-ot-tarakanov-kombat-combat-obzor-i-ikh-effektivnost/
+  2,3,4, г https://dez-spasatel.ru/dezinfekciya/obrabotka-ot-gribka/
+  Москва, 129626 https://dez-spasatel.ru/dezinsekciya/vshi/
+  Телефон: 8(495) 615-5163 Факс: 8(495) 687-4067 (канцелярия) E-mail: fguz@mossanepid https://dez-spasatel.ru/articles/tarakany/chernye-tarakany-v-kvartire-kak-izbavitsya/
+ ru, Web: http://www https://dez-spasatel.ru/actions/
+ mossanexpert https://dez-spasatel.ru/unichtozhenie-zapakhov/zapakh-mochi/
+ ru https://dez-spasatel.ru/deratizatsiya-unichtozhenie-gryzunov/krysy/
+ 
+На официальном сайте СЭС Москвы представлен перечень лабораторных исследований, которые мы проводим https://dez-spasatel.ru/dezinfekciya/obrabotka-goryachim-tumanom/
+  Здесь можно заказать анализ воды, пищевых продуктов, чтобы выявить в них содержание опасных веществ https://dez-spasatel.ru/dezinsekciya/muravi/
+ 
+Дератизация https://dez-spasatel.ru/dezinfekciya/kvartiry/
+ 
+Мы подготовили ответы на часто задаваемые вопросы клиентов https://dez-spasatel.ru/dezinsekciya/komary/
+  Если Вы не найдете ответ на свой вопрос, то позвоните по телефону +7(495)104-67-53 и специалисты санэпидемстанции проконсультируют Вас по всем интересующим вопросам https://dez-spasatel.ru/dezinfekciya/pomeshcheniya/
+ 
+Безопасность https://dez-spasatel.ru/dezinfekciya/obrabotka-posle-smerti/
+ 
+Для борьбы с неприятной живностью СЭС разрабатывает индивидуальный комплекс мероприятий https://dez-spasatel.ru/deratizatsiya-unichtozhenie-gryzunov/letuchie-myshi/
+  Принимаем в работу объект, независимо от его запущенности https://dez-spasatel.ru/actions/skidka-10-pri-rekomendatsii-znakomykh/
+  В случае поражения помещений и зданий грибком либо другими микроорганизмами подбираем для обработки реагенты, которые безопасны для человека и животных https://dez-spasatel.ru/actions/skidka-20-pri-zakaze-obrabotki-srazu-2-kh-i-bolee-pomeshcheniy/
+ 
+
+------=_NextPart_708a8847a6e4e7209727af57cd48b8f9--
+

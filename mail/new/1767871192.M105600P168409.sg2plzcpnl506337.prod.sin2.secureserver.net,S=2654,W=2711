@@ -1,0 +1,57 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id uGepBNiSX2nZkQIAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Thu, 08 Jan 2026 04:19:52 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Thu, 08 Jan 2026 04:19:52 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.98.2)
+	id 1vdo3T-00000000hoj-45s4
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Thu, 08 Jan 2026 04:19:52 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vdo3T-00000000hod-40Lb@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vdo3T-00000000hoj-45s4@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Thu, 08 Jan 2026 04:19:51 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?R2ltcHNuZXJmZXQnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Thu, 08 Jan 2026 11:19:51 +0000
+From: =?UTF-8?B?R2ltcHNuZXJmZXQ=?=<gimpsner@smallbutnaughty.com>
+Reply-To: =?UTF-8?B?R2ltcHNuZXJmZXQ=?=<gimpsner@smallbutnaughty.com>
+Return-Path: gimpsner@smallbutnaughty.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_e2068a6567506955d5e317a20577c733"
+Message-Id: <E1vdo3T-00000000hod-40Lb@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_e2068a6567506955d5e317a20577c733
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+So, champ, I accidentally discovered something weirdly brilliant, I had to stop everything and broadcast this. 
+ 
+This thing is a pixel miracle. It’s packed with crazy layouts, bold vibes, and just the right amount of mad energy. 
+ 
+Still don’t believe me? Alright, go look right below! 
+ 
+Still scrolling? Fine. Imagine a cat in a hoodie coded a site after binging inspiration. That’s the energy this thing of wonder gives. 
+ 
+So go ahead, and bookmark it forever. Because real talk, this is next-level. 
+ 
+That’s it.
+------=_NextPart_e2068a6567506955d5e317a20577c733--
+

@@ -1,0 +1,63 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 6PX/MM4Iq2nswi4Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Fri, 06 Mar 2026 10:03:10 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Fri, 06 Mar 2026 10:03:10 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1vyYZy-0000000CrQe-33dZ
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Fri, 06 Mar 2026 10:03:10 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vyYZy-0000000CrQY-2yp8@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vyYZy-0000000CrQe-33dZ@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Fri, 06 Mar 2026 10:03:10 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRhTCdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Fri, 06 Mar 2026 17:03:10 +0000
+From: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Return-Path: natulya.fedosova.96@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_633b65d9256336477cb93105b5285b1f"
+Message-Id: <E1vyYZy-0000000CrQY-2yp8@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_633b65d9256336477cb93105b5285b1f
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Оставить отзыв https://shcherbinins.ru/aboutus
+ 
+Кейтеринг и обеды https://shcherbinins.ru/contacts
+ 
+Михаил и Арина https://shcherbinins.ru/uslugy
+ 
+Заказывали фуршет на свадьбу в Мосфуршет - остались в восторге! Блюда были свежие, вкусные и красиво оформленные https://shcherbinins.ru/aboutus
+  Особенно понравились канапе с лососем и мини-бургеры - гости уплетали за обе щеки https://shcherbinins.ru/
+  Отдельное спасибо за оперативность: всё привезли вовремя, сервировка была безупречной https://shcherbinins.ru/
+  Обслуживание на высшем уровне - официанты работали быстро и ненавя https://shcherbinins.ru/
+ 
+Данный формат идеально подойдёт для тех случаев, когда вам нужен красиво оформленный стол, но вы не хотите переплачивать за обслуживание официантом https://shcherbinins.ru/menu
+ 
+Кейтеринг экономит время на придумывание собственного меню и долгую готовку https://shcherbinins.ru/uslugy
+  Вам нужно лишь выбрать блюда из каталога и заказать фуршет с доставкой в необходимое место https://shcherbinins.ru/menu
+ 
+
+------=_NextPart_633b65d9256336477cb93105b5285b1f--
+

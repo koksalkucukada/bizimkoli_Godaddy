@@ -1,0 +1,60 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id XvKCHljr9WltzDgAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 02 May 2026 05:17:28 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 02 May 2026 05:17:28 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wJ9Hk-0000000FcLe-1PaL
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 02 May 2026 05:17:28 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wJ9Hk-0000000FcLW-1GPh@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wJ9Hk-0000000FcLe-1PaL@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 02 May 2026 05:17:28 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?R2VvcmdlTGlwJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Sat, 02 May 2026 12:17:28 +0000
+From: =?UTF-8?B?R2VvcmdlTGlw?=<vladimirliciko@mail.ru>
+Reply-To: =?UTF-8?B?R2VvcmdlTGlw?=<vladimirliciko@mail.ru>
+Return-Path: vladimirliciko@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_605ca34d48524078b37e337eb855ead2"
+Message-Id: <E1wJ9Hk-0000000FcLW-1GPh@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_605ca34d48524078b37e337eb855ead2
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Уже более 50 лет компания GERMAINE de CAPUCCINI предлагает салонам красоты великолепное качество своих профессиональных продуктов и средств для домашнего ухода https://www.germainedecapuccini.ru.com/product/nabor-series-golden-hours-excel-therapy-o2
+  GERMAINE de CAPUCCINI имеет одну из самых передовых в Европе лабораторий, которая занимается исследованиями, разработками и инновациями в косметологии https://www.germainedecapuccini.ru.com/collection/all/product/nabor-te-lift_in-gel-syvorotka-50-ml-krem-globalnogo-ukrepleniya-50-ml
+ 
+Возможность быть в тренде рынка красоты и позволить себе косметику, которой пользуются знаменитости 
+ознакомиться с ними можно в разделе Сертификаты 
+• Передовые научные разработки: Собственные лаборатории и исследовательские центры позволяют Germaine de Capuccini быть на шаг впереди, предлагая инновационные комплексы и ингредиенты https://www.germainedecapuccini.ru.com/collection/vse-tovary-brenda/product/krem-dlya-suhoy-i-povrezhdennoy-kozhi-stupney-perfect-forms-rescue-feet-correcting-foot-cream
+ 
+Логотип в виде лебедя так же был разработан Кармен Видаль и на данный момент является одним из самых ценных наследий бренда https://www.germainedecapuccini.ru.com/collection/vse-tovary-brenda/product/gel-krem-dlya-zhirnoy-i-kombinirovannoy-kozhi-timexpert-hyaluronic-soft
+  Лебедь с плавными очертаниями символизирует то, что Germaine de Capuccini дарит женщинам, — элегантность, красоту, спокойствие и чистоту https://www.germainedecapuccini.ru.com/collection/timexpert-srns
+ 
+Новый концептуальный подход к процедурам GERMAINE de CAPUCCINI сочетает в себе совершенный продукт и профессиональные авторские техники массажа, уникальные для каждой процедуры https://www.germainedecapuccini.ru.com/collection/vse-tovary-brenda/product/krem-globalnogo-ukrepleniya-te-lift_in-global-firmness-cream
+  Любой уход от бренда GERMAINE de CAPUCCINI – от базового до эксклюзивного – является утонченным ритуалом, позволяющим клиенту прочувствовать весь спектр удивительных ощущений от массажа в сочетании с тонкими ароматами продуктов и их бесподобными текстурами https://www.germainedecapuccini.ru.com/collection/all/product/krem-dlya-tela-uvlazhnyayuschiy-timexpert-hydraluronic-ultra-comfort-moisturising-body-cream-2
+ 
+
+------=_NextPart_605ca34d48524078b37e337eb855ead2--
+

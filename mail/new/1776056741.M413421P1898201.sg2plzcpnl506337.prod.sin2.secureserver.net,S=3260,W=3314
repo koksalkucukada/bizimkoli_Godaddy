@@ -1,0 +1,54 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id YIBSGKV53GnZ9hwAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sun, 12 Apr 2026 22:05:41 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sun, 12 Apr 2026 22:05:41 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wC9UT-00000007ycR-18eW
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sun, 12 Apr 2026 22:05:41 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wC9UT-00000007ycL-115Y@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wC9UT-00000007ycR-18eW@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sun, 12 Apr 2026 22:05:41 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWFyeUxhdWxhJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Mon, 13 Apr 2026 05:05:41 +0000
+From: =?UTF-8?B?TWFyeUxhdWxh?=<stroydetal05@gmail.com>
+Reply-To: =?UTF-8?B?TWFyeUxhdWxh?=<stroydetal05@gmail.com>
+Return-Path: stroydetal05@gmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_817f4f01d6c6236467a89f825aba814d"
+Message-Id: <E1wC9UT-00000007ycL-115Y@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_817f4f01d6c6236467a89f825aba814d
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Добрый день! 
+Как улучшить управление ресурсами 
+Плановое техническое обслуживание оборудования помогает контролировать износ и предотвращать неисправности. Это обеспечивает надежность и долговечность оборудования. 
+Полная информация по ссылке - https://dagtechservice.ru/category/uncategorized/ 
+сервисное обслуживание водонагревательного оборудования, монтаж оборудования на производстве, сервисное обслуживание постгарантийного оборудования 
+монтаж промышленного оборудования, Плановое техническое обслуживание - Технический сервис, ресторанное оборудование сервисное обслуживание 
+Удачи и комфорта в жизни! 
+Как снизить количество брака 083e991 
+------=_NextPart_817f4f01d6c6236467a89f825aba814d--
+

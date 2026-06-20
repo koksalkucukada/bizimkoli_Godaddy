@@ -1,0 +1,52 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id OOlYIW71k2myOTEAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Mon, 16 Feb 2026 21:58:22 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Mon, 16 Feb 2026 21:58:22 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vsDAE-0000000DXRj-1wM5
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Mon, 16 Feb 2026 21:58:22 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vsDAE-0000000DXRd-1lTV@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vsDAE-0000000DXRj-1wM5@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Mon, 16 Feb 2026 21:58:22 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Tm9ybWFubnV0J2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Tue, 17 Feb 2026 04:58:22 +0000
+From: =?UTF-8?B?Tm9ybWFubnV0?=<tianzhao9527@web.de>
+Reply-To: =?UTF-8?B?Tm9ybWFubnV0?=<tianzhao9527@web.de>
+Return-Path: tianzhao9527@web.de
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_778fd17bfbe61c49e55f1c76cd8eebc9"
+Message-Id: <E1vsDAE-0000000DXRd-1lTV@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_778fd17bfbe61c49e55f1c76cd8eebc9
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+А ты уже олучил|забрал|участвовал] в розыгрыше NFT от LoveShop? ?? "Shop1-biz" азыгрывает|дарит|предлагает] есплатные|эксклюзивные] токены всем новым участникам! Переходи по ссылке и забери свой! ?? 
+ 
+ Подробнее 
+https://shop1tor.cc/articles/loveshop-ne-rabotaet.html 
+ 
+#loveshop #shop1 #loveshop1300-biz #shop1-biz #loveshop12 #loveshop14 #loveshop13 #loveshop15 #loveshop16 #loveshop17 #loveshop18
+------=_NextPart_778fd17bfbe61c49e55f1c76cd8eebc9--
+

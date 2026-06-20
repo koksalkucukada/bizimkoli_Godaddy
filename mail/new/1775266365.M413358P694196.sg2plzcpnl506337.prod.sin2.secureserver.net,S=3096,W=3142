@@ -1,0 +1,46 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 0ic9Fz1q0Gm0lwoAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Fri, 03 Apr 2026 18:32:45 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Fri, 03 Apr 2026 18:32:45 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w8psT-00000002uaT-1CVV
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Fri, 03 Apr 2026 18:32:45 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w8psT-00000002uaO-17Y0@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w8psT-00000002uaT-1CVV@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Fri, 03 Apr 2026 18:32:45 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Q2hhcmxlc0Jvb2ZzJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Sat, 04 Apr 2026 01:32:45 +0000
+From: =?UTF-8?B?Q2hhcmxlc0Jvb2Zz?=<kirvvv02@gmail.com>
+Reply-To: =?UTF-8?B?Q2hhcmxlc0Jvb2Zz?=<kirvvv02@gmail.com>
+Return-Path: kirvvv02@gmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_0b7ab9cd95d7dce6e81cd53bd1380ea2"
+Message-Id: <E1w8psT-00000002uaO-17Y0@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_0b7ab9cd95d7dce6e81cd53bd1380ea2
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+РҐРѕСЂРѕС€РёР№ СЂР°Р·Р±РѕСЂ SEO-СѓСЃР»СѓРі РѕС‚ ITB Company. РђРІС‚РѕСЂ РїРѕРґСЂРѕР±РЅРѕ РѕСЃС‚Р°РЅР°РІР»РёРІР°РµС‚СЃСЏ РЅР° РІР°Р¶РЅРѕСЃС‚Рё С‚РµС…РЅРёС‡РµСЃРєРѕР№ РѕРїС‚РёРјРёР·Р°С†РёРё, РїРѕР»СЊР·РѕРІР°С‚РµР»СЊСЃРєРѕРіРѕ РѕРїС‹С‚Р° Рё Р»РѕРєР°Р»СЊРЅРѕРіРѕ SEO РґР»СЏ Р•РєР°С‚РµСЂРёРЅР±СѓСЂРіР°. РћС‚РґРµР»СЊРЅРѕ РїРѕРЅСЂР°РІРёР»СЃСЏ Р±Р»РѕРє РїСЂРѕ РєРѕРЅС‚РµРЅС‚-СЃС‚СЂР°С‚РµРіРёСЋ вЂ” РїРѕС‡РµРјСѓ РїРѕР»РµР·РЅС‹Рµ СЃС‚Р°С‚СЊРё СЂР°Р±РѕС‚Р°СЋС‚ Р»СѓС‡С€Рµ РїСЂРѕСЃС‚РѕРіРѕ РїРµСЂРµС‡РёСЃР»РµРЅРёСЏ РєР»СЋ�------=_NextPart_0b7ab9cd95d7dce6e81cd53bd1380ea2--
+

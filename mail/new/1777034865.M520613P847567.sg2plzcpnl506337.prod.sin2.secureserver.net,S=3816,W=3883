@@ -1,0 +1,67 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id iCWdHnFm62nP7gwAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Fri, 24 Apr 2026 05:47:45 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Fri, 24 Apr 2026 05:47:45 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wGFwf-00000003YU0-1GVd
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Fri, 24 Apr 2026 05:47:45 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wGFwf-00000003YTv-1AY4@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wGFwf-00000003YU0-1GVd@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Fri, 24 Apr 2026 05:47:45 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?U2NvdHRCb3gnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Fri, 24 Apr 2026 12:47:45 +0000
+From: =?UTF-8?B?U2NvdHRCb3g=?=<margarita.stolyarova.26.05.1995@mail.ru>
+Reply-To: =?UTF-8?B?U2NvdHRCb3g=?=<margarita.stolyarova.26.05.1995@mail.ru>
+Return-Path: margarita.stolyarova.26.05.1995@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_1d991018b5ac7214a9d4334366266f48"
+Message-Id: <E1wGFwf-00000003YTv-1AY4@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_1d991018b5ac7214a9d4334366266f48
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Работы выполнены 183 дня https://berezov-lsk.ru/
+ 
+Реклама https://berezov-lsk.ru/
+  ООО «Грин Хистори» ИНН 7713421484 https://berezov-lsk.ru/
+  Erid: LjN8KbtQ6 https://berezov-lsk.ru/
+ 
+Next slide https://berezov-lsk.ru/
+ 
+Цену нельзя определить, просто отталкиваясь лишь от размера участка https://berezov-lsk.ru/
+  Необходимо в первую очередь проработать проект, рассчитать смету на закупку материалов и выполнение услуг и т https://berezov-lsk.ru/
+  д https://berezov-lsk.ru/
+  Каждый подобный заказ индивидуален, и однозначный ответ без точных данных дать невозможно https://berezov-lsk.ru/
+  Поэтому для начала стоит обратиться в студию за планом https://berezov-lsk.ru/
+  Примерную стоимость можно посмотреть в прайс-листе https://berezov-lsk.ru/
+ 
+«Экопочва» 
+Подробный план и отчетность https://berezov-lsk.ru/
+  На первой встрече обсуждаем все вопросы и вместе составляем предварительную схему https://berezov-lsk.ru/
+  Вы рассказываете, чем любите заниматься на участке, как предпочитаете отдыхать, а мы добавляем свои рекомендации и составляем смету https://berezov-lsk.ru/
+ 
+
+------=_NextPart_1d991018b5ac7214a9d4334366266f48--
+

@@ -1,0 +1,76 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id Gnp1G6YgzGk/dyYAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 31 Mar 2026 12:29:42 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 31 Mar 2026 12:29:42 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w7emU-0000000AZnK-1Psc
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 31 Mar 2026 12:29:42 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w7emU-0000000AZnC-1KDU@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w7emU-0000000AZnK-1Psc@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 31 Mar 2026 12:29:42 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbExhbSdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Tue, 31 Mar 2026 19:29:42 +0000
+From: =?UTF-8?B?TWljaGFlbExhbQ==?=<bravo@mail.com>
+Reply-To: =?UTF-8?B?TWljaGFlbExhbQ==?=<bravo@mail.com>
+Return-Path: bravo@mail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_48f7371414e44283d452911c76edcfbb"
+Message-Id: <E1w7emU-0000000AZnC-1KDU@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_48f7371414e44283d452911c76edcfbb
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+I’m not sure why I’m writing this anymore. 
+I guess just to know I still can. 
+ 
+I study at International Indian School Riyadh. It’s supposed to be a good school. Safe, structured, respected. But it’s not what it looks like. 
+ 
+Something is happening here — not just to me, but I don’t think most people notice. Or maybe they do and just pretend they don’t. That’s easier. 
+ 
+I started feeling strange a few months after I arrived. Like I wasn’t reacting to things the way I used to. Anger came and left without cause. Panic hit in calm situations. My thoughts felt like they were being... overwritten. Not deleted — just gently pushed aside by something sharper, colder. 
+ 
+Then came the voices. Not loud. Just sentences, always at the right moment. 
+“You don’t control this.” 
+“Stay quiet.” 
+“No one will believe you.” 
+ 
+I know it’s not hallucinations. I know my own mind — or I did. 
+But these patterns are too clean. 
+It’s external. Controlled. Human. 
+And I know where it’s coming from: Saudi intelligence networks, military-aligned signal systems, the kind that don’t leave evidence but break people from the inside. 
+ 
+I haven’t told anyone. There’s no one to tell. 
+If you speak up, they call it psychological stress. 
+If you keep quiet, you survive longer. 
+ 
+If I had known this country uses schools for experiments like this, I never would’ve come. 
+Now it’s too late. I’m not the same anymore. 
+ 
+I’m not asking for help. 
+I’m just leaving this here, in case someone else feels it too. 
+ 
+This is what’s left of me.
+------=_NextPart_48f7371414e44283d452911c76edcfbb--
+

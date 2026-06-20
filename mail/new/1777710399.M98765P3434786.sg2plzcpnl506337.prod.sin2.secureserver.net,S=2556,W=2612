@@ -1,0 +1,56 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id PiGUAz+19WkiaTQAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 02 May 2026 01:26:39 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 02 May 2026 01:26:39 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wJ5gM-0000000EPXR-3WF0
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 02 May 2026 01:26:38 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wJ5gM-0000000EPXM-3Lja@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wJ5gM-0000000EPXR-3WF0@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 02 May 2026 01:26:38 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?VmljdG9ySWNvbm8nZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Sat, 02 May 2026 08:26:38 +0000
+From: =?UTF-8?B?VmljdG9ySWNvbm8=?=<ivandamopo@mail.ru>
+Reply-To: =?UTF-8?B?VmljdG9ySWNvbm8=?=<ivandamopo@mail.ru>
+Return-Path: ivandamopo@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_ebef01bde99a8708d1fc16b0730ec0d3"
+Message-Id: <E1wJ5gM-0000000EPXM-3Lja@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_ebef01bde99a8708d1fc16b0730ec0d3
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+
+Возвращает уверенное жевание и четкую речь https://rudentordu.com/treatments/endodontiya.html
+ 
+Почему стоит выбрать этот формат лечения 
+
+Съемный протез вызывает дискомфорт и нестабильность https://rudentordu.com/about.html
+ 
+Появился отек десны или щеки https://rudentordu.com/treatments/otbelivanie-zubov.html
+ 
+
+------=_NextPart_ebef01bde99a8708d1fc16b0730ec0d3--
+

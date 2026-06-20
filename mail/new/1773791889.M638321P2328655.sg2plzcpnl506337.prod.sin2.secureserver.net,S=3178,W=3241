@@ -1,0 +1,63 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id fAoRJZHquWlPiCMAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 17 Mar 2026 16:58:09 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 17 Mar 2026 16:58:09 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w2eIb-00000009lmd-28qN
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 17 Mar 2026 16:58:09 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w2eIb-00000009lmT-232M@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w2eIb-00000009lmd-28qN@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 17 Mar 2026 16:58:09 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?RGFuaWVsbG9UJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Tue, 17 Mar 2026 23:58:09 +0000
+From: =?UTF-8?B?RGFuaWVsbG9U?=<coezathurpu1983@mail.ru>
+Reply-To: =?UTF-8?B?RGFuaWVsbG9U?=<coezathurpu1983@mail.ru>
+Return-Path: coezathurpu1983@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_6ad096d1b19816c3b14055997c53a80d"
+Message-Id: <E1w2eIb-00000009lmT-232M@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_6ad096d1b19816c3b14055997c53a80d
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Юлия Нестерова https://sbn-66.ru/kontrolno-izmeritelnye-pribory-1/datchiki-raskhoda-gaza-drg-m-16080-160-400-800-1600-2500-5000/
+ 
+Мамаева Ирина https://sbn-66.ru/kontrolno-izmeritelnye-pribory-1/raskhodomery/vihrevye-raskhodomery/
+ 
+Цели и задачи https://sbn-66.ru/raskhodomery-shtray-mass-1/prezentaciya-shtray-mass/
+ 
+VT https://sbn-66.ru/kontrolno-izmeritelnye-pribory-1/gazoanalitka/gazoanalizatory-sgoes/
+ 1809 https://sbn-66.ru/kontrolno-izmeritelnye-pribory-1/raskhodomery/vihrevye-raskhodomery/
+ RN https://sbn-66.ru/raskhodomery-shtray-mass-1/prezentaciya-shtray-mass/
+ 
+Окончание (МСК) 23 https://sbn-66.ru/kontrolno-izmeritelnye-pribory-1/raskhodomery/rotametry/
+ 05 https://sbn-66.ru/kontrolno-izmeritelnye-pribory-1/gazoanalitka/trassovyy-gazoanalizator-tgaes/
+ 2025 18:00 https://sbn-66.ru/kontrolno-izmeritelnye-pribory-1/polevoy-hart-kommunikator-modeli-475-emerson/
+ 
+Специальная арматура для КИП https://sbn-66.ru/kontrolno-izmeritelnye-pribory-1/pozharnye-izveschateli-ipes-ikuf-1/
+ 
+
+------=_NextPart_6ad096d1b19816c3b14055997c53a80d--
+

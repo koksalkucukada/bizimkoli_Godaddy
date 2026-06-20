@@ -1,0 +1,47 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id iEJYMlvOx2muBAEAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 28 Mar 2026 05:49:31 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 28 Mar 2026 05:49:31 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w6T6Z-00000000Hug-30BT
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 28 Mar 2026 05:49:31 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w6T6Z-00000000HuZ-2s0O@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w6T6Z-00000000Hug-30BT@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 28 Mar 2026 05:49:31 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?U2VyZ2V5TGVkJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Sat, 28 Mar 2026 12:49:31 +0000
+From: =?UTF-8?B?U2VyZ2V5TGVk?=<kupitdetplosh@xrumgo.site>
+Reply-To: =?UTF-8?B?U2VyZ2V5TGVk?=<kupitdetplosh@xrumgo.site>
+Return-Path: kupitdetplosh@xrumgo.site
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_8907be0db6dcfacd98ce338634b283d8"
+Message-Id: <E1w6T6Z-00000000HuZ-2s0O@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_8907be0db6dcfacd98ce338634b283d8
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Детский игровой комплекс из лиственницы — премиум-вариант для тех, кто ценит качество. детский комплекс с домиком Лиственница не гниёт, не боится влаги и со временем становится только прочнее. здесь Это идеальный материал для уличных конструкций.
+------=_NextPart_8907be0db6dcfacd98ce338634b283d8--
+

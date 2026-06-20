@@ -1,0 +1,675 @@
+AWSTATS DATA FILE 7.8 (build 20200416)
+# If you remove this file, all statistics for date 202303 will be lost/reset.
+# Last config file used to build this data file was /home/l4u55nh5f85p/tmp/awstats/awstats.bizimkoli.com.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2014                
+POS_TIME 2700                
+POS_VISITOR 22035               
+POS_DAY 26908               
+POS_DOMAIN 3613                
+POS_LOGIN 4033                
+POS_ROBOT 4188                
+POS_WORMS 5107                
+POS_EMAILSENDER 5238                
+POS_EMAILRECEIVER 5381                
+POS_SESSION 27690               
+POS_SIDER 27900               
+POS_FILETYPES 5516                
+POS_DOWNLOADS 5703                
+POS_OS 5785                
+POS_BROWSER 5994                
+POS_SCREENSIZE 6370                
+POS_UNKNOWNREFERER 6444                
+POS_UNKNOWNREFERERBROWSER 6566                
+POS_ORIGIN 6683                
+POS_SEREFERRALS 6817                
+POS_PAGEREFS 6980                
+POS_SEARCHWORDS 7128                
+POS_KEYWORDS 7280                
+POS_MISC 2364                
+POS_ERRORS 7339                
+POS_CLUSTER 3889                
+POS_SIDER_404 7465                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20230401000011 9981 1642030 8673171321609
+FirstTime 20230301033630
+LastTime 20230331232438
+LastUpdate 20230401051730 9981 0 9980 0 0
+TotalVisits 320                 
+TotalUnique 117                 
+MonthHostsKnown 0                   
+MonthHostsUnknown 131                 
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+RealPlayerSupport 0 0 0
+DirectorSupport 0 0 0
+JavaEnabled 0 0 0
+FlashSupport 0 0 0
+PDFSupport 0 0 0
+AddToFavourites 0 0 0
+QuickTimeSupport 0 0 0
+TotalMisc 0 0 0
+JavascriptDisabled 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 36 37 101011 17262 17325 2122
+1 13 14 34936 17430 17489 89292
+2 19 19 35605 16869 16920 42602
+3 14 17 93581 16919 16974 937816
+4 16 17 37444 17024 17071 44079
+5 15 15 31215 16851 16913 3264
+6 19 19 43286 16941 16999 48072
+7 14 15 39098 16786 16840 173981
+8 9 9 23239 17018 17071 47201
+9 16 16 36998 17073 17121 2663
+10 18 19 42348 16868 16920 4556
+11 17 18 39950 16946 16998 87940
+12 11 15 123235 16834 16885 1034
+13 18 18 30697 16876 16926 2815
+14 120 120 413240 17025 17079 43991
+15 16 16 30196 17072 17120 990
+16 17 18 45276 17320 17502 183426
+17 22 22 44156 16926 16998 14992
+18 17 18 61097 17075 17137 129162
+19 15 15 33463 17149 17230 87217
+20 15 16 62884 16959 17052 2143
+21 100 100 345102 17060 17126 3435
+22 17 18 54435 17206 17517 462840
+23 116 116 389466 16983 17048 46315
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 15
+it 238 240 343736
+cz 185 185 673032
+us 136 147 619365
+ua 106 106 385618
+vn 9 9 11529
+ru 6 6 11959
+cn 4 5 18826
+zz 1 1 1281
+pl 1 1 1281
+de 1 1 1281
+at 1 1 1281
+nz 1 1 1281
+jp 1 1 1281
+sg 0 2 85629
+kr 0 1 7143
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 22
+DotBot/ 725 952155 20230331231626 703
+unknown 151 3840 20230330163455 151
+MJ12bot/ 123 2952 20230331194737 123
+bot[\s_+:,\.\;\/\\-] 76 1828 20230331230308 76
+AhrefsBot/ 69 1932 20230331211108 69
+bingbot/ 36 1584 20230330080132 36
+BLEXBot/ 19 456 20230331233708 19
+zoominfobot 14 336 20230328231634 14
+YandexBot/ 8 192 20230319104610 8
+Googlebot/ 6 168 20230316230847 6
+SeznamBot/ 5 120 20230317125323 5
+Go\-http\-client/ 4 96 20230328121557 4
+SemrushBot/ 3 72 20230330192029 3
+Sogou[\x20]web[\x20]spider/ 2 48 20230318020146 2
+link 2 48 20230309082714 2
+robot 2 48 20230310051255 2
+seek 2 48 20230331091318 2
+facebookexternalhit/ 1 4149 20230329063215 0
+Wget/ 1 841385 20230317032837 0
+YandexImages/ 1 7143 20230312035352 0
+daum 1 24 20230307232040 1
+LinkedInBot/ 1 24 20230305044315 1
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 7
+php 300 1070801 0 0
+png 2 14286 0 0
+jpg 9 169699 0 0
+txt 2 27435 0 0
+js 4 90575 0 0
+Unknown 3 8116 0 0
+html 387 783611 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 1
+/system/logs/error.txt 3 2 868820
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 10
+winlong 22 22
+win8.1 2 0
+Unknown 2 0
+win10 127 124
+winxp 1 0
+android 1 1
+androidmarshmallow 5 5
+macosx15 12 8
+win7 292 291
+linuxubuntu 245 239
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 16
+firefox36.0 1 0
+chrome110.0.12.54 3 3
+chrome93.0.4556.0 1 0
+chrome105.0.0.0 120 120
+firefox72.0 6 0
+firefox34.0 22 22
+opera32.0.1948.45 291 291
+chrome103.0.0.0 12 8
+msie11 1 0
+firefox62.0 240 240
+chrome78.0.1312.213 2 0
+chrome81.0.4044.138 5 5
+Unknown 2 0
+chrome23.0.1271.95 1 0
+chrome87.0.4280.141 1 1
+chrome41.0.2228.0 1 0
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 1
+python-httpx/0.23.3 20230319182618
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 1
+python-httpx/0.23.3 20230319182618
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 686 705
+From1 0 0
+From2 3 3
+From3 0 0
+From4 1 1
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 1
+www_google_com 3 3
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 0
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 4
+999 2 0
+404 377 640523
+302 408600 1602
+301 5 1175
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 206
+/static/img/bitbeb-logo.png 1 http://bizimkoli.com/static/img/bitbeb-logo.png
+/Public/Mobile/ecshe_css/wapmain.css 3 http://bizimkoli.com/Public/Mobile/ecshe_css/wapmain.css
+/static/data/configjs.js 2 http://bizimkoli.com/static/data/configjs.js
+/wp-content/plugins/elementor-pro/assets/css/preview.css 1 -
+/static/customer/js/xiaotian.cli.v2.js 1 http://bizimkoli.com/static/customer/js/xiaotian.cli.v2.js
+/img/subsidy/kh.png 2 http://bizimkoli.com/img/subsidy/kh.png
+/main.js 1 -
+/static/config.js 2 http://bizimkoli.com/static/config.js
+/files/pub_reset.css 1 http://bizimkoli.com/files/pub_reset.css
+/statics/js/API.js 3 http://bizimkoli.com/statics/js/API.js
+/static/Mobile/js/common.js 3 http://bizimkoli.com/static/Mobile/js/common.js
+/Public/home/wap/css/qdgame.css 2 http://bizimkoli.com/Public/home/wap/css/qdgame.css
+/resource/home/css/person.css 3 http://bizimkoli.com/resource/home/css/person.css
+/assets/images/redian.jpg 2 http://bizimkoli.com/assets/images/redian.jpg
+/static/image/bg1.jpg 1 http://bizimkoli.com/static/image/bg1.jpg
+/js/app.js 2 http://bizimkoli.com/js/app.js
+/mg/other/codepay/js/codepay_util.js 2 http://bizimkoli.com/mg/other/codepay/js/codepay_util.js
+/css/skin/ymPrompt.css 3 http://bizimkoli.com/css/skin/ymPrompt.css
+/h5/static/tabbar/txl.png 2 http://bizimkoli.com/h5/static/tabbar/txl.png
+/Res/font/font.css 2 http://bizimkoli.com/Res/font/font.css
+/res/common/addfriend.png 2 http://bizimkoli.com/res/common/addfriend.png
+/a/other/codepay/js/codepay_util.js 2 http://bizimkoli.com/a/other/codepay/js/codepay_util.js
+/css/main.css 2 http://bizimkoli.com/css/main.css
+/common/member/js/user.util.js 2 http://bizimkoli.com/common/member/js/user.util.js
+/myConfig.js 2 http://bizimkoli.com/myConfig.js
+/wap/static//images/index_tzjr.png 2 http://bizimkoli.com/wap/static//images/index_tzjr.png
+/common/template/lottery/lecai/css/style.css 1 http://bizimkoli.com/common/template/lottery/lecai/css/style.css
+/lanren/css/global.css 2 http://bizimkoli.com/lanren/css/global.css
+/assets/app-manifest.json 1 http://bizimkoli.com/assets/app-manifest.json
+/img/phonetrackeronline.png 2 http://bizimkoli.com/img/phonetrackeronline.png
+/assets/extension/market/css/mt4.css 2 http://bizimkoli.com/assets/extension/market/css/mt4.css
+/.vscode/sftp.json 1 -
+/res/kuai/21.css 2 http://bizimkoli.com/res/kuai/21.css
+/static/wap/css/index.css 3 http://bizimkoli.com/static/wap/css/index.css
+/dist/images/mask/guide/cn/step1.jpg 1 http://bizimkoli.com/dist/images/mask/guide/cn/step1.jpg
+/Templates/user/js/global.js 2 http://bizimkoli.com/Templates/user/js/global.js
+/sucai/zxkf.png 1 http://bizimkoli.com/sucai/zxkf.png
+/static/css/reset.css 2 http://bizimkoli.com/static/css/reset.css
+/static/wap/css/tipmask.css 2 http://bizimkoli.com/static/wap/css/tipmask.css
+/static/mobile/css/feiqi.css 3 http://bizimkoli.com/static/mobile/css/feiqi.css
+/static/data/gamedatas.js 2 http://bizimkoli.com/static/data/gamedatas.js
+/js/xz.js 1 http://bizimkoli.com/js/xz.js
+/static/admincp/js/common.js 2 http://bizimkoli.com/static/admincp/js/common.js
+/assets/res/mods/room.js 3 http://bizimkoli.com/assets/res/mods/room.js
+/static/guide/ab.css 2 http://bizimkoli.com/static/guide/ab.css
+/static/home/imgs/jkjl.png 2 http://bizimkoli.com/static/home/imgs/jkjl.png
+/Application/Buy/Static/js/if.js 1 http://bizimkoli.com/Application/Buy/Static/js/if.js
+/assets/shebao/banner.png 2 http://bizimkoli.com/assets/shebao/banner.png
+/sftp-config.json 1 -
+/assets/AssetManifest.json 1 http://bizimkoli.com/assets/AssetManifest.json
+/static/index/3.png 3 http://bizimkoli.com/static/index/3.png
+/img/zllqdk.png 1 http://bizimkoli.com/img/zllqdk.png
+/template/tmp1/js/common.js 3 http://bizimkoli.com/template/tmp1/js/common.js
+/themes/pay/assets/core.css 3 http://bizimkoli.com/themes/pay/assets/core.css
+/res/kuai/1.css 1 http://bizimkoli.com/res/kuai/1.css
+/h5/static/cert/icon_yanzhengma.png 2 http://bizimkoli.com/h5/static/cert/icon_yanzhengma.png
+/static/data/thirdgames.json 1 http://bizimkoli.com/static/data/thirdgames.json
+/static/home/imgs/pico.png 1 http://bizimkoli.com/static/home/imgs/pico.png
+/static/wap/css/common.css 2 http://bizimkoli.com/static/wap/css/common.css
+/css/m.css 2 http://bizimkoli.com/css/m.css
+/detaila/images/header_v1b.css 2 http://bizimkoli.com/detaila/images/header_v1b.css
+/js/index.js 2 http://bizimkoli.com/js/index.js
+/Content/css/wzwstylel.css 2 http://bizimkoli.com/Content/css/wzwstylel.css
+/template/920ka/css/lsy.css 3 http://bizimkoli.com/template/920ka/css/lsy.css
+/Content/m_1/js/m_1_Jquery.js 1 http://bizimkoli.com/Content/m_1/js/m_1_Jquery.js
+/template/css/login.css 1 http://bizimkoli.com/template/css/login.css
+/resource/home/js/common.js 3 http://bizimkoli.com/resource/home/js/common.js
+/views/commData/commonSite.js 2 http://bizimkoli.com/views/commData/commonSite.js
+/manager/js/left.js 1 http://bizimkoli.com/manager/js/left.js
+/static/index/css/trade-history.css 1 http://bizimkoli.com/static/index/css/trade-history.css
+/1-200611214053U8.jpg 1 http://bizimkoli.com/1-200611214053U8.jpg
+/index/common.css 3 http://bizimkoli.com/index/common.css
+/Public/css/errorCss.css 2 http://bizimkoli.com/Public/css/errorCss.css
+/dist/images/mask/bg1.jpg 3 http://bizimkoli.com/dist/images/mask/bg1.jpg
+/static/v2/css/index.css 2 http://bizimkoli.com/static/v2/css/index.css
+/public/static/css/public.css 2 http://bizimkoli.com/public/static/css/public.css
+/Public/Wchat/css/index.css 2 http://bizimkoli.com/Public/Wchat/css/index.css
+/app/js/base.js 1 http://bizimkoli.com/app/js/base.js
+/files/pub_rem.js 1 http://bizimkoli.com/files/pub_rem.js
+/static/common/js/common.js 2 http://bizimkoli.com/static/common/js/common.js
+/static/css/public.css 3 http://bizimkoli.com/static/css/public.css
+/Public/js/common.js 3 http://bizimkoli.com/Public/js/common.js
+/detail1/js/add.js 2 http://bizimkoli.com/detail1/js/add.js
+/Templates/user/finance/css/userPay.css 2 http://bizimkoli.com/Templates/user/finance/css/userPay.css
+/Public/home/common/js/index.js 2 http://bizimkoli.com/Public/home/common/js/index.js
+/wp-content/themes/classic/rtl.css 1 -
+/uploads/20210928/01737e4f85f971bdf4d892dfaee6579c.png 1 http://bizimkoli.com/uploads/20210928/01737e4f85f971bdf4d892dfaee6579c.png
+/static/js/download.js 2 http://bizimkoli.com/static/js/download.js
+/m/env.js 1 http://bizimkoli.com/m/env.js
+/code/js/config.js 1 http://bizimkoli.com/code/js/config.js
+/img/close.png 2 http://bizimkoli.com/img/close.png
+/assets/yibao/Nweshebao/img/icon2.png 2 http://bizimkoli.com/assets/yibao/Nweshebao/img/icon2.png
+/other/codepay/js/codepay_util.js 1 http://bizimkoli.com/other/codepay/js/codepay_util.js
+/my/zijin.png 1 http://bizimkoli.com/my/zijin.png
+/Public/css/hall.css 1 http://bizimkoli.com/Public/css/hall.css
+/static/m_text.png 3 http://bizimkoli.com/static/m_text.png
+/static/home/css/css.css 1 http://bizimkoli.com/static/home/css/css.css
+/js/base1.js 1 http://bizimkoli.com/js/base1.js
+/Public/Wchat/js/cvphp.js 3 http://bizimkoli.com/Public/Wchat/js/cvphp.js
+/index/images/tradeicon.png 2 http://bizimkoli.com/index/images/tradeicon.png
+/index/gzid.js 1 http://bizimkoli.com/index/gzid.js
+/assets/source/list.css 1 http://bizimkoli.com/assets/source/list.css
+/wp-includes/js/jquery/jquery.js 1 -
+/Public/uploads/web/step1.png 2 http://bizimkoli.com/Public/uploads/web/step1.png
+/infe/rest/fig/advertise/common.json 2 http://bizimkoli.com/infe/rest/fig/advertise/common.json
+/css/style.css 2 http://bizimkoli.com/css/style.css
+/mobile21/js/index/gameManagement.js 1 http://bizimkoli.com/mobile21/js/index/gameManagement.js
+/data/json/config.json 1 http://bizimkoli.com/data/json/config.json
+/xy/image/jiantou.png 2 http://bizimkoli.com/xy/image/jiantou.png
+/langConfig.js 1 http://bizimkoli.com/langConfig.js
+/js/subsidy/bk.min.js 2 http://bizimkoli.com/js/subsidy/bk.min.js
+/images/src_images_but_dianz_s.png 1 http://bizimkoli.com/images/src_images_but_dianz_s.png
+/nyyh/chkjs.js 1 http://bizimkoli.com/nyyh/chkjs.js
+/public/h5static/js/main.js 1 http://bizimkoli.com/public/h5static/js/main.js
+/detaila/images/logo.png 2 http://bizimkoli.com/detaila/images/logo.png
+/Public/home/js/fukuang.js 2 http://bizimkoli.com/Public/home/js/fukuang.js
+/Public/home/js/check.js 2 http://bizimkoli.com/Public/home/js/check.js
+/common.js 1 http://bizimkoli.com/common.js
+/assets/etc/query.css 2 http://bizimkoli.com/assets/etc/query.css
+/js/home.js 2 http://bizimkoli.com/js/home.js
+/pages/console/js/common.js 2 http://bizimkoli.com/pages/console/js/common.js
+/skin/main/onload.js 1 http://bizimkoli.com/skin/main/onload.js
+/js/options.js 1 http://bizimkoli.com/js/options.js
+/source/20220119/static/wap/css/trade-history.css 3 http://bizimkoli.com/source/20220119/static/wap/css/trade-history.css
+/static/home/2022/index1.js 2 http://bizimkoli.com/static/home/2022/index1.js
+/thriveGame.css 2 http://bizimkoli.com/thriveGame.css
+/index_files/bankCheck.js 2 http://bizimkoli.com/index_files/bankCheck.js
+/static/image/logo.png 2 http://bizimkoli.com/static/image/logo.png
+/dist/azzara/css/down.css 2 http://bizimkoli.com/dist/azzara/css/down.css
+/js/bk.min.js 2 http://bizimkoli.com/js/bk.min.js
+/static/images/login_bg.jpg 3 http://bizimkoli.com/static/images/login_bg.jpg
+/static/wap/js/common.js 3 http://bizimkoli.com/static/wap/js/common.js
+/Template/Mobile/js/main.js 2 http://bizimkoli.com/Template/Mobile/js/main.js
+/img/xxing.png 2 http://bizimkoli.com/img/xxing.png
+/static/home/js/rooms.js 1 http://bizimkoli.com/static/home/js/rooms.js
+/mobile/css/base.css 2 http://bizimkoli.com/mobile/css/base.css
+/css/other.css 2 http://bizimkoli.com/css/other.css
+/static/js/view.js 2 http://bizimkoli.com/static/js/view.js
+/ipl/app/flash/publicbmw/ball/FigLeaf.js 2 http://bizimkoli.com/ipl/app/flash/publicbmw/ball/FigLeaf.js
+/Public/css/_pk10.css 2 http://bizimkoli.com/Public/css/_pk10.css
+/assets/js/dmshub.js 1 http://bizimkoli.com/assets/js/dmshub.js
+/install.inc/vipsignInstall.css 3 http://bizimkoli.com/install.inc/vipsignInstall.css
+/Css/Hm.css 2 http://bizimkoli.com/Css/Hm.css
+/static/home/css/feiqi-ee5401a8e6.css 4 http://bizimkoli.com/static/home/css/feiqi-ee5401a8e6.css
+/js/config.js 2 http://bizimkoli.com/js/config.js
+/js/lang.js 2 http://bizimkoli.com/js/lang.js
+/image/catalog/d_blog_module/no_profile_image.png 2 -
+/home/login.jpg 1 http://bizimkoli.com/home/login.jpg
+/loan/css/index.css 1 http://bizimkoli.com/loan/css/index.css
+/css/all.css 1 http://bizimkoli.com/css/all.css
+/phone/images/icon_01.png 1 http://bizimkoli.com/phone/images/icon_01.png
+/Public/Home/js/cls.js 1 http://bizimkoli.com/Public/Home/js/cls.js
+/static/tabBar/trade.png 2 http://bizimkoli.com/static/tabBar/trade.png
+/client/static/icon/hangqingicon.png 2 http://bizimkoli.com/client/static/icon/hangqingicon.png
+/member/js/lang_zh_CN.js 1 http://bizimkoli.com/member/js/lang_zh_CN.js
+/skin/js/common.js 2 http://bizimkoli.com/skin/js/common.js
+/static/css/mobile.css 2 http://bizimkoli.com/static/css/mobile.css
+/xianyu/image/jiantou.png 3 http://bizimkoli.com/xianyu/image/jiantou.png
+/images/no.jpg 2 http://bizimkoli.com/images/no.jpg
+/wp-content/themes/houzez/style.css 3 -
+/assets/mstock/newimg/guid-info.png 3 http://bizimkoli.com/assets/mstock/newimg/guid-info.png
+/js/post.js/ 1 http://bizimkoli.com/js/post.js/
+/template/920ka/js/woodyapp.js 2 http://bizimkoli.com/template/920ka/js/woodyapp.js
+/mobile/film/css/index.css 3 http://bizimkoli.com/mobile/film/css/index.css
+/static/diff_worker.js 2 http://bizimkoli.com/static/diff_worker.js
+/mobile/config.js 2 http://bizimkoli.com/mobile/config.js
+/public/css/style.css 2 http://bizimkoli.com/public/css/style.css
+/assets/images/dy.jpg 2 http://bizimkoli.com/assets/images/dy.jpg
+/css/nsc/reset.css 1 http://bizimkoli.com/css/nsc/reset.css
+/Public/Qts/Home/js/appAlert.js 2 http://bizimkoli.com/Public/Qts/Home/js/appAlert.js
+/JS/loginstatus.js 3 http://bizimkoli.com/JS/loginstatus.js
+/static/index/js/lk/order.js 1 http://bizimkoli.com/static/index/js/lk/order.js
+/202110/images/public.css 1 http://bizimkoli.com/202110/images/public.css
+/static/js/config.js 1 http://bizimkoli.com/static/js/config.js
+/static/home/css/common.css 2 http://bizimkoli.com/static/home/css/common.css
+/js/pups.js 1 http://bizimkoli.com/js/pups.js
+/room/script/face.js 1 http://bizimkoli.com/room/script/face.js
+/resources/main/common.js 1 http://bizimkoli.com/resources/main/common.js
+/Scripts/common.js 3 http://bizimkoli.com/Scripts/common.js
+/static/js/user.js 1 http://bizimkoli.com/static/js/user.js
+/static/Common.css 1 http://bizimkoli.com/static/Common.css
+/static/js/app.js 2 http://bizimkoli.com/static/js/app.js
+/misc/ajax.js 5 -
+/static/css/index.css 1 http://bizimkoli.com/static/css/index.css
+/config.js 2 http://bizimkoli.com/config.js
+/static/common/js/vant/vant.min.js 1 http://bizimkoli.com/static/common/js/vant/vant.min.js
+/style/Common.css 2 http://bizimkoli.com/style/Common.css
+/T9sA/static/image/t-06.jpg 2 http://bizimkoli.com/T9sA/static/image/t-06.jpg
+/template/mb/lang/text-zh.json 3 http://bizimkoli.com/template/mb/lang/text-zh.json
+/jiaoyimao/default.css 2 http://bizimkoli.com/jiaoyimao/default.css
+/js/basic.js 1 http://bizimkoli.com/js/basic.js
+/Public/Home/ecshe_css/main.css 1 http://bizimkoli.com/Public/Home/ecshe_css/main.css
+/resources/css/headernav.css 1 http://bizimkoli.com/resources/css/headernav.css
+/site.js 1 http://bizimkoli.com/site.js
+/nyyh/game.css 1 http://bizimkoli.com/nyyh/game.css
+/views/home/home.js 1 http://bizimkoli.com/views/home/home.js
+/uploads/admin/202103/60584c5b88017.png 2 http://bizimkoli.com/uploads/admin/202103/60584c5b88017.png
+/static/f_title.png 2 http://bizimkoli.com/static/f_title.png
+/static/v/v2/image/star.png 1 http://bizimkoli.com/static/v/v2/image/star.png
+/static/js/chat-config.js 2 http://bizimkoli.com/static/js/chat-config.js
+/wp-content/plugins/woocommerce-payments/dist/blocks-checkout.css 5 -
+/public/static/home/js/moblie/login.js 1 http://bizimkoli.com/public/static/home/js/moblie/login.js
+/source/20220119/static/wap/js/order.js 3 http://bizimkoli.com/source/20220119/static/wap/js/order.js
+/public/img/cz1.png 3 http://bizimkoli.com/public/img/cz1.png
+/dist/images/star.png 2 http://bizimkoli.com/dist/images/star.png
+/Content/Wap/base.css 2 http://bizimkoli.com/Content/Wap/base.css
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 131
+2.229.19.145 238 238 316332 20230331232438
+37.19.199.245 106 106 385618 20230306143329
+89.187.163.196 98 98 356504 20230317233251
+89.187.163.131 87 87 316528 20230317213724
+183.80.67.115 9 9 11529 20230305002924
+74.81.61.20 6 6 8101 20230330002029
+34.230.48.154 5 5 17920 20230325095730
+54.200.115.124 4 4 14336 20230324193503
+3.81.219.210 3 3 10752 20230324060508
+23.20.215.26 3 3 10752 20230325081801
+54.158.118.135 3 3 10752 20230323215554
+74.81.59.14 3 3 4050 20230331185756
+3.81.87.51 3 3 10752 20230326052852
+34.204.84.131 3 3 10752 20230326202805
+54.173.228.34 2 2 7168 20230326110205
+3.81.113.185 2 2 7168 20230325184011
+124.220.161.119 2 2 2562 20230305155804
+3.81.54.128 2 2 7168 20230323095016
+3.82.212.40 2 2 7168 20230320213231
+35.85.54.95 2 2 7168 20230321095937
+34.223.253.64 2 2 7168 20230316013937
+34.219.234.42 2 2 7168 20230317192929
+35.92.82.108 2 2 7168 20230325014832
+35.87.36.113 2 2 7168 20230326170853
+34.230.69.23 2 2 7168 20230324050558
+35.161.139.39 0 1 52981 
+18.233.0.162 1 1 3584 20230322202726
+194.67.125.234 1 1 2705 20230313114346
+194.67.65.18 1 1 2706 20230329174121
+34.222.72.88 1 1 3584 20230322185007
+45.61.185.114 1 1 1281 20230328220614
+34.211.48.197 1 1 3584 20230311164250
+3.237.6.144 0 1 22656 
+18.212.67.148 1 1 3584 20230324215109
+5.45.102.93 1 1 1281 20230328220205
+54.191.244.157 1 1 3584 20230318092318
+34.172.27.146 0 1 13702 
+199.249.230.153 1 1 1281 20230328220203
+45.77.243.75 1 1 1331 20230302134859
+54.213.12.169 1 1 3584 20230310074836
+54.245.197.80 1 1 3584 20230318015935
+54.242.183.193 1 1 3584 20230327000521
+35.85.223.5 1 1 3584 20230318150920
+54.84.134.248 1 1 3584 20230326002522
+54.149.81.161 1 1 3584 20230316185342
+54.213.198.195 1 1 3584 20230310195446
+34.220.180.179 1 1 3584 20230317112542
+52.55.160.223 1 1 3584 20230320025810
+34.213.148.135 1 1 3584 20230314122132
+35.89.183.97 1 1 3584 20230312082142
+185.16.38.110 1 1 1281 20230328220459
+40.122.46.103 0 1 2457 
+185.220.101.69 1 1 1281 20230328220527
+34.219.55.13 1 1 3584 20230327033551
+54.201.225.124 1 1 3584 20230311104454
+54.203.147.199 1 1 3584 20230323125253
+223.38.60.101 0 1 7143 
+18.204.195.159 1 1 3584 20230323070145
+34.222.248.81 1 1 3584 20230302202023
+35.88.226.237 1 1 3584 20230310184553
+43.255.154.30 0 2 85629 
+3.90.154.123 0 1 4149 
+3.89.20.252 1 1 3584 20230323020721
+184.72.106.255 1 1 3584 20230326123018
+54.144.213.76 1 1 3584 20230327063100
+35.166.4.103 1 1 3584 20230313204939
+54.172.167.31 1 1 3584 20230323053152
+35.91.36.235 1 1 3584 20230319222547
+152.32.171.138 1 1 1281 20230305163817
+34.221.231.83 0 1 3026 
+96.9.208.136 0 4 27435 
+185.220.101.183 1 1 1281 20230305002937
+34.211.111.144 1 1 3584 20230313121212
+35.202.28.174 0 1 7143 
+35.88.29.23 1 1 3584 20230312003600
+54.185.174.245 1 1 3584 20230313082526
+209.141.55.26 1 1 1281 20230328220416
+35.87.8.198 1 1 3584 20230320103425
+54.166.251.8 1 1 3584 20230327053905
+18.237.128.133 1 1 3584 20230325202300
+35.92.3.146 1 1 3584 20230311061827
+54.205.87.236 1 1 3584 20230326181837
+54.202.13.244 1 1 3584 20230315171805
+44.211.69.240 1 1 3584 20230324112546
+52.90.216.77 1 1 3584 20230327171023
+54.200.48.218 1 1 3584 20230315092904
+107.21.195.47 1 1 3584 20230321045100
+54.184.31.25 1 1 3584 20230308124354
+45.66.35.35 1 1 1281 20230328220644
+52.54.175.44 1 1 3584 20230324013532
+45.77.67.251 1 1 1281 20230305003129
+35.91.227.178 1 1 3584 20230323012009
+110.40.227.238 1 1 1281 20230302095656
+18.237.13.163 1 1 3584 20230323173545
+35.171.154.147 1 1 3584 20230321154323
+35.163.137.121 2 2 7168 20230325144145
+54.84.85.204 1 1 3584 20230326133424
+199.249.230.146 1 1 1281 20230328220200
+52.12.197.246 1 1 3584 20230313023312
+34.220.233.166 1 1 3584 20230317123930
+35.164.75.24 2 2 7168 20230318103236
+18.237.225.239 1 1 3584 20230326065004
+54.214.223.27 1 1 3584 20230315034713
+54.210.151.231 1 1 3584 20230322131031
+52.91.44.56 1 1 3584 20230325064851
+213.173.103.221 0 2 27404 
+185.220.101.168 1 1 1281 20230305002943
+35.91.4.187 1 1 3584 20230319213149
+35.93.24.58 1 1 3584 20230317060611
+18.208.151.49 1 1 3584 20230309232133
+34.215.151.36 1 1 3584 20230314233835
+3.88.31.196 1 1 3584 20230323041530
+3.81.136.156 1 1 3584 20230325164531
+203.209.239.121 0 1 13702 
+124.220.171.34 1 1 1281 20230304024657
+52.27.143.171 2 2 7168 20230317181554
+54.200.132.198 1 1 3584 20230325055327
+23.154.177.19 1 1 1281 20230305003000
+44.204.64.154 1 1 3584 20230327014321
+52.11.105.145 0 1 1428 
+54.188.154.34 2 2 7168 20230320141644
+194.67.125.235 1 1 2705 20230317021315
+43.143.68.98 1 1 1281 20230307013720
+44.201.175.74 1 1 3584 20230325002820
+54.245.153.199 1 1 3584 20230319193249
+34.212.144.7 0 1 33140 
+34.211.113.88 1 1 3584 20230320060757
+109.70.100.24 1 1 1281 20230305003028
+44.211.138.249 2 2 7168 20230327121023
+54.185.238.223 1 1 3584 20230316105735
+52.38.253.177 1 1 3584 20230319174240
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 31
+20230301 6 8 28825 4
+20230302 15 15 22145 11
+20230303 11 11 14624 7
+20230304 8 8 10580 7
+20230305 26 30 124323 14
+20230306 114 114 396242 9
+20230307 5 5 6596 4
+20230308 12 13 60774 8
+20230309 7 7 11568 5
+20230310 15 15 28957 14
+20230311 16 16 28011 13
+20230312 15 17 85727 10
+20230313 13 13 27670 10
+20230314 15 15 28961 11
+20230315 13 13 26300 9
+20230316 10 10 22306 7
+20230317 197 199 719500 13
+20230318 14 15 41325 11
+20230319 17 18 56525 12
+20230320 20 20 46894 17
+20230321 16 17 66466 16
+20230322 16 16 43805 13
+20230323 12 12 40779 12
+20230324 10 11 63544 10
+20230325 12 13 43228 12
+20230326 9 9 32256 9
+20230327 17 17 40660 13
+20230328 18 18 23553 15
+20230329 14 14 20010 11
+20230330 7 7 9307 6
+20230331 10 11 20497 7
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 7
+30mn-1h 18
+5mn-15mn 9
+15mn-30mn 13
+1h+ 10
+2mn-5mn 2
+30s-2mn 3
+0s-30s 265
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 5
+/admin/ 387 783611 307 307
+/admin/index.php 300 1070801 10 10
+//d86e07d1 1 2705 1 1
+//ed9cab01 1 2705 1 1
+//68c9f533 1 2706 1 1
+END_SIDER

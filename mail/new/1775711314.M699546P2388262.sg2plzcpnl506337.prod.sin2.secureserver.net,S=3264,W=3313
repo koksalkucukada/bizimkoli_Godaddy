@@ -1,0 +1,49 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 4IL8J1I012kmcSQAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 08 Apr 2026 22:08:34 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 08 Apr 2026 22:08:34 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wAhd4-0000000A2iL-2H8r
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 08 Apr 2026 22:08:34 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wAhd4-0000000A2iG-2AVo@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wAhd4-0000000A2iL-2H8r@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 08 Apr 2026 22:08:34 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbG5pcCdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Thu, 09 Apr 2026 05:08:34 +0000
+From: =?UTF-8?B?TWljaGFlbG5pcA==?=<yourmail@gmail.com>
+Reply-To: =?UTF-8?B?TWljaGFlbG5pcA==?=<yourmail@gmail.com>
+Return-Path: yourmail@gmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_39d67d408b2cd75024980942d2cc42df"
+Message-Id: <E1wAhd4-0000000A2iG-2AVo@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_39d67d408b2cd75024980942d2cc42df
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+YouTube-канал Ники Моисеевой — это особое место, наполненное музыкой, теплом и искренними эмоциями. Здесь каждая песня звучит от души, каждый эфир дарит ощущение близости, а каждая встреча со зрителем превращается в маленький душевный момент. 
+На этом канале живут красивые каверы, авторские песни и та самая тёплая атмосфера, которой так не хватает в повседневной суете. Это пространство, куда приходят не только послушать музыку, но и почувствовать вдохновение, уют и настоящее человеческое тепло. 
+Если хочешь, я могу сразу сделать ещё 2 варианта: один совсем короткий для описания, второй — более красивый и «цепляющий» для статьи или поста.
+------=_NextPart_39d67d408b2cd75024980942d2cc42df--
+

@@ -1,0 +1,48 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id sOIcKcW5S2m7wR0Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 24 Dec 2025 03:00:37 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 24 Dec 2025 03:00:37 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.98.2)
+	id 1vYLfZ-00000008BJY-2R0f
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 24 Dec 2025 03:00:37 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vYLfZ-00000008BJR-2J21@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vYLfZ-00000008BJY-2R0f@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 24 Dec 2025 03:00:37 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?QXZhcGVlcmU4NTkyJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Wed, 24 Dec 2025 10:00:37 +0000
+From: =?UTF-8?B?QXZhcGVlcmU4NTky?=<emmahep869098@hotmail.com>
+Reply-To: =?UTF-8?B?QXZhcGVlcmU4NTky?=<emmahep869098@hotmail.com>
+Return-Path: emmahep869098@hotmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_35a29d42e87b120d4e35a2320df0833f"
+Message-Id: <E1vYLfZ-00000008BJR-2J21@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_35a29d42e87b120d4e35a2320df0833f
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+  
+ "Şehvetli vixen, coşkuyu kışkırtmak için can atıyor.“burada  -- https://rb.gy/3fy54w?vediept 
+------=_NextPart_35a29d42e87b120d4e35a2320df0833f--
+

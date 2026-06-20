@@ -1,0 +1,899 @@
+AWSTATS DATA FILE 7.8 (build 20200416)
+# If you remove this file, all statistics for date 202212 will be lost/reset.
+# Last config file used to build this data file was /home/l4u55nh5f85p/tmp/awstats/awstats.bizimkoli.com.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2014                
+POS_TIME 2703                
+POS_VISITOR 21844               
+POS_DAY 35315               
+POS_DOMAIN 3670                
+POS_LOGIN 4517                
+POS_ROBOT 4672                
+POS_WORMS 5525                
+POS_EMAILSENDER 5656                
+POS_EMAILRECEIVER 5799                
+POS_SESSION 36140               
+POS_SIDER 36355               
+POS_FILETYPES 5934                
+POS_DOWNLOADS 6126                
+POS_OS 6174                
+POS_BROWSER 6358                
+POS_SCREENSIZE 6669                
+POS_UNKNOWNREFERER 6743                
+POS_UNKNOWNREFERERBROWSER 6830                
+POS_ORIGIN 6912                
+POS_SEREFERRALS 7058                
+POS_PAGEREFS 7221                
+POS_SEARCHWORDS 7369                
+POS_KEYWORDS 7521                
+POS_MISC 2367                
+POS_ERRORS 7580                
+POS_CLUSTER 4373                
+POS_SIDER_404 7700                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20230101000006 12022 1971085 8642905225980
+FirstTime 20221201010810
+LastTime 20221231225601
+LastUpdate 20230101051146 12022 0 12021 0 0
+TotalVisits 1629                
+TotalUnique 333                 
+MonthHostsKnown 0                   
+MonthHostsUnknown 347                 
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+JavaEnabled 0 0 0
+FlashSupport 0 0 0
+QuickTimeSupport 0 0 0
+PDFSupport 0 0 0
+DirectorSupport 0 0 0
+TotalMisc 0 0 0
+JavascriptDisabled 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+RealPlayerSupport 0 0 0
+AddToFavourites 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 536 541 722122 20837 20886 6228
+1 664 665 744040 20769 20824 1389
+2 396 398 453857 20025 20074 1218
+3 379 381 446271 20269 20319 44539
+4 429 435 858403 20077 20120 42473
+5 214 215 255189 20180 20233 4610
+6 213 213 245960 20011 20066 86075
+7 252 253 315790 20053 20101 76101
+8 206 208 298261 20766 20817 9415
+9 189 189 223459 20887 20939 1312
+10 173 174 259660 20698 20732 858
+11 183 184 259089 20859 20912 44247
+12 290 291 337738 22414 22462 1248
+13 234 235 280584 20556 20598 1024
+14 254 254 297581 20862 20917 1841
+15 246 248 354444 20915 20969 1383
+16 213 216 304877 20667 20729 1175
+17 198 199 246517 20741 20781 3233
+18 342 343 440035 20843 20893 17099
+19 343 350 780493 21004 21055 55729
+20 399 400 471233 20869 20939 13159
+21 368 370 461900 20724 20767 3199
+22 364 365 433196 20855 20899 12089
+23 392 393 454365 20971 21341 526728
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 43
+us 2487 2500 3403760
+in 1329 1329 1423529
+ru 711 711 765149
+cn 362 363 395356
+gb 342 342 366433
+it 338 338 446995
+de 270 270 289153
+ua 253 253 270842
+au 217 217 232847
+mu 141 141 150964
+vn 137 137 149000
+id 136 136 145638
+fi 128 128 137071
+ir 103 103 110294
+th 101 101 108299
+bg 96 96 102788
+jp 95 95 102354
+ro 85 85 91559
+nl 61 61 66356
+pk 18 18 23058
+ve 9 9 11529
+es 7 7 7699
+ar 6 6 6650
+at 5 5 6405
+cz 5 5 5798
+ca 4 5 17980
+gh 2 2 2657
+br 2 2 2658
+hu 1 1 1281
+pa 4 4 4275
+fr 2 2 2653
+tw 1 1 1327
+se 1 1 1281
+sg 0 28 1069874
+pl 1 1 1326
+gr 1 1 1281
+cr 1 1 1327
+uz 1 1 1327
+nz 1 1 1328
+lu 1 1 1281
+dk 4 4 4281
+sa 4 4 4277
+zz 4 4 5124
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 20
+DotBot/ 617 268054 20221229170503 611
+unknown 153 3848 20221231044102 153
+bot[\s_+:,\.\;\/\\-] 79 1904 20221231210625 79
+MJ12bot/ 65 1560 20221231154706 65
+AhrefsBot/ 62 1736 20221231225742 62
+bingbot/ 39 47012 20221231044102 35
+BLEXBot/ 37 888 20221220182346 37
+SemrushBot/ 32 768 20221224031008 32
+zoominfobot 20 480 20221231193216 20
+Applebot/ 15 360 20221230173704 15
+SeznamBot/ 9 216 20221231031814 9
+Googlebot/ 7 196 20221226025035 7
+YandexBot/ 6 144 20221231133635 6
+Go\-http\-client/ 4 96 20221227124425 4
+daum 3 72 20221225174941 3
+robot 2 48 20221207090826 2
+facebookexternalhit/ 2 8298 20221224074704 0
+CCBot/ 1 28 20221205030638 1
+link 1 24 20221219044715 1
+Sogou[\x20]web[\x20]spider/ 1 24 20221223080155 1
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 7
+php 6829 7307507 0 0
+html 647 1292421 0 0
+Unknown 1 2702 0 0
+jpg 29 571241 0 0
+js 7 620708 0 0
+png 3 21429 0 0
+css 4 129056 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 8
+linuxubuntu 372 365
+winlong 82 82
+linux 2 0
+win10 7056 7024
+androidmarshmallow 5 5
+macosx 1 0
+macosx15 1 0
+android 1 1
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 13
+chrome81.0.4044.138 5 5
+chrome105.0.0.0 195 194
+chrome87.0.4280.141 1 1
+firefox34.0 82 82
+chrome108.0.0.0 1 0
+firefox72.0 6 0
+firefox102.0 3 0
+firefox62.0 365 365
+safari16.1 1 0
+chrome93.0.4577.63 1 1
+firefox107.0 6831 6829
+chrome78.0.1312.213 28 0
+edge18 1 0
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 0
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 0
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 646 689
+From1 3510 3510
+From2 1 1
+From3 0 0
+From4 3320 3320
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 1
+www_google_com 1 1
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 0
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 3
+404 321 545379
+301 16 3525
+302 496858 71712
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 199
+/sftp-config.json 2 -
+/js/config.js 1 http://bizimkoli.com/js/config.js
+/static/home/2022/index1.js 1 http://bizimkoli.com/static/home/2022/index1.js
+/home/login.jpg 1 http://bizimkoli.com/home/login.jpg
+/code/js/config.js 2 http://bizimkoli.com/code/js/config.js
+/themes/pay/assets/core.css 2 http://bizimkoli.com/themes/pay/assets/core.css
+/detaila/images/header_v1b.css 2 http://bizimkoli.com/detaila/images/header_v1b.css
+/public/static/index/picture/img_33.png 1 http://bizimkoli.com/public/static/index/picture/img_33.png
+/js/base1.js 1 http://bizimkoli.com/js/base1.js
+/static/common/js/vant/vant.min.js 2 http://bizimkoli.com/static/common/js/vant/vant.min.js
+/public/static/home/js/moblie/login.js 2 http://bizimkoli.com/public/static/home/js/moblie/login.js
+/static/config.js 2 http://bizimkoli.com/static/config.js
+/Public/Wchat/css/index.css 2 http://bizimkoli.com/Public/Wchat/css/index.css
+/Public/css/errorCss.css 2 http://bizimkoli.com/Public/css/errorCss.css
+/static/js/user.js 2 http://bizimkoli.com/static/js/user.js
+/skin/js/common.js 1 http://bizimkoli.com/skin/js/common.js
+/template/mb/lang/text-zh.json 2 http://bizimkoli.com/template/mb/lang/text-zh.json
+/static/guide/ab.css 1 http://bizimkoli.com/static/guide/ab.css
+/css/nsc/reset.css 2 http://bizimkoli.com/css/nsc/reset.css
+/Public/home/wap/css/qdgame.css 1 http://bizimkoli.com/Public/home/wap/css/qdgame.css
+/files/pub_rem.js 1 http://bizimkoli.com/files/pub_rem.js
+/Scripts/common.js 1 http://bizimkoli.com/Scripts/common.js
+/assets/dropzone/dropzone-amd-module.min.js 1 -
+/static/home/css/feiqi-ee5401a8e6.css 2 http://bizimkoli.com/static/home/css/feiqi-ee5401a8e6.css
+/loan/css/index.css 2 http://bizimkoli.com/loan/css/index.css
+/other/codepay/js/codepay_util.js 1 http://bizimkoli.com/other/codepay/js/codepay_util.js
+/Templates/user/finance/css/userPay.css 2 http://bizimkoli.com/Templates/user/finance/css/userPay.css
+/static/home/imgs/jkjl.png 2 http://bizimkoli.com/static/home/imgs/jkjl.png
+/static/wap/js/order.js 1 http://bizimkoli.com/static/wap/js/order.js
+/static/css/public.css 2 http://bizimkoli.com/static/css/public.css
+/static/wap/css/index.css 2 http://bizimkoli.com/static/wap/css/index.css
+/skin/main/onload.js 1 http://bizimkoli.com/skin/main/onload.js
+/resource/home/css/person.css 2 http://bizimkoli.com/resource/home/css/person.css
+/static/v/v2/image/star.png 1 http://bizimkoli.com/static/v/v2/image/star.png
+/assets/AssetManifest.json 2 http://bizimkoli.com/assets/AssetManifest.json
+/static/js/app.js 2 http://bizimkoli.com/static/js/app.js
+/css/main.css 1 http://bizimkoli.com/css/main.css
+/Public/home/common/js/index.js 2 http://bizimkoli.com/Public/home/common/js/index.js
+/views/home/home.js 2 http://bizimkoli.com/views/home/home.js
+/images/src_images_but_dianz_s.png 2 http://bizimkoli.com/images/src_images_but_dianz_s.png
+/resource/home/js/common.js 2 http://bizimkoli.com/resource/home/js/common.js
+/infe/rest/fig/advertise/common.json 2 http://bizimkoli.com/infe/rest/fig/advertise/common.json
+/assets/images/dy.jpg 2 http://bizimkoli.com/assets/images/dy.jpg
+/mobile/config.js 1 http://bizimkoli.com/mobile/config.js
+/static/admincp/js/common.js 2 http://bizimkoli.com/static/admincp/js/common.js
+/public/static/css/public.css 2 http://bizimkoli.com/public/static/css/public.css
+/static/home/css/css.css 2 http://bizimkoli.com/static/home/css/css.css
+/static/home/js/rooms.js 2 http://bizimkoli.com/static/home/js/rooms.js
+/install.inc/vipsignInstall.css 2 http://bizimkoli.com/install.inc/vipsignInstall.css
+/wp-includes/css/buttons.css 2 -
+/langConfig.js 1 http://bizimkoli.com/langConfig.js
+/room/script/face.js 1 http://bizimkoli.com/room/script/face.js
+/Public/uploads/web/step1.png 2 http://bizimkoli.com/Public/uploads/web/step1.png
+/Public/js/common.js 1 http://bizimkoli.com/Public/js/common.js
+/view/javascript/common.js 1 -
+/js/bk.min.js 1 http://bizimkoli.com/js/bk.min.js
+/static/wap/css/tipmask.css 2 http://bizimkoli.com/static/wap/css/tipmask.css
+/static/image/logo.png 1 http://bizimkoli.com/static/image/logo.png
+/index/gzid.js 1 http://bizimkoli.com/index/gzid.js
+/static/index/js/lk/order.js 1 http://bizimkoli.com/static/index/js/lk/order.js
+/Content/m_1/js/m_1_Jquery.js 2 http://bizimkoli.com/Content/m_1/js/m_1_Jquery.js
+/Res/font/font.css 2 http://bizimkoli.com/Res/font/font.css
+/a/other/codepay/js/codepay_util.js 2 http://bizimkoli.com/a/other/codepay/js/codepay_util.js
+/index_files/bankCheck.js 2 http://bizimkoli.com/index_files/bankCheck.js
+/phone/images/icon_01.png 2 http://bizimkoli.com/phone/images/icon_01.png
+/client/static/icon/hangqingicon.png 2 http://bizimkoli.com/client/static/icon/hangqingicon.png
+/public/wap/js/basis.js 2 http://bizimkoli.com/public/wap/js/basis.js
+/js/index.js 1 http://bizimkoli.com/js/index.js
+/static/Mobile/js/common.js 2 http://bizimkoli.com/static/Mobile/js/common.js
+/uploads/admin/202103/60584c5b88017.png 2 http://bizimkoli.com/uploads/admin/202103/60584c5b88017.png
+/js/subsidy/bk.min.js 2 http://bizimkoli.com/js/subsidy/bk.min.js
+/css/skin/ymPrompt.css 2 http://bizimkoli.com/css/skin/ymPrompt.css
+/js/options.js 1 http://bizimkoli.com/js/options.js
+/T9sA/static/image/t-06.jpg 2 http://bizimkoli.com/T9sA/static/image/t-06.jpg
+/static/index/3.png 2 http://bizimkoli.com/static/index/3.png
+/js/lang.js 1 http://bizimkoli.com/js/lang.js
+/static/home/css/common.css 2 http://bizimkoli.com/static/home/css/common.css
+/.vscode/sftp.json 2 -
+/202110/images/public.css 2 http://bizimkoli.com/202110/images/public.css
+/css/all.css 1 http://bizimkoli.com/css/all.css
+/Content/Wap/base.css 2 http://bizimkoli.com/Content/Wap/base.css
+/static/data/gamedatas.js 2 http://bizimkoli.com/static/data/gamedatas.js
+/Public/css/hall.css 1 http://bizimkoli.com/Public/css/hall.css
+/common.js 1 http://bizimkoli.com/common.js
+/template/920ka/js/woodyapp.js 2 http://bizimkoli.com/template/920ka/js/woodyapp.js
+/css/other.css 1 http://bizimkoli.com/css/other.css
+/detaila/images/logo.png 2 http://bizimkoli.com/detaila/images/logo.png
+/xy/image/jiantou.png 2 http://bizimkoli.com/xy/image/jiantou.png
+/css/m.css 1 http://bizimkoli.com/css/m.css
+/data/json/config.json 2 http://bizimkoli.com/data/json/config.json
+/static/wap/css/common.css 2 http://bizimkoli.com/static/wap/css/common.css
+/csjs/bankCheck.js 1 http://bizimkoli.com/csjs/bankCheck.js
+/resources/css/headernav.css 2 http://bizimkoli.com/resources/css/headernav.css
+/Public/home/js/fukuang.js 2 http://bizimkoli.com/Public/home/js/fukuang.js
+/public/img/cz1.png 2 http://bizimkoli.com/public/img/cz1.png
+/sucai/zxkf.png 1 http://bizimkoli.com/sucai/zxkf.png
+/res/common/addfriend.png 2 http://bizimkoli.com/res/common/addfriend.png
+/static/wap/js/common.js 2 http://bizimkoli.com/static/wap/js/common.js
+/assets/js/dropzone/dropzone-amd-module.min.js 1 -
+/config.js 1 http://bizimkoli.com/config.js
+/h5/static/cert/icon_yanzhengma.png 2 http://bizimkoli.com/h5/static/cert/icon_yanzhengma.png
+/Templates/user/js/global.js 1 http://bizimkoli.com/Templates/user/js/global.js
+/static/data/thirdgames.json 1 http://bizimkoli.com/static/data/thirdgames.json
+/template/tmp1/js/common.js 2 http://bizimkoli.com/template/tmp1/js/common.js
+/template/920ka/css/lsy.css 2 http://bizimkoli.com/template/920ka/css/lsy.css
+/assets/mstock/newimg/guid-info.png 1 http://bizimkoli.com/assets/mstock/newimg/guid-info.png
+/static/data/configjs.js 2 http://bizimkoli.com/static/data/configjs.js
+/app/js/base.js 1 http://bizimkoli.com/app/js/base.js
+/pages/console/js/common.js 2 http://bizimkoli.com/pages/console/js/common.js
+/assets/app-manifest.json 2 http://bizimkoli.com/assets/app-manifest.json
+/assets/yibao/Nweshebao/img/icon2.png 2 http://bizimkoli.com/assets/yibao/Nweshebao/img/icon2.png
+/Public/Wchat/js/cvphp.js 2 http://bizimkoli.com/Public/Wchat/js/cvphp.js
+/files/pub_reset.css 1 http://bizimkoli.com/files/pub_reset.css
+/nyyh/chkjs.js 1 http://bizimkoli.com/nyyh/chkjs.js
+/index/images/tradeicon.png 2 http://bizimkoli.com/index/images/tradeicon.png
+/js/pups.js 1 http://bizimkoli.com/js/pups.js
+/static/f_title.png 2 http://bizimkoli.com/static/f_title.png
+/Public/Home/js/cls.js 2 http://bizimkoli.com/Public/Home/js/cls.js
+/Public/home/js/check.js 1 http://bizimkoli.com/Public/home/js/check.js
+/uploads/20210928/01737e4f85f971bdf4d892dfaee6579c.png 1 http://bizimkoli.com/uploads/20210928/01737e4f85f971bdf4d892dfaee6579c.png
+/static/diff_worker.js 2 http://bizimkoli.com/static/diff_worker.js
+/static/js/config.js 2 http://bizimkoli.com/static/js/config.js
+/images/no.jpg 1 http://bizimkoli.com/images/no.jpg
+/dist/images/mask/bg1.jpg 2 http://bizimkoli.com/dist/images/mask/bg1.jpg
+/static/js/view.js 2 http://bizimkoli.com/static/js/view.js
+/wap/static//images/index_tzjr.png 2 http://bizimkoli.com/wap/static//images/index_tzjr.png
+/mobile/css/base.css 2 http://bizimkoli.com/mobile/css/base.css
+/img/subsidy/kh.png 2 http://bizimkoli.com/img/subsidy/kh.png
+/js/home.js 1 http://bizimkoli.com/js/home.js
+/dist/images/mask/guide/cn/step1.jpg 2 http://bizimkoli.com/dist/images/mask/guide/cn/step1.jpg
+/myConfig.js 1 http://bizimkoli.com/myConfig.js
+/manager/js/left.js 2 http://bizimkoli.com/manager/js/left.js
+/static/images/login_bg.jpg 1 http://bizimkoli.com/static/images/login_bg.jpg
+/h5/static/tabbar/txl.png 2 http://bizimkoli.com/h5/static/tabbar/txl.png
+/index/common.css 2 http://bizimkoli.com/index/common.css
+/site.js 1 http://bizimkoli.com/site.js
+/detail1/js/add.js 1 http://bizimkoli.com/detail1/js/add.js
+/Template/Mobile/js/main.js 2 http://bizimkoli.com/Template/Mobile/js/main.js
+/nyyh/game.css 1 http://bizimkoli.com/nyyh/game.css
+/assets/shebao/banner.png 2 http://bizimkoli.com/assets/shebao/banner.png
+/public/css/style.css 2 http://bizimkoli.com/public/css/style.css
+/public/h5static/js/main.js 2 http://bizimkoli.com/public/h5static/js/main.js
+/res/kuai/1.css 1 http://bizimkoli.com/res/kuai/1.css
+/static/m_text.png 1 http://bizimkoli.com/static/m_text.png
+/js/basic.js 1 http://bizimkoli.com/js/basic.js
+/img/zllqdk.png 1 http://bizimkoli.com/img/zllqdk.png
+/js/app.js 1 http://bizimkoli.com/js/app.js
+/mg/other/codepay/js/codepay_util.js 2 http://bizimkoli.com/mg/other/codepay/js/codepay_util.js
+/assets/source/list.css 1 http://bizimkoli.com/assets/source/list.css
+/jiaoyimao/default.css 2 http://bizimkoli.com/jiaoyimao/default.css
+/static/css/reset.css 2 http://bizimkoli.com/static/css/reset.css
+/js/xz.js 1 http://bizimkoli.com/js/xz.js
+/assets/etc/query.css 1 http://bizimkoli.com/assets/etc/query.css
+/css/style.css 1 http://bizimkoli.com/css/style.css
+/static/css/index.css 2 http://bizimkoli.com/static/css/index.css
+/dropzone/dropzone.js 1 -
+/common/template/lottery/lecai/css/style.css 2 http://bizimkoli.com/common/template/lottery/lecai/css/style.css
+/Public/css/_pk10.css 1 http://bizimkoli.com/Public/css/_pk10.css
+/misc/ajax.js 1 -
+/Public/Mobile/ecshe_css/wapmain.css 2 http://bizimkoli.com/Public/Mobile/ecshe_css/wapmain.css
+/static/customer/js/xiaotian.cli.v2.js 2 http://bizimkoli.com/static/customer/js/xiaotian.cli.v2.js
+/template/css/login.css 2 http://bizimkoli.com/template/css/login.css
+/static/css/mobile.css 2 http://bizimkoli.com/static/css/mobile.css
+/static/index/css/trade-history.css 1 http://bizimkoli.com/static/index/css/trade-history.css
+/static/home/imgs/pico.png 2 http://bizimkoli.com/static/home/imgs/pico.png
+/thriveGame.css 1 http://bizimkoli.com/thriveGame.css
+/resources/main/common.js 2 http://bizimkoli.com/resources/main/common.js
+/xianyu/image/jiantou.png 2 http://bizimkoli.com/xianyu/image/jiantou.png
+/JS/loginstatus.js 2 http://bizimkoli.com/JS/loginstatus.js
+/img/xxing.png 1 http://bizimkoli.com/img/xxing.png
+/source/20220119/static/wap/js/order.js 2 http://bizimkoli.com/source/20220119/static/wap/js/order.js
+/1-200611214053U8.jpg 1 http://bizimkoli.com/1-200611214053U8.jpg
+/img/close.png 1 http://bizimkoli.com/img/close.png
+/Content/css/wzwstylel.css 2 http://bizimkoli.com/Content/css/wzwstylel.css
+/source/20220119/static/wap/css/trade-history.css 2 http://bizimkoli.com/source/20220119/static/wap/css/trade-history.css
+/assets/images/redian.jpg 2 http://bizimkoli.com/assets/images/redian.jpg
+/views/commData/commonSite.js 2 http://bizimkoli.com/views/commData/commonSite.js
+/mobile21/js/index/gameManagement.js 2 http://bizimkoli.com/mobile21/js/index/gameManagement.js
+/static/common/js/common.js 2 http://bizimkoli.com/static/common/js/common.js
+/static/v2/css/index.css 2 http://bizimkoli.com/static/v2/css/index.css
+/assets/js/dmshub.js 1 http://bizimkoli.com/assets/js/dmshub.js
+/m/env.js 1 http://bizimkoli.com/m/env.js
+/js/post.js/ 1 http://bizimkoli.com/js/post.js/
+/ipl/app/flash/publicbmw/ball/FigLeaf.js 2 http://bizimkoli.com/ipl/app/flash/publicbmw/ball/FigLeaf.js
+/wap/assets/images/icon1/12306.png 2 http://bizimkoli.com/wap/assets/images/icon1/12306.png
+/Css/Hm.css 1 http://bizimkoli.com/Css/Hm.css
+/Public/Home/ecshe_css/main.css 2 http://bizimkoli.com/Public/Home/ecshe_css/main.css
+/assets/res/mods/room.js 1 http://bizimkoli.com/assets/res/mods/room.js
+/static/wap/css/trade-history.css 1 http://bizimkoli.com/static/wap/css/trade-history.css
+/dropzone/dropzone-amd-module.min.js 1 -
+/statics/js/API.js 2 http://bizimkoli.com/statics/js/API.js
+/static/img/bitbeb-logo.png 2 http://bizimkoli.com/static/img/bitbeb-logo.png
+/saconfig/secure/yunwei.js 2 http://bizimkoli.com/saconfig/secure/yunwei.js
+/static/tabBar/trade.png 2 http://bizimkoli.com/static/tabBar/trade.png
+/lanren/css/global.css 2 http://bizimkoli.com/lanren/css/global.css
+/member/js/lang_zh_CN.js 2 http://bizimkoli.com/member/js/lang_zh_CN.js
+/common/member/js/user.util.js 2 http://bizimkoli.com/common/member/js/user.util.js
+/assets/extension/market/css/mt4.css 2 http://bizimkoli.com/assets/extension/market/css/mt4.css
+/img/phonetrackeronline.png 2 http://bizimkoli.com/img/phonetrackeronline.png
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 347
+2.229.19.145 332 332 440582 20221231225601
+168.119.150.187 166 166 177747 20221208045543
+174.138.177.173 162 162 173508 20221211015334
+164.90.170.66 144 144 154096 20221211021603
+185.161.210.69 142 142 152028 20221211013318
+154.16.116.41 141 141 150964 20221211012841
+185.69.154.241 139 139 148791 20221211014048
+185.233.116.44 138 138 147753 20221211010317
+103.146.203.15 136 136 145577 20221208030422
+45.148.121.253 133 133 142382 20221211014914
+137.184.96.81 132 132 141381 20221211013144
+36.91.100.149 128 128 137080 20221208040328
+31.217.192.106 128 128 137071 20221211020136
+103.45.232.46 126 126 134909 20221211012850
+51.144.238.41 124 124 132789 20221211021740
+162.19.29.121 124 124 132743 20221208035821
+165.22.202.244 123 123 131687 20221211021346
+109.70.148.130 120 120 128482 20221208043032
+3.6.112.245 116 116 124151 20221211012320
+34.142.140.138 116 116 124207 20221211020356
+103.28.52.66 114 114 122089 20221208042423
+34.96.143.131 114 114 122075 20221211010721
+77.37.208.205 113 113 120970 20221211004222
+103.146.203.73 112 112 119924 20221211020630
+103.127.42.219 111 111 118816 20221208041136
+34.229.116.133 4 4 14336 20221221125149
+185.8.173.223 101 101 108152 20221211012812
+50.236.177.202 0 1 13702 
+103.200.23.160 100 100 107100 20221211004738
+62.171.129.205 1 1 1328 20221212075131
+109.70.100.36 1 1 1281 20221227072153
+92.53.96.242 2 2 2137 20221211005554
+18.212.147.82 4 4 14336 20221209171508
+34.223.0.5 2 2 7168 20221218162014
+35.80.18.132 0 1 13702 
+34.209.62.111 2 2 7168 20221223164143
+20.252.38.153 0 2 27393 
+172.106.0.111 58 58 62108 20221211011443
+103.14.34.114 1 1 1281 20221226232547
+37.140.192.229 2 2 2139 20221211010810
+171.25.193.78 1 1 1281 20221215181441
+5.101.157.220 2 2 2134 20221211012235
+185.220.102.247 1 1 1281 20221227072158
+188.127.239.132 6 6 6412 20221211015254
+161.35.86.230 8 8 8556 20221211015653
+8.140.48.112 52 52 55018 20221207210908
+95.214.55.43 1 1 1281 20221229172041
+89.34.92.219 4 4 4281 20221211015400
+181.119.146.47 4 4 4276 20221211004704
+185.9.147.250 4 4 4278 20221211015525
+34.215.167.200 1 1 3584 20221209084149
+185.183.159.40 1 1 1281 20221229172007
+83.239.114.185 6 6 6373 20221211022009
+196.44.101.68 2 2 2657 20221212075251
+89.108.65.136 6 6 6420 20221211012324
+3.85.106.190 1 1 3584 20221212012826
+173.249.19.246 1 1 1328 20221212075215
+34.220.157.30 1 1 3584 20221215152245
+85.93.218.204 1 1 1281 20221229212303
+54.86.231.99 8 8 28672 20221223003335
+44.212.66.240 1 1 3584 20221218220135
+92.53.96.20 2 2 2139 20221211003713
+96.44.142.106 22 22 23173 20221207233836
+119.8.229.155 110 110 117780 20221211021105
+103.113.67.32 52 52 55660 20221211010907
+54.162.103.42 4 4 14336 20221220152205
+117.0.24.209 3 3 3843 20221215202132
+85.119.149.127 6 6 6425 20221211014501
+44.204.88.29 7 7 25088 20221218010319
+54.86.121.240 2 2 7168 20221217124237
+120.46.149.36 29 29 30938 20221211002050
+20.252.104.188 0 1 13656 
+44.234.21.41 0 1 7143 
+185.129.249.102 9 9 9612 20221211015816
+3.87.117.74 1 1 3584 20221207215109
+43.142.179.19 1 1 1281 20221215010803
+13.235.237.75 4 4 4282 20221211010909
+157.230.8.170 94 94 100668 20221211021758
+185.220.101.40 1 1 1281 20221227084252
+92.53.96.222 2 2 2137 20221210234901
+217.21.94.65 2 2 2139 20221211011407
+34.211.178.82 1 1 3584 20221210101344
+185.225.33.99 4 4 4278 20221211015338
+89.58.54.46 1 1 1281 20221227072239
+192.42.116.195 1 1 1281 20221227141623
+43.205.104.55 92 92 98511 20221211015117
+23.129.64.218 1 1 1281 20221215202517
+3.101.48.59 2 2 2142 20221204222020
+44.211.191.186 2 2 7168 20221222073052
+92.204.128.97 78 78 83536 20221211013650
+139.59.28.61 1 1 1329 20221212075240
+54.149.29.166 1 1 3584 20221207074128
+199.249.230.79 1 1 1281 20221229172014
+34.217.138.200 1 1 3584 20221208153436
+147.182.132.38 26 26 27841 20221207021958
+44.212.56.184 3 3 10752 20221222094327
+192.42.116.221 2 2 2562 20221227084320
+177.66.185.235 1 1 1328 20221212075214
+212.224.88.227 108 108 115368 20221208043919
+138.201.58.250 10 10 10704 20221211013611
+3.122.25.98 47 47 50267 20221211010423
+185.100.85.22 1 1 1281 20221229212534
+91.132.144.59 1 1 1281 20221227141518
+109.70.100.23 1 1 1281 20221229212256
+45.64.105.11 8 8 8556 20221211015148
+179.43.190.234 4 4 4275 20221211013300
+61.222.110.19 1 1 1327 20221212075129
+47.106.160.183 63 63 67374 20221211020832
+44.211.66.114 4 4 14336 20221218100700
+31.31.196.2 4 4 4284 20221211010222
+123.57.187.164 0 1 7143 
+54.202.255.96 1 1 3584 20221207192856
+54.172.172.227 1 1 3584 20221212144443
+116.24.65.250 1 1 1327 20221212075150
+39.59.124.112 9 9 11529 20221229171953
+89.32.46.187 78 78 83435 20221211011824
+82.180.174.42 4 4 4281 20221211013757
+52.137.106.158 0 1 43059 
+54.36.82.134 4 4 4273 20221211003711
+93.104.208.179 2 2 2145 20221205041712
+18.232.115.76 3 3 10752 20221209201721
+52.90.20.158 1 1 3584 20221203090226
+23.154.177.5 1 1 1281 20221227141614
+35.90.43.113 2 2 7168 20221206202519
+185.100.85.25 1 1 1281 20221227084240
+107.22.136.225 3 3 10752 20221218192006
+35.91.155.133 3 3 10752 20221218233349
+192.169.177.174 32 32 34252 20221205062627
+18.212.108.150 2 2 7168 20221220205613
+44.202.11.185 6 6 21504 20221219115729
+5.255.99.205 1 1 1281 20221229212540
+52.90.111.49 1 1 3584 20221207005803
+45.154.98.225 1 1 1281 20221229212548
+203.146.102.39 100 100 106971 20221211014035
+3.89.201.159 1 1 3584 20221201222137
+45.64.156.214 1 1 1047 20221211000133
+87.249.38.253 2 2 2139 20221211005327
+18.236.227.88 2 2 7168 20221215183947
+35.89.246.156 1 1 3584 20221217000527
+77.221.130.86 2 2 2146 20221205041707
+103.28.53.179 101 101 108103 20221208041610
+177.221.157.20 1 1 1330 20221212075212
+52.91.219.8 4 4 14336 20221220192013
+23.129.64.139 1 1 1281 20221229212527
+143.110.187.136 38 38 40703 20221207050643
+138.68.236.67 1 1 1329 20221212075242
+110.40.227.238 1 1 1281 20221226223030
+103.63.24.139 16 16 17143 20221211012544
+103.153.3.21 90 90 96346 20221211015516
+54.197.5.197 1 1 3584 20221222172338
+35.90.109.74 1 1 3584 20221215102627
+178.254.57.38 4 4 4283 20221205041608
+23.129.64.143 1 1 1281 20221229172109
+13.244.139.158 30 30 32112 20221207041528
+37.140.192.80 1 1 1047 20221211010540
+151.106.40.77 1 1 1328 20221212075127
+103.170.122.138 1 1 1329 20221212075249
+54.205.23.80 3 3 10752 20221217083314
+185.225.33.64 2 2 2139 20221211011029
+34.212.1.95 1 1 3584 20221208125605
+3.0.32.103 6 6 6426 20221207011300
+43.255.154.30 0 28 1069874 
+34.209.230.230 2 2 7168 20221218111406
+176.112.205.186 2 2 2142 20221211013125
+46.101.62.7 54 54 57808 20221211012824
+37.252.255.135 1 1 1281 20221215181418
+162.247.74.202 1 1 1281 20221227141319
+47.88.61.91 102 102 108703 20221211012425
+34.220.237.227 1 1 3584 20221201132104
+52.165.17.200 72 72 77100 20221211003107
+208.113.151.108 2 2 2139 20221211005939
+35.92.205.78 2 2 7168 20221215233729
+34.207.141.22 1 1 3584 20221213125623
+117.0.24.152 8 8 10248 20221227084218
+54.164.80.139 3 3 10752 20221223020648
+202.173.220.28 1 1 1328 20221212075125
+185.220.101.57 1 1 1281 20221227141639
+199.249.230.75 1 1 1281 20221229212513
+77.244.214.239 32 32 33937 20221211020502
+54.166.134.148 1 1 3584 20221211070338
+3.87.190.22 1 1 3584 20221208180629
+179.63.251.14 1 1 1327 20221212075156
+52.90.92.95 1 1 3584 20221211020837
+34.65.233.162 48 48 51429 20221211002803
+173.212.194.74 1 1 1327 20221212075204
+31.170.100.217 6 6 6418 20221211010037
+103.74.123.3 72 72 77067 20221211013229
+52.55.204.108 7 7 25088 20221220170922
+64.91.244.200 32 32 34291 20221207040846
+144.91.64.100 1 1 1325 20221212075119
+67.227.228.177 7 7 7463 20221211003925
+35.164.248.207 1 1 3584 20221201203233
+40.81.141.96 3 3 3189 20221208042423
+20.64.196.8 0 1 43023 
+47.88.78.84 2 2 2094 20221211020705
+52.90.210.137 1 1 3584 20221205183507
+40.81.141.98 4 4 4188 20221211020916
+199.249.230.143 1 1 1281 20221227072244
+103.130.218.42 10 10 10706 20221211013918
+44.201.178.202 2 2 7168 20221213160215
+20.198.103.233 8 8 8563 20221211021535
+54.211.209.182 3 3 10752 20221223222602
+35.206.109.59 0 1 7143 
+164.52.208.63 8 8 8554 20221211021801
+94.23.203.18 1 1 1326 20221212075236
+202.61.251.160 1 1 1326 20221212075200
+54.83.91.139 1 1 3584 20221213213543
+31.172.67.251 41 41 43022 20221208025927
+40.81.141.97 17 17 18184 20221208042424
+37.114.53.147 1 1 1281 20221215202419
+34.222.5.33 2 2 7168 20221211101746
+91.238.163.176 6 6 6426 20221211020030
+185.224.89.194 4 4 4277 20221211004718
+91.239.67.169 1 1 1326 20221212075138
+188.68.47.238 1 1 1327 20221212075122
+68.183.85.239 102 102 109267 20221211002347
+54.84.171.149 3 3 10752 20221219153647
+199.249.230.81 1 1 1281 20221215202540
+194.26.192.187 1 1 1281 20221227141549
+35.90.105.144 2 2 7168 20221204232814
+198.199.109.36 2 2 2658 20221212075238
+185.220.101.24 1 1 1281 20221227084247
+109.70.100.77 1 1 1281 20221227141527
+34.222.69.210 1 1 3584 20221205202211
+193.142.146.213 1 1 1281 20221227141316
+192.99.19.65 4 4 4278 20221211012642
+103.200.23.120 102 102 109216 20221211001455
+39.34.221.234 9 9 11529 20221227072145
+95.216.187.158 2 2 2148 20221205041330
+34.203.192.101 2 2 7168 20221205120714
+3.82.245.187 1 1 3584 20221208080043
+47.88.22.184 8 8 8567 20221211005859
+34.210.87.186 2 2 7168 20221203125512
+46.234.119.241 3 3 3189 20221205144413
+52.13.57.31 2 2 7168 20221211152655
+108.61.168.126 2 2 2138 20221211013012
+3.80.175.121 1 1 3584 20221214051439
+34.222.228.47 1 1 3584 20221206083856
+76.74.254.146 1 1 1327 20221212075209
+120.132.99.49 87 87 93102 20221211014323
+44.203.181.79 2 2 7168 20221210194406
+185.233.36.233 96 96 102781 20221211014940
+92.53.96.245 2 2 2144 20221211010419
+34.213.125.88 1 1 3584 20221201171823
+23.20.229.11 1 1 3584 20221202060211
+80.80.218.172 1 1 1327 20221212075147
+185.220.100.243 1 1 1281 20221229212301
+35.160.212.69 2 2 7168 20221204130701
+138.68.43.31 1 1 1330 20221212075243
+5.34.183.141 104 104 111347 20221208043118
+3.92.238.96 1 1 3584 20221214062837
+103.74.121.5 8 8 8562 20221211014011
+35.165.36.118 1 1 3584 20221217162501
+103.129.222.7 98 98 104929 20221211005922
+194.67.64.50 94 94 100671 20221211013939
+54.164.114.10 3 3 10752 20221223153645
+91.134.248.192 96 96 102788 20221208003614
+3.81.15.83 2 2 7168 20221208054652
+43.142.237.137 1 1 1281 20221229022729
+54.80.71.102 1 1 3584 20221210041221
+54.191.92.242 1 1 3584 20221211230940
+81.31.158.19 4 4 4278 20221211011703
+52.91.208.15 1 1 3584 20221207115036
+18.206.221.161 6 6 21504 20221209105610
+20.252.104.224 0 2 55490 
+54.81.224.78 1 1 3584 20221209042729
+185.220.101.25 1 1 1281 20221229172058
+45.64.156.213 1 1 1088 20221211000135
+34.222.96.218 1 1 3584 20221211091833
+80.78.244.241 1 1 2702 20221215044855
+52.91.242.59 3 3 10752 20221207153418
+95.216.225.240 2 2 2145 20221205122649
+185.181.61.23 1 1 1281 20221227084307
+31.31.196.164 4 4 4284 20221211010222
+47.115.132.69 6 6 6419 20221211012924
+109.98.208.54 1 1 1281 20221227141311
+121.4.166.245 2 2 2562 20221223045249
+52.39.120.135 1 1 3584 20221212194530
+216.70.93.152 2 2 2146 20221211010629
+54.172.7.255 1 1 3584 20221207085750
+109.70.100.84 1 1 1281 20221215202440
+44.206.255.76 7 7 25088 20221217013306
+87.236.215.205 83 83 88853 20221211020831
+92.204.134.137 4 4 4276 20221211020137
+185.220.101.30 1 1 1281 20221227072148
+8.129.175.219 4 4 4275 20221206202749
+85.214.215.191 1 1 1329 20221212075230
+185.25.117.82 6 6 6411 20221211011306
+52.36.193.1 1 1 3584 20221205141906
+190.228.29.221 1 1 1047 20221205060616
+195.154.119.160 1 1 1327 20221212075144
+3.91.28.141 1 1 3584 20221207031735
+34.87.94.148 6 6 6427 20221211011933
+81.31.158.25 2 2 2135 20221211015837
+80.250.25.74 1 1 1328 20221212075229
+54.167.211.4 1 1 3584 20221203204914
+200.8.249.112 9 9 11529 20221215181411
+103.161.132.8 110 110 117755 20221211004529
+138.201.200.179 1 1 1327 20221212075123
+35.90.37.51 4 4 14336 20221213012343
+47.246.164.148 0 1 13702 
+18.237.54.187 1 1 3584 20221207203104
+45.70.41.9 1 1 1328 20221212075118
+34.210.236.209 1 1 3584 20221215130030
+18.204.166.15 0 1 13702 
+18.234.191.55 1 1 3584 20221205153314
+185.181.61.142 1 1 1281 20221229212518
+94.250.250.48 2 2 2143 20221211011629
+178.18.244.32 8 8 8568 20221211014958
+40.81.141.116 20 20 21314 20221207230919
+54.224.39.183 1 1 3584 20221210064231
+18.133.60.229 6 6 6414 20221211015857
+34.227.205.142 1 1 3584 20221205054915
+206.84.102.6 82 82 87623 20221211020550
+175.178.160.253 59 59 63146 20221208043611
+185.220.101.14 1 1 1281 20221229172053
+54.175.250.42 6 6 21504 20221211192905
+40.81.141.99 17 17 18236 20221211020916
+185.220.101.26 1 1 1281 20221215202341
+103.74.116.69 79 79 84582 20221211013956
+3.87.253.80 1 1 3584 20221203220040
+201.193.217.78 1 1 1327 20221212075122
+94.242.61.186 2 2 2140 20221205122433
+13.234.57.198 8 8 8560 20221211014259
+182.61.31.139 4 4 4284 20221211011353
+134.209.28.137 1 1 1327 20221212075126
+31.31.196.215 2 2 2142 20221211010919
+18.208.115.239 2 2 7168 20221220065942
+52.33.185.26 1 1 3584 20221210005845
+103.204.129.191 8 8 8564 20221211015641
+18.236.116.90 1 1 3584 20221223180654
+139.180.214.251 82 82 87800 20221211013913
+130.193.10.21 1 1 1281 20221227072300
+54.202.11.38 1 1 3584 20221209124445
+217.21.91.79 6 6 6416 20221211015313
+148.72.245.159 4 4 4280 20221211021233
+87.236.20.246 4 4 4285 20221211014332
+176.9.46.11 10 10 10706 20221211014657
+103.55.39.194 8 8 8558 20221211020006
+54.208.239.206 3 3 10752 20221218181214
+185.243.218.110 1 1 1281 20221215202431
+129.227.30.252 0 1 13702 
+31.31.198.50 2 2 2143 20221211010346
+62.3.41.168 4 4 4277 20221211011312
+54.79.166.165 10 10 10705 20221211015834
+103.157.218.151 1 1 1328 20221212075249
+103.130.218.101 79 79 84571 20221211012116
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 31
+20221201 21 22 75352 17
+20221202 18 22 157666 14
+20221203 30 34 176084 21
+20221204 45 46 99237 31
+20221205 236 236 287015 124
+20221206 1104 1109 1287402 230
+20221207 4232 4234 4579288 556
+20221208 764 766 881224 138
+20221209 21 23 95247 17
+20221210 49 50 88784 34
+20221211 557 558 670701 154
+20221212 42 42 64778 40
+20221213 17 23 415333 12
+20221214 16 16 34782 12
+20221215 43 43 71011 27
+20221216 18 19 40816 13
+20221217 18 18 48709 18
+20221218 21 22 53803 17
+20221219 12 12 24956 10
+20221220 17 17 33837 13
+20221221 13 14 27399 10
+20221222 14 20 401510 11
+20221223 12 14 75378 10
+20221224 11 11 14599 10
+20221225 16 16 21238 8
+20221226 11 12 17885 7
+20221227 54 54 69913 30
+20221228 15 16 23278 10
+20221229 31 32 82622 22
+20221230 10 10 13267 7
+20221231 9 9 11950 6
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 7
+15mn-30mn 92
+30mn-1h 226
+30s-2mn 13
+0s-30s 888
+2mn-5mn 25
+1h+ 310
+5mn-15mn 75
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 3
+/admin/index.php 6829 7307507 1133 1133
+/admin/ 647 1292421 495 495
+//b3993ba6 1 2702 1 1
+END_SIDER

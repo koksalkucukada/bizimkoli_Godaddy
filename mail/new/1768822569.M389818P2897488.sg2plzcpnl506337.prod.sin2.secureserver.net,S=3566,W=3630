@@ -1,0 +1,64 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id +Fe5FCkXbmlQNiwAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Mon, 19 Jan 2026 04:36:09 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Mon, 19 Jan 2026 04:36:09 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vhnYH-0000000CAP9-0vOf
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Mon, 19 Jan 2026 04:36:09 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vhnYH-0000000CAP1-0nJM@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vhnYH-0000000CAP9-0vOf@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Mon, 19 Jan 2026 04:36:09 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?R2VyYWxkRmV0J2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Mon, 19 Jan 2026 11:36:09 +0000
+From: =?UTF-8?B?R2VyYWxkRmV0?=<vitya-kondratev-1969@inbox.ru>
+Reply-To: =?UTF-8?B?R2VyYWxkRmV0?=<vitya-kondratev-1969@inbox.ru>
+Return-Path: vitya-kondratev-1969@inbox.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_5eb0fc0fcaa1d60e985417a6b76f02b2"
+Message-Id: <E1vhnYH-0000000CAP1-0nJM@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_5eb0fc0fcaa1d60e985417a6b76f02b2
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Включён завтрак, обед и ужин https://rich-house.su/about/
+ 
+2 https://rich-house.su/photos/
+ 8 км от центра Геленджик https://rich-house.su/restaurants/
+ 
+Собрали лучшие отели с самым высоким рейтингом https://rich-house.su/services/
+ 
+Ценовая политика в гостиницах Геленджика очень разнообразна https://rich-house.su/photos/
+  Тут можно арендовать небольшой гостевой дом на несколько номеров от 1000 рублей или забронировать номер в 5-звёздочном отеле от 6000 рублей https://rich-house.su/about/
+  В летний сезон цены повышаются, а вот в межсезонье можно выбрать неплохой вариант по выгодной цене https://rich-house.su/restaurants/
+ 
+Бронируйте гостиницы Геленджика, цены на номера от 1 000 рублей https://rich-house.su/rooms/
+  Выбирайте подходящий отель из 855 объектов в Геленджике со скидками до 55% на основе реальных фото и 35 148 отзывов гостей https://rich-house.su/restaurants/
+ 
+До центра 1 https://rich-house.su/services/
+ 5 км https://rich-house.su/booking/
+ 
+
+------=_NextPart_5eb0fc0fcaa1d60e985417a6b76f02b2--
+

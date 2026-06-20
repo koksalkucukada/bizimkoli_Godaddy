@@ -1,0 +1,64 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id uBWvKPRQjGl7MTEAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 11 Feb 2026 02:50:44 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 11 Feb 2026 02:50:44 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vq6rs-0000000DXwe-2QrD
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 11 Feb 2026 02:50:44 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vq6rs-0000000DXwX-2L8H@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vq6rs-0000000DXwe-2QrD@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 11 Feb 2026 02:50:44 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRhTCdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Wed, 11 Feb 2026 09:50:44 +0000
+From: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Return-Path: natulya.fedosova.96@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_fc9bb828ed3d52f7a85bb39232c4eec6"
+Message-Id: <E1vq6rs-0000000DXwX-2L8H@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_fc9bb828ed3d52f7a85bb39232c4eec6
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Михаил, привет! Ко мне подошли многие гости с комментариями про кейтеринг (что, в общем-то, редкость) вы всем ооооочень понравились, теперь раздаю ваши контакты налево-направо:) Спасибо за оперативность, аккуратность и вкусную еду https://shcherbinins.ru/menu
+  Я отдохну и как-нибудь напишу вам отзыв) 
+Каждый член нашей команды — мастер своего дела https://shcherbinins.ru/aboutus
+  Мы постоянно совершенствуем профессиональные навыки, поэтому наши повара, менеджеры, официанты и бармены обеспечивают организацию и обслуживание мероприятия на высшем уровне https://shcherbinins.ru/uslugy
+ 
+Дорогой youngkatering! Спасибо большое за очень вкусную еду и профессиональный подход на нашем мероприятии https://shcherbinins.ru/
+  Все было по часам, удобная подача и удачное меню https://shcherbinins.ru/menu
+  Все гости остались довольны!! 
+Экономите время: услуги выездного ресторана избавляют от составления меню, закупки продуктов и приготовления еды https://shcherbinins.ru/
+  Получаете гарантии качества: повара используют свежие продукты и проверенные рецепты, соблюдают санитарные нормы https://shcherbinins.ru/
+  Наслаждаетесь гармонией вкусов: в услуги кейтеринга включен подбор блюд в правильных сочетаниях https://shcherbinins.ru/aboutus
+  Красивое оформление блюд: мероприятия с банкетами, фуршетами и кофе-брейками предполагают красивое оформление блюд https://shcherbinins.ru/aboutus
+ 
+Организация кейтеринга в Москве https://shcherbinins.ru/contacts
+ 
+1 791 руб./чел https://shcherbinins.ru/
+ 
+
+------=_NextPart_fc9bb828ed3d52f7a85bb39232c4eec6--
+

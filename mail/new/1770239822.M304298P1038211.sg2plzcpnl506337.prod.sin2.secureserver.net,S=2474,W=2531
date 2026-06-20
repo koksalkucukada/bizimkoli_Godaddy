@@ -1,0 +1,57 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id B++pEU63g2mD1w8Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 04 Feb 2026 14:17:02 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 04 Feb 2026 14:17:02 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vnkFC-00000004M55-0WRe
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 04 Feb 2026 14:17:02 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vnkFC-00000004M4t-0NVV@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vnkFC-00000004M55-0WRe@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 04 Feb 2026 14:17:02 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRhTCdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Wed, 04 Feb 2026 21:17:01 +0000
+From: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Return-Path: natulya.fedosova.96@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_414b38f9cb5f5b4546b1253ced65a3e3"
+Message-Id: <E1vnkFC-00000004M4t-0NVV@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_414b38f9cb5f5b4546b1253ced65a3e3
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Андрей 8 мая 2025 https://shcherbinins.ru/menu
+ 
+Мария Коваль https://shcherbinins.ru/
+ 
+В каких случаях заказывают выездной кейтеринг: 
+Ирина (Marketing & PR Director) 
+Составление меню https://shcherbinins.ru/aboutus
+ 
+1 337 руб./чел https://shcherbinins.ru/uslugy
+ 
+
+------=_NextPart_414b38f9cb5f5b4546b1253ced65a3e3--
+

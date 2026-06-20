@@ -1,0 +1,59 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id a69mEVQm6Wn+YBkAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 22 Apr 2026 12:49:40 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 22 Apr 2026 12:49:40 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wFdZs-00000006yg1-0SDv
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 22 Apr 2026 12:49:40 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wFdZs-00000006yfw-0NUo@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wFdZs-00000006yg1-0SDv@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 22 Apr 2026 12:49:40 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?QnJ5YW5Tb3VybydkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Wed, 22 Apr 2026 19:49:40 +0000
+From: =?UTF-8?B?QnJ5YW5Tb3Vybw==?=<nikolaii-shevcov@mail.ru>
+Reply-To: =?UTF-8?B?QnJ5YW5Tb3Vybw==?=<nikolaii-shevcov@mail.ru>
+Return-Path: nikolaii-shevcov@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_88ddc987a6ece12f7e419f66df0d033b"
+Message-Id: <E1wFdZs-00000006yfw-0NUo@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_88ddc987a6ece12f7e419f66df0d033b
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Минимализм https://si-design.ru/uslugi
+ 
+Портфолио: 
+Для каждого объекта формируется свой перечень необходимых чертежей для строителей и подрядчиков https://si-design.ru/vse-o-design
+ 
+6 https://si-design.ru/portfolio
+  Комплектация https://si-design.ru/rumyantsevo-park
+ 
+Цена в Санкт-Петербурге https://si-design.ru/2h-komnatnay-kvartira
+ 
+* в зависимости от площади https://si-design.ru/tushino-2018
+ 
+
+------=_NextPart_88ddc987a6ece12f7e419f66df0d033b--
+

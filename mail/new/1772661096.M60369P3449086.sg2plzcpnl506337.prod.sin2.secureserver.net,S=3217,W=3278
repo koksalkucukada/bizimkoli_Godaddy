@@ -1,0 +1,61 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id sB9aA2ipqGn+oDQAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 04 Mar 2026 14:51:36 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 04 Mar 2026 14:51:36 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1vxu7z-0000000ETyR-3uyw
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 04 Mar 2026 14:51:36 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vxu7z-0000000ETyG-3ZsP@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vxu7z-0000000ETyR-3uyw@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 04 Mar 2026 14:51:35 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?RGFubnlGdXMnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Wed, 04 Mar 2026 21:51:35 +0000
+From: =?UTF-8?B?RGFubnlGdXM=?=<guerfupe@mail.ru>
+Reply-To: =?UTF-8?B?RGFubnlGdXM=?=<guerfupe@mail.ru>
+Return-Path: guerfupe@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_d996ac31e9572bcd269584e36ad51ecd"
+Message-Id: <E1vxu7z-0000000ETyG-3ZsP@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_d996ac31e9572bcd269584e36ad51ecd
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Производительность: 60 порций в час https://vendavtomat.ru/zhevatelnaya_rezinka/napolnitel_mekhanicheskih_avtomatov/lapki_k28
+ 
+Торговый автомат газированной воды Kraft Carbo Top https://vendavtomat.ru/napolnitel_mekhanicheskih_avtomatov/zhevatelnaya_rezinka/zhevatelnaya_rezinka_22mm_sochnyj_mango
+ 
+Полная стоимость - руб https://vendavtomat.ru/zhvachka_energetik_TURBO_GUM_ENERGY
+  Средняя сумма ежемесячных вложений - 43'410,00 руб https://vendavtomat.ru/catalog_torgovyh_avtomatov/snekovye_avtomaty/snekovyj_avtomat_tсn
+  Срок окупаемости - 0,00 мес https://vendavtomat.ru/zhevatelnaya_rezinka/ingredienty_kofejnyh_avtomatov_kofemashin
+ 
+Есть в наличии https://vendavtomat.ru/napolnitel_mekhanicheskih_avtomatov/konfety/marmeladnaya_zhemchuzhina
+ 
+Охлажденная https://vendavtomat.ru/kraft_mix_2501?manufacturer_id=36
+ 
+Что можно сделать, если проблема повторяется https://vendavtomat.ru/moloko_slivki_toppingi/moloko_aristokrat_topping 99
+ 
+
+------=_NextPart_d996ac31e9572bcd269584e36ad51ecd--
+

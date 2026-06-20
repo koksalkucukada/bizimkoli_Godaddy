@@ -1,0 +1,60 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id sPqnOZSnk2m6yikAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Mon, 16 Feb 2026 16:26:12 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Mon, 16 Feb 2026 16:26:12 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vs7ym-0000000BUW9-2whe
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Mon, 16 Feb 2026 16:26:12 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vs7ym-0000000BUVg-2jL9@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vs7ym-0000000BUW9-2whe@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Mon, 16 Feb 2026 16:26:12 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWFya3VzZ29uJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Mon, 16 Feb 2026 23:26:12 +0000
+From: =?UTF-8?B?TWFya3VzZ29u?=<profconbu_64@mail.ru>
+Reply-To: =?UTF-8?B?TWFya3VzZ29u?=<profconbu_64@mail.ru>
+Return-Path: profconbu_64@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_15f80db1d773f33bf1777013488d1439"
+Message-Id: <E1vs7ym-0000000BUVg-2jL9@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_15f80db1d773f33bf1777013488d1439
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Стоят натяжные потолки недорого https://skyprofi.ru/gotovie-reshenia/
+  А если учесть, что служат они гораздо дольше практически любого типа отделки, то ответ на вопрос о том, стоит их приобретать или нет, приходит сам собой https://skyprofi.ru/stati/montazh-ustanovka-natjazhnyh-potolkov/
+ 
+Классический https://skyprofi.ru/fotografii-potolkovv/
+ 
+Тканевый белый-тёплый натяжной потолок https://skyprofi.ru/natyazhnye-potolki-msd/
+ 
+Сертификаты на полотна для натяжных потолков https://skyprofi.ru/potolki-v-rajonax/natyazhnye-potolki-v-krasnoselskom-rajone/
+ 
+Калькулятор стоимости натяжных потолков https://skyprofi.ru/potolki-v-rajonax/natyazhnye-potolki-v-krasnoselskom-rajone/
+ 
+Хорошие глянцевые потолки получились из плёнки ПВХ, благодарю менеджеров и монтажников, всё сделали быстро и аккуратно https://skyprofi.ru/besshchelevoj-natyazhnoj-potolok/
+ 
+
+------=_NextPart_15f80db1d773f33bf1777013488d1439--
+

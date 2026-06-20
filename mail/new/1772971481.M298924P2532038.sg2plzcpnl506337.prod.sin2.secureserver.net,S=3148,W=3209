@@ -1,0 +1,61 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 3H6WENllrWnGoiYAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sun, 08 Mar 2026 05:04:41 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sun, 08 Mar 2026 05:04:41 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1vzCsD-0000000Ach5-0jg1
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sun, 08 Mar 2026 05:04:41 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vzCsD-0000000Acgz-0dJv@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vzCsD-0000000Ach5-0jg1@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sun, 08 Mar 2026 05:04:41 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRhTCdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Sun, 08 Mar 2026 12:04:41 +0000
+From: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Return-Path: natulya.fedosova.96@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_0af51e87071a8d423b0aca242c9d9a7f"
+Message-Id: <E1vzCsD-0000000Acgz-0dJv@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_0af51e87071a8d423b0aca242c9d9a7f
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Организовывал фуршет для коллег и решил попробовать канапе от «Мосфуршет кейтеринг» https://shcherbinins.ru/menu
+  Что сказать, отличный сервис! Все четко, без задержек, в коробках все аккуратно, а на столе выглядело просто огонь https://shcherbinins.ru/menu
+  Мясные сеты — бомба, настоящая находка для любителей сытных закусок https://shcherbinins.ru/uslugy
+  Буду заказывать еще, потому что это реально удобно и без лишних хлопот https://shcherbinins.ru/aboutus
+ 
+Марина (IKANO Bank) 
+Михаил и Арина https://shcherbinins.ru/uslugy
+ 
+Выездной фуршет https://shcherbinins.ru/contacts
+ 
+Качество блюд https://shcherbinins.ru/uslugy
+ 
+Самые свежие продукты https://shcherbinins.ru/
+ 
+
+------=_NextPart_0af51e87071a8d423b0aca242c9d9a7f--
+

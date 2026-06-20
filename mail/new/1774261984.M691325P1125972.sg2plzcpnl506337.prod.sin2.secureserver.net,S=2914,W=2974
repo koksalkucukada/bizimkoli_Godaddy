@@ -1,0 +1,60 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id IFK2J+AWwWlULhEAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Mon, 23 Mar 2026 03:33:04 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Mon, 23 Mar 2026 03:33:04 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w4cam-00000004jEI-2F1f
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Mon, 23 Mar 2026 03:33:04 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w4cam-00000004jEB-24Zi@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w4cam-00000004jEI-2F1f@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Mon, 23 Mar 2026 03:33:04 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?RWR3YXJkdmF3J2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Mon, 23 Mar 2026 10:33:04 +0000
+From: =?UTF-8?B?RWR3YXJkdmF3?=<kina3axjglime@bk.ru>
+Reply-To: =?UTF-8?B?RWR3YXJkdmF3?=<kina3axjglime@bk.ru>
+Return-Path: kina3axjglime@bk.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_7a3cf48a7248df5909b3133d7ca0d326"
+Message-Id: <E1w4cam-00000004jEB-24Zi@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_7a3cf48a7248df5909b3133d7ca0d326
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+В чем отличие широкоформатной от интерьерной печати https://print-classic.ru/dostavka-i-oplata
+ 
+УКАЗАТЬ В ПИСЬМЕ: 
+МОСКВА, ЮВАО, ОСТАПОВСКИЙ ПРОЕЗД, Д https://print-classic.ru/trebovaniya
+  9, СТР https://print-classic.ru/printinggrid
+  2 https://print-classic.ru/flaer
+ 
+Постпечатная обработка https://print-classic.ru/signs
+ 
+баннерная ткань или сетка; самоклеящиеся бумага или пленка; постерная бумага; фотобумага; холст; пластик; стекло; пентапринт (жесткая пленка). 
+510 г/м; 18 кв https://print-classic.ru/evacuationplans
+ м; 360 dpi; 3 366 рублей https://print-classic.ru/tape
+ 
+
+------=_NextPart_7a3cf48a7248df5909b3133d7ca0d326--
+

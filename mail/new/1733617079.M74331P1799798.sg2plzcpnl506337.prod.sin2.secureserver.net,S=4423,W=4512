@@ -1,0 +1,89 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id gJ9ABLflVGd2dhsAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 07 Dec 2024 17:17:59 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 07 Dec 2024 17:17:59 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.96.2)
+	id 1tK4zn-007YYm-01
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 07 Dec 2024 17:17:59 -0700
+X-Failed-Recipients: aizenithumbra@gmail.com
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1tK4ze-007YXX-3B@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Content-Type: multipart/report; report-type=delivery-status; boundary=1733617078-eximdsn-2026003800
+MIME-Version: 1.0
+Subject: Mail delivery failed: returning message to sender
+Message-Id: <E1tK4zn-007YYm-01@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 07 Dec 2024 17:17:59 -0700
+
+--1733617078-eximdsn-2026003800
+Content-type: text/plain; charset=us-ascii
+
+This message was created automatically by mail delivery software.
+
+A message that you sent could not be delivered to one or more of its
+recipients. This is a permanent error. The following address(es) failed:
+
+  aizenithumbra@gmail.com
+    host sg2nlshrout-v02.shr.prod.sin2.secureserver.net [182.50.132.241]
+    SMTP error from remote mail server after end of data:
+    552 5.2.0 K4zntJyw36k8y :: CPANEL :: Message rejected for spam or virus content ::
+    Please include this entire message when contacting support ::
+    v=2.4 cv=QNqSRhLL c=1 sm=1 tr=0 ts=6754e5b7 p=Yyfc-6tSPAhqDhFvjaBU:22 a=1/nJbGE2Jkk2/4BuTv2NPw==:117 a=1/nJbGE2Jkk2/4BuTv2NPw==:17 a=MIqkwmGiAHQA:10 a=RZcAm9yDv7YA:10 a=5KLPUuaC_9wA:10 a=M51BFTxLslgA:10 a=KOWkxYvwipXeiy7LFtsA:9 a=3ZKOabzyN94A:10 a=QEXdDO2ut3YA:10 a=sE9UeeeQNb8EiZlLmjWE:22 ::
+    100.00
+
+--1733617078-eximdsn-2026003800
+Content-type: message/delivery-status
+
+Reporting-MTA: dns; sg2plzcpnl506337.prod.sin2.secureserver.net
+
+Action: failed
+Final-Recipient: rfc822;aizenithumbra@gmail.com
+Status: 5.0.0
+Remote-MTA: dns; sg2nlshrout-v02.shr.prod.sin2.secureserver.net
+Diagnostic-Code: smtp; 552 5.2.0 K4zntJyw36k8y :: CPANEL :: Message rejected for spam or virus content :: Please include this entire message when contacting support :: v=2.4 cv=QNqSRhLL c=1 sm=1 tr=0 ts=6754e5b7 p=Yyfc-6tSPAhqDhFvjaBU:22 a=1/nJbGE2Jkk2/4BuTv2NPw==:117 a=1/nJbGE2Jkk2/4BuTv2NPw==:17 a=MIqkwmGiAHQA:10 a=RZcAm9yDv7YA:10 a=5KLPUuaC_9wA:10 a=M51BFTxLslgA:10 a=KOWkxYvwipXeiy7LFtsA:9 a=3ZKOabzyN94A:10 a=QEXdDO2ut3YA:10 a=sE9UeeeQNb8EiZlLmjWE:22 :: 100.00
+
+--1733617078-eximdsn-2026003800
+Content-type: message/rfc822
+
+Return-path: <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Received: from l4u55nh5f85p by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.96.2)
+	(envelope-from <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>)
+	id 1tK4ze-007YXX-3B
+	for aizenithumbra@gmail.com;
+	Sat, 07 Dec 2024 17:17:58 -0700
+To: aizenithumbra@gmail.com
+Subject: =?UTF-8?B?Yml6aW1rb2xpIC0gT25saW5lIGtvbGkgbWFya2V0aW5peiEgLSBZZW5pIFBhcm9sYW7EsXo=?=
+X-PHP-Script: www.bizimkoli.com/index.php for 42.104.101.177
+X-PHP-Filename: /home/l4u55nh5f85p/public_html/index.php REMOTE_ADDR: 42.104.101.177
+MIME-Version: 1.0
+Date: Sun, 08 Dec 2024 00:17:50 +0000
+From: =?UTF-8?B?Yml6aW1rb2xpIC0gT25saW5lIGtvbGkgbWFya2V0aW5peiE=?=<info@bizimkoli.com>
+Reply-To: =?UTF-8?B?Yml6aW1rb2xpIC0gT25saW5lIGtvbGkgbWFya2V0aW5peiE=?=<info@bizimkoli.com>
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_b75fb6cdc9c693c2655e0fbf73e08acd"
+Message-Id: <E1tK4ze-007YXX-3B@sg2plzcpnl506337.prod.sin2.secureserver.net>
+X-BRAND: GoDaddy
+X-PRODUCT: cpanel-shz
+X-ENVIRONMENT: prod
+
+------=_NextPart_b75fb6cdc9c693c2655e0fbf73e08acd
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+bizimkoli - Online koli marketiniz! sitemizdeki hesabınız için yeni parola talebinde bulundunuz.
+
+Yeni parolanız:
+
+c6ea22b092
+------=_NextPart_b75fb6cdc9c693c2655e0fbf73e08acd--
+
+
+--1733617078-eximdsn-2026003800--

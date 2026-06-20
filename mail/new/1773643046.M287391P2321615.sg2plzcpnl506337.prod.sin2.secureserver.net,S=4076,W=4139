@@ -1,0 +1,63 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id kIoIDyalt2nPbCMAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sun, 15 Mar 2026 23:37:26 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sun, 15 Mar 2026 23:37:26 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w21Zu-00000009kBM-0XE7
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sun, 15 Mar 2026 23:37:26 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w21Zu-00000009kBF-0P97@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w21Zu-00000009kBM-0XE7@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sun, 15 Mar 2026 23:37:26 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRpZXBlJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Mon, 16 Mar 2026 06:37:25 +0000
+From: =?UTF-8?B?TWljaGFlbGRpZXBl?=<yulyagabipo@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRpZXBl?=<yulyagabipo@mail.ru>
+Return-Path: yulyagabipo@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_a57efc7351ca956b9ceabd785c10cb30"
+Message-Id: <E1w21Zu-00000009kBF-0P97@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_a57efc7351ca956b9ceabd785c10cb30
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Работники СЭС прошли подготовку, получили образование в сфере дезинсекции, так что знают, как бороться с различными типами насекомых и вредителей https://dez-spasatel.ru/dezinsekciya/mol/
+ 
+Подробнее о СЭС САО https://dez-spasatel.ru/actions/skidka-15-dlya-lgotnykh-kategoriy-grazhdan/
+ 
+Наши сотрудники проводят дезинфекцию помещений, предметов и поверхностей https://dez-spasatel.ru/calc/
+  Для этого они используют разрешенные Роспотребнадзором растворы и методы, которые эффективно уничтожают бактерии, вирусы и плесень https://dez-spasatel.ru/dezinfekciya/pomeshcheniya/
+ 
+Что такое горячий или холодный туман? 
+Применяем современное профессиональное оборудование https://dez-spasatel.ru/dezinfekciya/virusy/
+  Используем безопасные химические средства https://dez-spasatel.ru/articles/klopy/pomogaet-li-pishchevaya-soda-v-borbe-s-klopami/
+  Заключаем договор, предоставляем акт об обработке https://dez-spasatel.ru/dezinfekciya/obrabotka-ot-gribka/
+  Гарантируем качество работ, конфиденциальность, эффективность https://dez-spasatel.ru/articles/tarakany/chernye-tarakany-v-kvartire-kak-izbavitsya/
+  Трудятся дезинсекторы с опытом более трех лет https://dez-spasatel.ru/dezinfekciya/obrabotka-ot-gribka/
+ 
+Использование безопасных для здоровья и окружающей среды препаратов https://dez-spasatel.ru/deratizatsiya-unichtozhenie-gryzunov/
+ 
+
+------=_NextPart_a57efc7351ca956b9ceabd785c10cb30--
+

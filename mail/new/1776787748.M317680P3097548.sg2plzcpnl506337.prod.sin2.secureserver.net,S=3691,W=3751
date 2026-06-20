@@ -1,0 +1,60 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id qHA1ESSh52nMQy8Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 21 Apr 2026 09:09:08 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 21 Apr 2026 09:09:08 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wFDeu-0000000Cznj-0iMT
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 21 Apr 2026 09:09:08 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wFDeu-0000000CznJ-0cpm@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wFDeu-0000000Cznj-0iMT@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 21 Apr 2026 09:09:08 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Um9uYWxkQXhvcmsnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Tue, 21 Apr 2026 16:09:08 +0000
+From: =?UTF-8?B?Um9uYWxkQXhvcms=?=<konstantinrovini@mail.ru>
+Reply-To: =?UTF-8?B?Um9uYWxkQXhvcms=?=<konstantinrovini@mail.ru>
+Return-Path: konstantinrovini@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_777c578c5d6b22e5b52bd09416ddb644"
+Message-Id: <E1wFDeu-0000000CznJ-0cpm@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_777c578c5d6b22e5b52bd09416ddb644
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Почему с Фурнимакс? Выбирая купить фурнитуру для мебели оптом в нашем магазине, вы получаете: 
+Наличие товара на складе Доставка товара как по Москве и Московской области, так и по всей России Гибкая система скидок Наличная и безналичная оплата Удобный режим работы: с 10 до 20 без выходных https://kupefurnitur.ru/price
+ 
+Мебельные опоры; Выдвижные вешалки; Толкатели фасадов; Кронштейны и газ-лифты для полок; Подъемные механизмы https://kupefurnitur.ru/onas
+ 
+8 https://kupefurnitur.ru/price
+ 17 Каждая текущая редакция настоящих Условий действует с даты ее утверждения Продавцом до даты утверждения Продавцом новой редакции условий https://kupefurnitur.ru/contact
+  Использование ЭПС всегда регулируется последней редакцией Условий, даже если ЭПС был приобретен при ранее действовавших редакциях условий https://kupefurnitur.ru/price
+ 
+Мебельная фурнитура https://kupefurnitur.ru/contact
+ 
+Мебельная фурнитура оптом в Москве https://kupefurnitur.ru/catalog
+ 
+
+------=_NextPart_777c578c5d6b22e5b52bd09416ddb644--
+

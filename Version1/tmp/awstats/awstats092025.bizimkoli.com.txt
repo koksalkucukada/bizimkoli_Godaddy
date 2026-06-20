@@ -1,0 +1,1277 @@
+AWSTATS DATA FILE 7.9 (build 20230108)
+# If you remove this file, all statistics for date 202509 will be lost/reset.
+# Last config file used to build this data file was /home/l4u55nh5f85p/tmp/awstats/awstats.bizimkoli.com.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2048                
+POS_TIME 2730                
+POS_VISITOR 10045               
+POS_DAY 12190               
+POS_DOMAIN 3511                
+POS_LOGIN 4019                
+POS_ROBOT 4174                
+POS_WORMS 5167                
+POS_EMAILSENDER 5298                
+POS_EMAILRECEIVER 5441                
+POS_SESSION 12632               
+POS_FILESIZE 43719               
+POS_SIDER 12799               
+POS_FILETYPES 5576                
+POS_DOWNLOADS 5885                
+POS_OS 5969                
+POS_BROWSER 6231                
+POS_SCREENSIZE 7512                
+POS_UNKNOWNREFERER 7586                
+POS_UNKNOWNREFERERBROWSER 7867                
+POS_ORIGIN 8143                
+POS_SEREFERRALS 8279                
+POS_PAGEREFS 8444                
+POS_SEARCHWORDS 8592                
+POS_KEYWORDS 8744                
+POS_MISC 2394                
+POS_ERRORS 8803                
+POS_CLUSTER 3875                
+POS_SIDER_404 8926                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20251001000238 174 40310 15843668480367
+FirstTime 20250901003230
+LastTime 20250929034631
+LastUpdate 20251001055145 174 0 173 0 0
+TotalVisits 46                  
+TotalUnique 44                  
+MonthHostsKnown 0                   
+MonthHostsUnknown 59                  
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+FlashSupport 0 0 0
+AddToFavourites 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+QuickTimeSupport 0 0 0
+PDFSupport 0 0 0
+DirectorSupport 0 0 0
+JavaEnabled 0 0 0
+JavascriptDisabled 0 0 0
+RealPlayerSupport 0 0 0
+TotalMisc 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 2 4 51364 207 253 43760
+1 1 1 11949 211 256 94725
+2 2 2 23909 256 306 43911
+3 2 3 10300 291 340 87374
+4 2 2 23799 201 242 212403
+5 0 0 0 318 379 87040
+6 0 0 0 252 312 129717
+7 800 821 10470433 448 501 47555
+8 3 3 25221 271 326 43834
+9 4 5 23067 1524 1578 484619
+10 8 8 75843 1073 1141 275101
+11 1 1 1553 268 318 127413
+12 0 1 7143 467 534 372076
+13 1 1 11915 338 381 1110
+14 1 2 14979 341 396 172594
+15 1 1 1553 352 413 129401
+16 1 3 23212 277 329 173983
+17 24 27 80476 660 722 424228
+18 1 1 1611 217 275 91313
+19 2 2 23876 372 426 131191
+20 2 6 114496 289 342 1227
+21 0 3 28862888 233 295 134985
+22 2 3 15462 327 373 170508
+23 1 2 25648 263 321 55987
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 22
+gb 461 461 5521172
+pt 341 341 4071623
+ru 8 29 946070
+us 6 19 29023644
+ro 5 5 7719
+fr 5 5 7721
+jp 5 6 66650
+cn 5 9 107852
+id 5 5 7720
+rs 3 3 4605
+in 3 3 4039
+es 3 3 4605
+ao 2 2 23947
+se 2 2 13585
+eg 2 2 24009
+ca 1 1 11946
+hu 1 1 1535
+ec 1 1 1535
+de 1 1 11987
+by 1 1 11928
+tr 0 1 4149
+br 0 1 22656
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 24
+DotBot/ 626 2440981 20250930234941 569
+MJ12bot/ 212 5916 20250929055635 212
+AhrefsBot/ 76 2128 20250930172159 76
+bot[\s_+:,\.\;\/\\-] 57 1532 20250930152045 57
+SemrushBot/ 32 768 20250930145537 32
+YandexBot/ 27 648 20250928125030 27
+Googlebot/ 27 756 20250930220837 27
+Go\-http\-client/ 19 991339 20250923124211 0
+unknown 18 424 20250930040328 18
+bingbot/ 18 504 20250930031107 18
+PetalBot 14 336 20250928231517 14
+SeznamBot/ 9 216 20250928235405 9
+zoominfobot 7 168 20250920135846 7
+Sogou[\x20]web[\x20]spider/ 4 96 20250928020336 4
+facebookexternalhit/ 3 8322 20250924015757 1
+Applebot/ 3 72 20250909082401 3
+seek 2 48 20250919171637 2
+Barkrowler 2 48 20250919035638 2
+no_user_agent 2 0 20250922023204 0
+YandexImages/ 1 2457 20250918195433 0
+360Spider 1 24 20250920040752 1
+Velen 1 24 20250910103018 1
+crawl 1 24 20250917210834 1
+robot 1 24 20250925030513 1
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 14
+png 5 35715 0 0
+ini 1 11993 0 0
+php 614 7249211 0 0
+svn 1 12019 0 0
+phtml 2 23920 0 0
+html 233 2505890 0 0
+js 4 90575 0 0
+Unknown 2 24000 0 0
+jpg 28 986404 0 0
+txt 3 28862888 0 0
+alfa 1 11917 0 0
+php7 6 71893 0 0
+bak 1 11981 0 0
+css 1 2291 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 1
+/system/logs/error.txt 3 0 28862888
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 14
+win10 485 481
+Unknown 4 1
+ios_iphone 13 13
+win7 103 102
+macosx10 20 20
+androidpie 1 1
+macosx15 71 69
+linux 103 103
+ios_ipad 1 1
+win8.1 20 20
+macosx12 15 15
+winxp 2 0
+linuxubuntu 63 35
+macosx9 1 0
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 57
+chrome41.0.2227.1 1 1
+chrome83.0.4103.61 14 14
+chrome103.0.5042.0 1 1
+chrome39.0.2171.95 18 18
+chrome49.0.2631.74 1 1
+firefox67.0 12 12
+firefox73.0 34 34
+msie10.0 23 22
+firefox71.0 18 18
+chrome75.0.3770.100 14 14
+chrome114.0.0.0 2 0
+chrome51.0.2710.59 1 1
+firefox76.0 12 12
+Unknown 4 1
+chrome106.0.0.0 1 0
+chrome69.0.3497.100 20 20
+chrome90.0.4430.85 1 1
+chrome74.0.3729.157 16 16
+firefox74.0 14 14
+firefox75.0 14 14
+chrome70.0.3538.110 15 15
+chrome23.0.1271.95 2 0
+firefox79.0 111 111
+chrome79.0.3945.79 17 17
+netscape5.0 1 0
+firefox126.0 21 0
+chrome103.0.5060.114 1 1
+chrome130.0.0.0 1 1
+chrome74.0.3729.169 48 48
+chrome119.0.0.0 24 24
+firefox72.0 15 8
+firefox106.0 2 2
+chrome58.0.3029.110 45 45
+chrome79.0.3945.130 23 23
+chrome77.0.3865.90 12 12
+chrome84.0.4147.125 13 13
+firefox77.0 12 12
+chrome76.0.3809.89 1 1
+safari 1 1
+chrome81.0.4044.129 15 15
+chrome125.0.0.0 3 3
+chrome53.0.2801.12 1 1
+mozilla 14 14
+opera70.0.3728.95 64 64
+firefox66.0 17 17
+chrome80.0.3987.149 31 31
+chrome136.0.0.0 2 0
+chrome79.0.3945.88 23 23
+chrome83.0.4103.97 11 11
+chrome84.0.4147.105 67 67
+safari7.0.3 1 0
+chrome72.0.3626.121 24 24
+chrome131.0.0.0 2 2
+chrome70.0.3538.77 15 15
+safari13.0.3 13 13
+chrome76.0.3809.100 1 1
+chrome78.0.3904.108 12 12
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 2
+python-requests/2.31.0 20250921213603
+Hello_from_Palo_Alto_Networks,_find_out_more_about_our_scans_in_https://docs-cortex.paloaltonetworks.com/r/1/Cortex-Xpanse/Scanning-activity 20250901234741
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 2
+Hello_from_Palo_Alto_Networks,_find_out_more_about_our_scans_in_https://docs-cortex.paloaltonetworks.com/r/1/Cortex-Xpanse/Scanning-activity 20250901234741
+python-requests/2.31.0 20250921213603
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 831 872
+From1 4 4
+From2 21 21
+From3 0 0
+From4 5 5
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 1
+www_google_com 21 21
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 0
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 4
+302 9487 1073
+404 45 69659
+101 5 0
+301 36 8468
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 22
+/sftp-config.json 1 -
+/wp-includes/js/jquery/jquery.js 4 -
+/wp-includes/css/buttons.css 1 -
+/misc/drupal.js 2 -
+/media/system/js/core.js 4 -
+/view/javascript/DD_belatedPNG_0.0.8a-min.js 1 -
+/.well-known/pki-validation/1.php 2 -
+/view/javascript/jquery/nivo-slider/jquery.nivo.slider.pack.js 1 -
+/assets/script.js.php 3 -
+/.well-known/pki-validation/admin.php 3 -
+/core/misc/drupal.js 2 -
+/view/javascript/jquery/jquery-1.7.1.min.js 1 -
+/.well-known/pki-validation/class_api.php 2 -
+/.well-known/pki-validation/index.php 3 -
+/.well-known/pki-validation/moon.php 3 -
+/.vscode/sftp.json 1 -
+/ga.js 1 -
+/.well-known/pki-validation/mariju.php 3 -
+/view/javascript/common.js 1 -
+/.well-known/pki-validation/2index.php 2 -
+/.well-known/pki-validation/install.php 2 -
+/statics/img/login_bg.jpg 2 http://bizimkoli.com
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 59
+217.138.196.204 460 460 5509256 20250901071137
+81.92.206.46 340 340 4070088 20250901071404
+182.2.199.25 5 5 7720 20250920172254
+79.117.124.122 5 5 7719 20250920171826
+88.173.55.238 4 4 6186 20250920171156
+188.2.63.145 3 3 4605 20250920172012
+88.12.128.164 3 3 4605 20250920172334
+45.133.4.36 2 2 4039 20250917090159
+185.149.195.105 2 2 4039 20250915101802
+74.81.58.113 2 2 3215 20250929030900
+94.191.43.82 2 2 23869 20250901164208
+46.139.193.205 1 1 1535 20250920171916
+36.41.75.167 1 1 11935 20250901194426
+34.19.113.190 1 1 1277 20250927080503
+188.126.94.197 1 1 12032 20250901003230
+45.133.4.41 1 1 0 20250917090104
+109.107.191.187 1 1 11933 20250901084847
+93.90.208.21 1 1 1553 20250908155222
+101.32.49.171 1 1 11934 20250901204714
+182.44.10.67 1 1 11915 20250901134528
+88.160.156.236 1 1 1535 20250920171547
+34.55.161.41 1 1 1277 20250902145751
+2.83.151.65 1 1 1535 20250920172533
+186.3.85.74 1 1 1535 20250920172239
+182.44.9.147 1 1 11925 20250901043042
+219.188.211.147 0 1 7143 
+101.43.83.84 0 3 41106 
+8.28.35.12 0 1 13702 
+189.30.70.23 0 1 22656 
+205.169.39.20 0 1 7143 
+43.153.54.14 1 1 11875 20250901025318
+52.41.184.147 0 1 33140 
+154.214.1.94 1 1 11993 20250901101515
+92.204.175.89 1 1 11987 20250901202124
+88.204.86.47 1 1 12034 20250901025918
+188.143.244.135 0 21 891089 
+209.50.55.164 0 1 13702 
+192.121.16.196 1 1 1553 20250929034631
+185.109.21.157 1 1 1553 20250924114115
+37.45.54.134 1 1 11928 20250902000418
+43.157.95.239 1 1 11932 20250901102411
+182.42.104.32 1 1 11894 20250901224403
+156.248.86.158 1 1 12019 20250901103719
+132.232.144.200 1 1 11916 20250901104439
+110.40.179.170 0 1 7143 
+104.199.253.91 1 1 1277 20250919220908
+43.159.141.150 1 1 11874 20250901040610
+8.28.34.17 0 1 7143 
+154.213.164.191 1 1 11954 20250901101422
+34.142.141.145 0 1 2291 
+156.253.168.59 1 1 11990 20250901102712
+70.36.120.125 0 3 28862888 
+43.153.122.30 1 1 11941 20250901193255
+68.183.82.29 1 1 12011 20250901085311
+31.223.86.122 0 1 4149 
+52.191.41.19 0 1 7143 
+52.43.23.62 0 3 57435 
+198.235.24.116 1 1 11946 20250901234741
+43.130.60.195 1 1 11885 20250901090556
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 18
+20250901 823 824 9867840 25
+20250902 2 3 20348 2
+20250903 0 1 13702 0
+20250906 0 1 13702 0
+20250908 1 2 8696 1
+20250910 0 1 13702 0
+20250911 0 1 22656 0
+20250912 0 2 14286 0
+20250915 2 2 4039 1
+20250917 3 3 4039 2
+20250919 1 2 5426 1
+20250920 24 26 52968 9
+20250921 0 3 28862888 0
+20250922 0 5 97718 0
+20250924 1 22 892642 1
+20250926 1 1 1611 1
+20250927 1 1 1277 1
+20250929 2 2 3157 2
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 3
+0s-30s 39
+2mn-5mn 2
+30s-2mn 5
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 806
+http://bizimkoli.com/admin/ 24 36975 9 9
+/ 18 214804 18 18
+/admin/index.php 8 27923 5 7
+/config.php 4 11904 3 1
+/admin/ 3 3831 3 3
+/index.php 3 35895 3 3
+/wp-admin/css/ 2 23908 1 1
+/update/403.php 1 11907 0 0
+/wp-includes/wp-includes/ 1 11958 0 0
+/wp-admin/maint/file.php 1 11926 0 0
+/wp-includes/js/tinymce/skins/lightgray/img/about.php 1 12023 0 0
+/wp-mail.php 1 11920 0 0
+/wp-admin/css/colors/midnight/admin.php 1 11926 0 0
+/wp-admin/css/colors/modern/ 1 11939 0 0
+/wp-includes/block-patterns/autoload_classmap.php 1 12071 0 0
+/wp-includes/js/jcrop/ 1 11932 0 0
+/.well-known/wp-conflg.php 1 11950 0 0
+/wp-content/upgrade/ 1 12018 0 0
+/wp-includes/SimplePie/Canonical.php 1 11964 0 0
+/randkeyword.PhP7 1 12006 0 0
+/wp-includes/images/smilies/index.php 1 11995 0 0
+/wp-content/themes/kadence/functions.php 1 12084 0 0
+/wp-includes/Text/Diff/Renderer/about.php 1 12098 0 0
+/webadmin.php 1 11897 0 0
+/wp-content/plugins/pwnd/admin-footer.php 1 12035 0 0
+/wp-includes/assets/index.php 1 11982 0 0
+/wp-includes/xl2023.php 1 11953 0 0
+/wp-admin/images/ 1 11934 0 0
+/item.php 1 11922 0 0
+/.alf.php 1 11926 0 0
+/vendor/phpunit/phpunit/src/Util/PHP/ 1 12017 0 0
+/wordpress/wp-includes/ 1 12001 0 0
+/wp-content/plugins/phpadmin/as.php 1 12014 0 0
+/wp-content/themes/seotheme/mar.php 1 12024 0 0
+/wp-signup.php 1 11947 0 0
+/wp-content/radio.php 1 11992 0 0
+/wp-content/wp.php 1 11943 0 0
+/f35.php 1 11916 0 0
+/admin/upload/css.php 1 11934 0 0
+/new.php 1 11830 0 0
+/testsend.php 1 11911 0 0
+/wp-includes/certificates/autoload_classmap.php 1 11974 0 0
+/wp-admin/mah.php 1 11977 0 0
+/options-reading.php 1 11953 0 0
+/wp-content/themes/twentytwentyfour/bypass.php 1 12000 0 0
+/wp-admin/js/widgets/about.php 1 12055 0 0
+/wp-content/index.php 1 12037 0 0
+/wp-includes/defaults.php 1 11961 0 0
+/classwithtostring.php 1 11985 0 0
+/wp-content/admin.php 1 11977 0 0
+/wp-conflg.php 1 11987 0 0
+/images/DJP9.php 1 11956 0 0
+/assets/script.js.php 1 12072 0 0
+/wp-includes/js/codemirror/ 1 11971 0 0
+/wp-content/uploads/autoload_classmap.php 1 11979 0 0
+/wp-includes/atomlib.php 1 11941 0 0
+/images/images/about.php 1 12012 0 0
+/wp-content/upgrade/item.php 1 11996 0 0
+/wp-content/themes/sketch/ 1 11939 0 0
+/up/.well-known/ 1 11948 0 0
+/hehehehe.php 1 12046 0 0
+/404.php 1 12072 0 0
+/images/ 1 11964 0 0
+/themes.php 1 11899 0 0
+/wp-includes/pomo/index.php 1 12045 0 0
+/wp-includes/PHPMailer/purna.php 1 11959 0 0
+/uploads/ 1 11954 0 0
+/cgi-bin/autoload_classmap.php 1 12020 0 0
+/edit.php 1 11927 0 0
+/wp-content/uploads/2017-------/09/wp-console.php 1 11996 0 0
+/wp-content/uploads/ao_ccss/ 1 11941 0 0
+/admin/controller/extension/extension/ 1 12040 0 0
+/wp-admin/ 1 11955 0 0
+/.well-known/acme-challenge/wp-load.php 1 11952 0 0
+/site/wp-includes/ 1 11965 0 0
+/wp-content/languages/index.php 1 12044 0 0
+/wp-includes/ID3/wp-includes/IXR/ 1 12004 0 0
+/wp-trackback.php 1 11940 0 0
+/inc.php 1 12030 0 0
+/k.php 1 11914 0 0
+/hehe.php 1 11953 0 0
+/wp-content/themes/chosen.php 1 11972 0 0
+/edit-tags.php 1 11967 0 0
+/wp-content/maintenance/ 1 12026 0 0
+/wp-content/languages/autoload_classmap.php 1 12005 0 0
+/wp-includes/BDKR28_nfbxj7ov.php 1 12053 0 0
+/wp-admin/css/colors/ocean/wp-login.php 1 12005 0 0
+/wp-good.php 1 11991 0 0
+/wp-includes/id3/ 1 11832 0 0
+/wp-admin/js/widget/ 1 11959 0 0
+/goods.php 1 12034 0 0
+/wp-includes/l10n/ 1 12015 0 0
+/wp-content/uploads/2014/07/olx.php 1 12007 0 0
+/wp-content/plugins/ioxi/ioxi/dropdown.php 1 11989 0 0
+/.well-known/acme-challenge/about.php 1 12015 0 0
+/wp-content/style.php 1 11966 0 0
+/wp-content/themes/twentytwentytwo/index.php 1 11921 0 0
+/web.php 1 11869 0 0
+/wp-includes/js/index.php 1 12023 0 0
+/core.php 1 11972 0 0
+/wp-includes/css/dist/ 1 11966 0 0
+/wp-admin/chosen.php 1 11979 0 0
+/autoload_classmap/bypass.php 1 12080 0 0
+/wp-content/plugins/limit/ 1 11869 0 0
+/wp-admin/includes/class-core-upgrader-first.php 1 11949 0 0
+/wp-includes/Text/Diff/Engine/index.php 1 12031 0 0
+/byp.php 1 11854 0 0
+/wp-includes/widgets/class-wp-widget-search-function.php 1 11962 0 0
+/ff2.php 1 11931 0 0
+/.tmb/ 1 11932 0 0
+/templates/atomic/ 1 12031 0 0
+/wp-admin/css/glex.php 1 11934 0 0
+/jp.php 1 11950 0 0
+/wp-content/plugins/envato-css.php 1 11941 0 0
+/wp-includes/Text/Diff/Renderer/ 1 12016 0 0
+/wp-content/plugins/fix/ 1 11978 0 0
+/images/class-config.php 1 11950 0 0
+/wp-includes/style-engine/worksec.php 1 11949 0 0
+/max.php 1 11919 0 0
+/wp-includes/assets/about.php 1 12041 0 0
+/wp-content/uploads/2024/ 1 11898 0 0
+/.well-known/acme-challenge/admin.php 1 11982 0 0
+/wp-admin/css/colors/midnight/ 1 11986 0 0
+/wp-admin/css/colors/sunrise/admin.php 1 12034 0 0
+/wp-content/plugins/wp-conflg.php 1 11901 0 0
+/wp-includes/SimplePie/ 1 11885 0 0
+/ab.php 1 11930 0 0
+/wordpress/wp-content/uploads/ 1 12030 0 0
+/wp-includes/customize/index.php 1 12030 0 0
+/wp-content/themes/digital-download/ 1 11966 0 0
+/wp-includes/IXR/index.php 1 11917 0 0
+/fm.php 1 11950 0 0
+/doc.php 1 11961 0 0
+/wsa.php 1 12026 0 1
+/buy.php 1 11972 0 0
+/wp-includes/function.php 1 11976 0 0
+/wp-admin/user/ 1 11952 0 0
+/.well-known/login.php 1 11992 0 0
+/wp-content/plugins/hello.php 1 12051 0 0
+/admin/upload/ 1 11956 0 0
+/modules/file.php 1 11957 0 0
+/update-core.php 1 11980 0 0
+/wp.php 1 11984 0 0
+/wp-includes/Requests/index.php 1 11951 0 0
+/.wp/wso.php 1 11891 0 0
+/customize.php 1 11977 0 0
+/blog/wp-content/about.php 1 11968 0 0
+/wp-content/themes/twentytwentyfour/about.php 1 11980 0 0
+/plugin.php 1 11873 0 0
+/wp-admin/css/autoload_classmap.php 1 12058 0 0
+/wp-includes/IXR/ 1 12025 0 0
+/wp-content/plugins/Uwogh-Segs/ 1 12016 0 0
+/wp-includes/rest-api/autoload_classmap.php 1 12026 0 0
+/ALFA_DATA/alfacgiapi/ 1 11913 0 0
+/.well-known/install.php 1 11970 0 0
+/class.api.php 1 11942 0 0
+/.well-known/pki-validation/admin.php 1 12014 0 0
+/templates/beez3/index.php 1 12019 0 0
+/wp-content/themes/pridmag/waf_defender.php 1 12002 0 0
+/simple.php 1 11970 0 0
+/wp-admin/css/colors/ocean/ 1 11938 0 0
+/assets/sandi-amir.php 1 12053 0 0
+/admin/uploads/bn_1_1754420677.phtml 1 11908 0 0
+/wp-includes/click.php 1 11931 0 0
+/options-writing.php 1 11929 0 0
+/wp-includes/fonts/ 1 12032 0 0
+/default.php 1 11955 0 0
+/wp-includes/certificates/admin.php 1 11960 0 0
+/style.php 1 11969 0 0
+/wp-admin/index.php 1 11955 0 0
+/wp-content/uploads/file.php 1 12020 0 0
+/zwso.php 1 11883 0 0
+/wp-includes/js/crop/uword.php 1 11999 0 0
+/wp-content/uploads/2021/ 1 12003 0 0
+/wp-includes/sodium_compat/src/index.php 1 12030 0 0
+/litespeed.php 1 11912 0 0
+/wp-admin/css/colors/light/ 1 12033 0 0
+/wp-content/languages/wp-conflg.php 1 11986 0 0
+/wp-admin/css/colors/ocean/index.php 1 12018 0 0
+/wp-includes/images/media/ 1 11951 0 0
+/webdb.php 1 11992 0 0
+/wp-includes/blocks/ 1 11941 0 0
+/wp-blog.php 1 11931 0 0
+/wp-content/uploads/content.php 1 11979 0 0
+/wp-admin/maint/themes.php 1 12014 0 0
+/images/admin.php 1 12001 0 0
+/images/index.php 1 11861 0 0
+/wp-content/plugins/erinyani/asasx.php.bak 1 11981 0 0
+/moon.php 1 11931 0 0
+/teamx.php 1 11992 0 0
+/wp-content/plugins/elementor/ 1 11958 0 0
+/wp-includes/js/tinymce/langs/about.php 1 11979 0 0
+/wp-admin/includes/about.php 1 11884 0 0
+/wp-content/themes/twentytwentythree/patterns/index.php 1 12026 0 0
+/wp-content/plugins/ccx/index.php 1 11997 0 0
+/wp-admin/css/colors/tfileman.php 1 12068 0 0
+/templates/beez3/ 1 11928 0 0
+/wp-content/themes/twentytwentyfour/system_cache.php 1 11986 0 0
+/wp-content/plugins/pwnd/11.php 1 11895 0 0
+/wp-content/uploads/2023/ 1 11945 0 0
+/wp-admin/css/wp-css.php 1 11990 0 0
+/wp-content/plugins/pwnd/pwnd.php 1 12007 0 0
+/manager.php 1 12009 1 0
+/autoload_classmap/function.php 1 12002 0 0
+/wp-includes/rest-api/index.php 1 11968 0 0
+/bless.php 1 11984 0 0
+/wp-includes/assets/script-loader-react-refresh-runtime.min-soap.php 1 11952 0 0
+/wp-content/plugins/index.php 1 11982 0 0
+/wp-admin/images/index.php 1 11973 0 0
+/wp-includes/images/smilies/about.php 1 12046 0 0
+/wp-admin/about.php 1 12015 0 0
+/includes/ 1 11898 0 0
+/wp-content/plugins/wp-freeform/ 1 12046 0 0
+/components/ 1 11965 0 0
+/ALFA_DATA/ 1 11891 0 0
+/wp-login.php 1 11955 0 0
+/wp-atom.php 1 11939 0 0
+/wp-includes/ID3/rus.php 1 11992 0 0
+/mar.php 1 11922 0 0
+/images/wp-aespa.php 1 11986 0 0
+/wp-includes/SimplePie/index.php 1 11944 0 0
+/wp-admin/css/colors/blue/xboom.php 1 11926 0 0
+/wp-includes/style-engine/autoload_classmap.php 1 11934 0 0
+/wp-content/plugins/pwnd-1/admin.php 1 11965 0 0
+/wp-admin/maint/cong.php 1 12006 0 0
+/wp-admin/css/colors/coffee/cloud.php 1 11963 0 0
+/wp-includes/random_compat/chosen.php 1 12075 0 0
+/wp-includes/wp_class_datlib.php 1 11880 0 0
+/themes/zMousse/otuz1.php 1 12008 0 0
+/wp-admin/theme-editor.php 1 11960 0 0
+/wp-includes/sitemaps/providers/index.php 1 11926 0 0
+/wp-content/uploads/2022/ 1 11965 0 0
+/wp-admin/js/instaall.php 1 11973 0 0
+/components/com_newsfeeds/models/indexx.php 1 12027 0 0
+/wp-content/plugins/revslider/includes/external/page/ 1 11949 0 0
+/libraries/phpmailer/updates.php 1 12069 0 0
+/file2.php 1 11999 0 0
+/wp-includes/js/jquery/jquery.php 1 11956 0 0
+/wp-content/themes/tflow/up.php 1 12000 0 0
+/wp-content/plugins/autoload_classmap.php 1 12023 0 0
+/wp-content/languages/404.php 1 11955 0 0
+/nation.php 1 11873 0 0
+/wp-includes/sitemaps/autoload_classmap.php 1 12081 0 0
+/1.php 1 11970 0 0
+/.well-known/acme-challenge/atomlib.php 1 12022 0 0
+/wp-links-opml.php 1 11971 0 0
+/memberfuns.php 1 11957 0 0
+/mt/ 1 11900 0 0
+/assets/11.php 1 11969 0 0
+/wp-admin/admin.php 1 11990 0 0
+/wp-admin/js/widgets/cloud.php 1 12060 0 0
+/wp-admin/network/ 1 11895 0 0
+/wp-includes/js/jquery/suggest.php 1 12004 0 0
+/autoload_classmap/wso.php 1 11946 0 0
+/css/js1.php 1 12028 0 0
+/wp-includes/IXR/security.php 1 11883 0 0
+/mah.php 1 11986 0 0
+/vendor/phpunit/phpunit/src/Util/PHP/ask.php 1 11998 0 0
+/wp-includes/certificates/index.php 1 11926 0 0
+/wp-includes/ID3 1 11951 0 0
+/theme.php 1 11874 0 0
+/wp-content/plugins/linkpreview/ 1 12027 0 0
+/bk/index.php 1 11919 0 0
+/wp-includes/class.api.php 1 11932 0 0
+/admin/controller/extension/extension/cloud.php 1 12039 0 0
+/wp-includes/rest-api/ 1 11959 0 0
+/.well-known/acme-challenge/iR7SzrsOUEP.php 1 11955 0 0
+/dir.php 1 11947 0 0
+/wp-content/plugins/home/ 1 11979 0 0
+/index1.php 1 11984 0 0
+/wp-admin/function.php 1 12023 0 0
+/wp-content/plugins/wp-diambar/includes/ 1 11960 0 0
+/wsad.php 1 11948 0 0
+/contacts.php 1 12057 0 0
+/wp-content/themes/alera/ 1 12049 0 0
+/wp-includes/js/jquery/bypass.php 1 11957 0 0
+/wp-content/cache/index.php 1 12045 0 0
+/wp-includes/PHPMailer/about.php 1 12040 0 0
+/wp-includes/wp-class.php 1 12036 0 0
+/wp-includes/certificates/ 1 11938 0 0
+/filefuns.php 1 11885 0 0
+/wp-admin/js/wp-conflg.php 1 11916 0 0
+/wp-content/plugins/wp-file-manager/admin/ 1 11882 0 0
+/xl2023.php 1 11999 0 0
+/.well-known/acme-challenge/index.php 1 12005 0 0
+/mariju.php 1 11869 0 0
+/css/ 1 11946 0 0
+/wp-content/themes/twentytwentyfour/wonder.php 1 11970 0 0
+/wp-content/plugins/dummyyummy/wp-signup.php 1 11927 0 0
+/wp-content/plugins/seooyanz/ 1 11937 0 0
+/radio.php 1 11964 0 0
+/function/function.php 1 12047 0 0
+/setup.php 1 11943 0 0
+/wp-includes/ID3/module.audio-video.riff-set.php 1 11964 0 0
+/update/f35.php 1 11941 0 0
+/wp-includes/bk/index.php 1 11963 0 0
+/wp-includes/js/plupload/ 1 12024 0 0
+/wp-admin/maint/index.php 1 11943 0 0
+/wp-includes/rest-api/endpoints/index.php 1 11994 0 0
+/wp-includes/fonts/about.php 1 11996 0 0
+/wp-includes/customize/ 1 11883 0 0
+/wp-content/themes/seotheme/ 1 11920 0 0
+/.well-known/classwithtostring.php 1 12029 0 0
+/wp-admin/defaults.php 1 11938 0 0
+/wp-includes/images/media/wp-login.php 1 11946 0 0
+/.well-known/acme-challenge/install.php 1 11942 0 0
+/wp-admin/plugin.php 1 12001 0 0
+/wp-admin/css/wp-conflg.php 1 11974 0 0
+/wp-admin/js/dist/ 1 12038 0 0
+/wp-includes/class-wp-dependency-float.php 1 12098 0 0
+/wp-includes/block-bindings/ 1 12055 0 0
+/wp-admin/js/ 1 12041 0 0
+/wp-content/uploads/typehub/custom/ 1 12001 0 0
+/wp-admin/user/network.php 1 11993 0 0
+/NewFile.php 1 11901 0 0
+/wp-admin/js/widgets/ 1 11991 0 0
+/firewall.php7 1 12023 0 0
+/tinyfilemanager.php 1 11938 0 0
+/wp-content/plugins/ubh/as.php 1 12019 0 0
+/wp-includes/Text/ 1 11905 0 0
+/wp-content/plugins/cache-wordpress/ 1 12015 0 0
+/wp-content/plugins/ubh/up.php 1 11889 0 0
+/wp-content/product.php 1 12089 0 0
+/fog/management/index.php 1 12023 0 0
+/wp-includes/plugins.php 1 11989 0 0
+/upload/image/ 1 11937 0 0
+/file5.php 1 11983 0 0
+/wp-includes/ID3/wp-conflg.php 1 11947 0 0
+/wp-includes/assets/autoload_classmap.php 1 11902 0 0
+/wp-includes/Text/Diff/Engine/about.php 1 11966 0 0
+/wp-admin/css/colors/ectoplasm/ 1 11912 0 0
+/uploads/94056-upload.phtml 1 12012 0 0
+/content.php 1 11914 0 0
+/wp-content/wso.php 1 11990 0 0
+/wp-content/plugin.php 1 11977 0 0
+/wp-content/uploads/2023/11/ 1 11930 0 0
+/wp-themes.php 1 11935 0 0
+/wp-content/uploads/wpr-addons/forms/ 1 11924 0 0
+/wp-admin/network/admin.php 1 12028 0 0
+/functions.php 1 11921 0 0
+/wp-includes/widgets/ 1 12009 0 0
+/wp-admin/wso.php 1 12042 0 0
+/wp-includes/ 1 11949 0 0
+/init.php 1 12002 0 0
+/wp-includes/js/ 1 11959 0 0
+/wp-includes/css/index.php 1 11928 0 0
+/wp-includes/js/dist/default.php 1 12016 0 0
+/ext.php 1 12001 0 0
+/wp-content/plugins/seoplugins/ 1 11985 0 0
+/cache-wordpress/ 1 11917 0 0
+/wp-content/plugins/core/ 1 11928 0 0
+/wp-includes/widgets/dyqvcfqv.php 1 11901 0 0
+/wp-includes/css/chosen.php 1 11839 0 0
+/wp-content/plugins/apikey/ 1 12026 0 0
+/wp-admin/css/colors/midnight/wp-login.php 1 12033 0 0
+/wp-includes/images/crystal/ 1 11953 0 0
+/assets/bypass.php 1 12048 0 0
+/wp-admin/css/colors/blue/admin.php 1 11931 0 0
+/flower.php 1 11939 0 0
+/wp-content/uploads/wp-conflg.php 1 12041 0 0
+/modules/mod_simplefileuploadv1.3/elements/ 1 11925 0 0
+/wp-content/blue.php 1 11880 0 0
+/wp-includes/SimplePie/about.php 1 11999 1 0
+/wp-includes/images/media/dog.php 1 12098 0 0
+/admin/uploads/images/ 1 12002 0 0
+/wp-includes/interactivity-api/ 1 11958 0 0
+/wordpress/wp-admin/includes 1 12049 0 0
+/index2.php 1 11920 0 0
+/wp-fmfile.php 1 11977 0 0
+/chosen.php 1 11987 0 0
+/wordpress/wp-includes/IXR/allez.php 1 12030 0 0
+/wp-admin/images/about.php 1 11973 0 0
+/wp-includes/PHPMailer/ 1 12029 0 0
+/wp-content/uploads/index.php 1 11977 0 0
+/wp-includes/sodium_compat/index.php 1 11956 0 0
+/wp-content/languages/fucku.php 1 12018 0 0
+/up.php 1 12041 0 0
+/wp-admin/css/colors/blue/gold.php 1 12075 0 0
+/wp-includes/assets/husky301.php 1 11983 0 0
+/wp-content/plugins/seoo/ 1 12035 0 0
+/sim.php 1 11910 0 0
+/wp-content/plugins/view-more/ioxi.php 1 11993 0 0
+/wp-admin/js/widgets/index.php 1 11999 0 0
+/wp-content/uploads/about.php 1 11987 0 0
+/lv.php 1 11925 0 0
+/admin/uploads/ 1 11892 0 0
+/fai.php 1 12017 0 0
+/about/ 1 12053 0 0
+/.well-known/pki-validation/index.php 1 12070 0 0
+/.well-known/acme-challenge/11.php 1 11991 0 0
+/wp-admin/js/wp-login.php 1 11983 0 0
+/wp-content/uploads/simple-file-list/ 1 11943 0 0
+/wp-content/plugins/db/ 1 11952 0 0
+/cc.php 1 11919 0 0
+/go.php 1 11934 0 0
+/wso.php 1 11982 0 0
+/.bod/.ll/ss.php 1 11984 0 0
+/administrator/ 1 11950 0 0
+/wp-admin/css/about.php7 1 11935 0 0
+/wp-comments-pos.php 1 11919 0 0
+/0byte.php 1 11938 0 0
+/wp-setup.php 1 11941 0 0
+/wp-content/themes/twentytwentytwo/waf_defender.php 1 12020 0 0
+/wp-includes/pomo/admin.php 1 11959 0 0
+/function.php 1 12006 0 0
+/wp-content/plugins/erin/ 1 12035 0 0
+/infos.php 1 11989 0 0
+/wp-content/plugins/revslider/includes/external/page/index.php 1 11987 0 0
+/wp-includes/Text/about.php 1 12025 0 0
+/admin/editor/ 1 11961 0 0
+/gifclass.php 1 11925 0 0
+/wp-content/plugins/seoplugins/index.php 1 11995 0 0
+/wp-admin/css/colors/index.php 1 11960 0 0
+/wp-includes/js/tinymce/skins/lightgray/img/wp-login.php 1 12072 0 0
+/wp-content/plugins/seoo/about.php 1 11992 0 0
+/natural.php 1 11928 0 0
+/wp-admin/js/autoload_classmap.php 1 12011 0 0
+/wp-includes/admin.php 1 11916 0 0
+/wp-content/plugins/seoplugins/db.php 1 12090 0 0
+/wp-includes/PHPMailer/admin.php 1 12005 0 0
+/images/waf_defender.php 1 12080 0 0
+/wp-content/edit-wolf.php 1 11905 0 0
+/wp-admin/network/index.php 1 11882 0 0
+/wp-includes/SimplePie/Exception-wp.php 1 12011 0 0
+/lock.php 1 12042 0 0
+/wp-admin/css/colors/blue/atomlib.php 1 11979 0 0
+/mah/function.php 1 11962 0 0
+/autoload_classmap.php 1 11986 0 0
+/.git%7C/.svn 1 12019 1 1
+/wp-admin/css/colors/ocean/about.php 1 11966 0 0
+/wp-includes/css/about.php 1 12038 0 0
+/wp-admin/css/colors/blue/rk2.php 1 12085 0 0
+/wp-content/plugins/aryabot/ 1 12048 0 0
+/assets/ 1 12007 0 0
+/wp-files.php 1 11965 0 0
+/.well-known/pki-validation/1.php 1 12085 0 0
+/wp-includes/fonts/themes.php 1 11925 0 0
+/system.php 1 11923 0 0
+/wp-admin/css/index.php 1 11969 0 0
+/wp-includes/IXR/goto.php 1 11968 0 0
+/wp-content/themes/sky-pro/ 1 11996 0 0
+/worm.PhP 1 11877 0 0
+/images/class.php 1 11963 0 0
+/.well-known/index.php 1 12043 0 0
+/blog/wp-includes/ 1 11935 0 0
+/wp_wlx.php 1 11903 0 0
+/wp-content/uploads/wpr-addons/forms/e.php 1 12044 0 0
+/wp-includes/theme-compat/ 1 11949 0 0
+/wp-content/plugins/wp-theme-editor/ 1 12005 0 0
+/wp-includes/images/media/index.php 1 12004 0 0
+/wp-content/themes/pridmag/db.php 1 11931 0 0
+/wp-admin/css/colors/blue/abc.php 1 11990 0 0
+/wp-admin/images/admin.php 1 11928 0 0
+/dropdown.php 1 11971 0 0
+/about.php 1 11969 0 0
+/wp-includes/js/dist/ 1 11960 0 0
+/js/ 1 12010 0 0
+/wp-content/themes/wp-pridmag/ 1 12014 0 0
+/wp-content/themes/pridmag/ 1 12016 0 0
+/wp-includes/blocks/about.php 1 11946 0 0
+/wp-includes/images/wlw/ 1 11989 0 0
+/wp-admin/js/widgets/autoload_classmap.php 1 11942 0 0
+/wp-includes/IXR/fix.php7 1 12033 0 0
+/fonts/database.php 1 11990 0 0
+/admin/images/slider/ 1 12014 0 0
+/img/about.php 1 11934 0 0
+/wp-includes/js/codemirror/index.php 1 11996 0 0
+/sallu.php 1 12013 0 0
+/wp-includes/interactivity-api/interactivity-api-class.php 1 12005 0 0
+/wp-admin/css/colors/light/about.php 1 12048 0 0
+/wp-content/plugins/wp-theme-editor/include.php 1 11911 0 0
+/wp-content/themes/rishi/ 1 12020 0 0
+/robots.php 1 11942 0 0
+/wp-includes/class-feed-index.php 1 11983 0 0
+/wp-includes/PHPMailer/index.php 1 11929 0 0
+/filemanager.php 1 11968 0 0
+/wp-content/maw.php 1 12085 0 0
+/wp-includes/ID3/ 1 12019 0 0
+/wp-class.php 1 11932 0 0
+/.well-known/radio.php 1 12087 0 0
+/.well-known/pki-validation/class_api.php 1 12054 0 0
+/wp-admin/maint/wonder.php 1 11928 0 0
+/wp-user.php 1 11981 0 0
+/live/i.php 1 12022 0 0
+/wp-content/plugins/elementor/wp-wjvngrh.php 1 12034 0 0
+/fonts/fontawesome-webfont.php 1 12051 0 0
+/wp-content/plugins/prenota/ 1 12033 0 0
+/components/com_jea/views/form/tmpl/size.php 1 12018 0 0
+/.well-known/save.php 1 11941 0 0
+/special.php 1 11965 0 0
+/xx.php 1 11955 0 0
+/wp-includes/css/ 1 11899 0 0
+/wp-content/plugins/atomlib.php 1 11948 0 0
+/wp-content/themes/hello-element/footer.php 1 12018 0 0
+/patriotic/wp-includes/images/smilies/ 1 11918 0 0
+/js/wp-login.php 1 11935 0 0
+/system_log.php 1 11904 0 0
+/wp-content/plugins/core-stab/ 1 11969 0 0
+/.well-known/pki-validation/2index.php 1 12016 0 0
+/wp-includes/blocks/file/ 1 12015 0 0
+/wp-includes/style-engine/bypass.php 1 11944 0 0
+/wp-admin/css/colors/blue/file.php 1 12010 0 0
+/tinyfilemanager/tinyfilemanager.php 1 11987 0 0
+/wp-content/themes/classwithtostring.php 1 11983 0 0
+/wp-content/themes/astra/inc/ki1k.php 1 11968 0 0
+/aios/firewall-rules/settings.php 1 12046 0 0
+/Marvins.php 1 12025 0 0
+/wp-includes/feed-rsss.php 1 11967 0 0
+/class.php 1 11981 0 0
+/adminfuns.php7 1 11974 0 0
+/wp-includes/js/tinymce/plugins/fullscreen/about.php 1 11990 0 0
+/templates/beez/index.php 1 12063 0 0
+/wp-content/plugins/ubh/ 1 12044 0 0
+/wp-content/x/ 1 11982 0 0
+/wp-admin/css/colors/ectoplasm/about.php 1 11936 0 0
+/brutecp-3x-NETDRUG.php 1 11941 0 0
+/O-Simple.php 1 11976 0 0
+/wp-includes/assets/file.php 1 12041 0 0
+/ALFA_DATA/alfacgiapi/perl.alfa 1 11917 0 0
+/wp-includes/rest-api/about.php 1 11924 0 0
+/wp-includes/widgets/wp-login.php 1 11978 0 0
+/wp-admin/shell20211028.php 1 11982 0 0
+/wp-content/plugins/pwnd-1/pwnd.php 1 11950 0 0
+/wp-content/plugins/WordPressCore/ 1 11948 0 0
+/tiny.php 1 11936 0 0
+/wp-includes/index.php 1 11865 0 0
+/wp-admin/css/colors/sunrise/colors_95.php 1 11998 0 0
+/modules/ 1 11924 0 0
+/wp-content/plugins/cekidot/ 1 12008 0 0
+/aa.php 1 11985 0 0
+/wp-admin/css/colors/midnight/install.php 1 12138 0 0
+/blog/wp-includes/about.php 1 12024 0 0
+/wp-content/file.php 1 11930 0 0
+/wp-content/mu-plugins/ 1 11930 0 0
+/cgi-bin/bypass.php 1 11942 0 0
+/.well-known/acme-challenge/file.php 1 11922 0 0
+/aks.php 1 11916 0 0
+/wp-content/plugins/bypass.php 1 11911 0 0
+/wp-admin/css/colors/modern/3eTB38lCsA.php 1 11958 0 0
+/wp-includes/Requests/src/Exception/Http/about.php 1 11986 0 0
+/wp-content/languages/about.php 1 11897 0 0
+/modules/mod_simplefileuploadv1.3/elements/udd.php 1 12008 0 0
+/wp-includes/Requests/ 1 11924 0 0
+/wp-includes/item.php 1 12052 0 0
+/wp-content/ 1 11907 0 0
+/.well-known/admin.php 1 12003 0 0
+/vendor/phpunit/phpunit/src/Util/PHP/as.php 1 11953 0 0
+/admin/tmp/ 1 11914 0 0
+/assets/index.php 1 11932 0 0
+/admin/function.php 1 11980 0 0
+/css/slider.php 1 11990 0 0
+/wp-admin/network/network.php 1 11941 0 0
+/js/WP-DIRCHECKEKdj.php 1 11969 0 0
+/wp-content/uploads/revslider/templates/immersion-photography/ 1 12009 0 0
+/wp-content/uploads/bypass.php 1 12002 0 0
+/wp-content/plugins/Cache/ 1 12056 0 0
+/adminfuns.php 1 11951 0 0
+/wp-includes/classwithtostring.php 1 12005 0 0
+/wp-content/plugins/pwnd-1/ 1 11972 0 0
+/wp-content/plugins/owfsmac/ 1 11963 0 0
+/test.php 1 11937 0 0
+/cgi-bin/index.php 1 11934 0 0
+/wp-includes/ID3/index.php 1 11888 0 0
+/wp-admin/user/wp-login.php 1 11997 0 0
+/wp-content/plugins/fix/up.php 1 11990 0 0
+/wp-admin/js/index.php 1 11917 0 0
+/wp-includes/pomo/autoload_classmap.php 1 11937 0 0
+/wp-content/themes/index.php 1 11950 0 0
+/anonse/lock360.php 1 12034 0 0
+/wp-admin/includes/class_api.php 1 11990 0 0
+/.well-known/content.php 1 11926 0 0
+/wp-includes/theme-compat/about.php 1 11926 0 0
+/Admin/uploads/ 1 11958 0 0
+/wh/glass.php 1 11918 0 0
+/ioxi-o.php 1 11980 0 0
+/templates/beez3/bypass.php 1 11934 0 0
+/wp-content/themes/bltm/wp-login.php 1 11981 0 0
+/wp-admin/maint/about.php 1 11917 0 0
+/delpaths.php 1 11932 0 0
+/wp-content/plugins/erinyani/ 1 11948 0 0
+/wp-content/1.php 1 11973 0 0
+/wp-includes/style-engine/wp-conflg.php 1 11981 0 0
+/.well-known/acme-challenge/plugins.php 1 11940 0 0
+/small.php 1 11969 0 0
+/.well-known/pki-validation/mariju.php 1 12111 0 0
+/wp-content/themes/astra/inc/fm.php 1 11910 0 0
+/wp-content/plugins/google-seo-rank/ 1 11981 0 0
+/wp-content/uploads/2023/05/404.php 1 12067 0 0
+/routes/ 1 12024 0 0
+/wp-includes/certificates/about.php 1 12052 0 0
+/login.php 1 11999 0 0
+/images/js1.php 1 11924 0 0
+/wp-includes/edit.php 1 11935 0 0
+/wp-content/ALFA_DATA/alfacgiapi/ 1 11948 0 0
+/wp-admin/css/colors/blue/wp-trackback.php 1 12032 0 0
+/wp-admin/css/colors/ectoplasm/mKSJUaFdm.php 1 12020 0 0
+/wp-admin/css/colors/blue/about.php 1 11975 0 0
+/wp-includes/images/ 1 11918 0 0
+/wp-includes/images/autoload_classmap.php 1 11963 0 0
+/wp-includes/blocks/table/int/tmpl/index.php 1 12016 0 0
+/wp-includes/js/tinymce/skins/lightgray/img/index.php 1 11979 0 0
+/wp-admin/maint/bootstrap.php 1 11915 0 0
+/wp-admin/network/atomlib.php 1 11966 0 0
+/about/Geforce.php 1 11877 0 0
+/wp-content/themes/zakra/ 1 12008 0 0
+/wp-includes/customize/dedi1.php 1 11923 0 0
+/wp-content/plugins/ioxi/ioxi/ 1 11996 0 0
+/wp-admin/user/about.php 1 11977 0 0
+/.well-known/acme-challenge/content.php 1 11912 0 0
+/wp-content/plugins/dummyyummy/ 1 11965 0 0
+/wp-content/plugins/ioxi/ioxiworm.php 1 11906 0 0
+/simple/function.php 1 11936 0 0
+/install.php 1 11955 0 0
+/as.php 1 11896 0 0
+/wp-includes/SimplePie/Cache/upfile.php 1 12023 0 0
+/wp-includes/widgets/11.php 1 12029 0 0
+/mini.php 1 11983 0 0
+/wp-content/themes/ 1 11931 0 0
+/wp-content/themes/twentytwentyfour/ 1 11916 0 0
+/wp-content/languages/plugins.php 1 12036 0 0
+/wp-includes/js/tinymce/plugins/fullscreen/ 1 12065 0 0
+/wp-admin/css/colors/light/colors.min.php 1 11905 0 0
+/wp-includes/assets/info.php 1 12016 0 0
+/.well-known/pki-validation/install.php 1 11929 0 0
+/wp-includes/css/atomlib.php 1 11991 0 0
+/inputs.php 1 12004 0 0
+/Sanskrit.php 1 11961 0 0
+/l.php 1 11979 0 0
+/info.php 1 11998 0 0
+/wp-admin/css/colors/ 1 11964 0 0
+/wp-includes/html-api/chosen.php 1 11980 0 0
+/wp-admin/js/about.php 1 12034 0 0
+/wp-includes/block-supports/autoload_classmap.php 1 11975 0 0
+/css/av.php 1 11905 0 0
+/wp-content/plugins/wpeazvp/ 1 12008 0 0
+/wp-content/upgrade/cc.php 1 12008 0 0
+/wp-includes/PHPMailer/wp-conflg.php 1 11968 0 0
+/shell.php 1 11969 0 0
+/wp-content/themes/twentyfive/include.php 1 11989 0 0
+/av.php 1 11962 0 0
+/wordpress/wp-admin/includes/ 1 11891 0 0
+/wp-content/plugins/random/ 1 12011 0 0
+/wp-includes/SimplePie/applicationd.php 1 11941 0 0
+/wp-content/themes/thuoc-nam/ 1 11952 0 0
+/lock360.php 1 11955 0 0
+/wp-content/themes/twentytwentyfour/functions.php 1 11914 0 0
+/file.php 1 12007 0 0
+/wp-content/plugins/BrutalShell/ 1 11905 0 0
+/.trash7309/index.php 1 12006 0 0
+/blog/wp-admin/about.php 1 11971 0 0
+/atomlib.php 1 11960 0 0
+/uploads/af32.php 1 11947 0 0
+/wp-includes/css/dist/edit-widgets/index.php 1 11895 0 0
+/wp-admin/css/colors/coffee/index.php 1 12007 0 0
+/wp-admin/css/colors/sunrise/ 1 11956 0 0
+/cgi-bin/class.api.php 1 11998 0 0
+/wp-includes/Text/wp-conflg.php 1 11923 0 0
+/bypass.php 1 11984 0 0
+/wp-includes/style-engine/index.php 1 12001 0 0
+/wp-content/plugins/pwnd/ 1 11923 0 0
+/alfa.php 1 11962 0 0
+/wp-content/plugins/fix/as.php 1 11923 0 0
+/wp-includes/Requests/autoload_classmap.php 1 11947 0 0
+/wp-content/bypass.php 1 11972 0 0
+/wp-includes/IXR/admin.php 1 11969 0 0
+/wp-includes/sodium_compat/lib/ 1 12021 0 0
+/wp-includes/ID3/about.php/wp-content/x/index.php 1 12007 0 0
+/.well-known/ALFA_DATA/alfacgiapi/perl.alfa.php 1 11951 0 0
+/wp-includes/images/smilies/ 1 11981 0 0
+/wp-content/themes/sky-pro/js.php 1 12003 0 0
+/sites/default/files/ 1 11929 0 0
+/blog/ 1 11972 0 0
+/wp-includes/sitemaps/ 1 11994 0 0
+/wp-includes/css/dist/edit-widgets/about.php 1 11906 0 0
+/wp-content/plugins/zaen/includes/ 1 11969 0 0
+/wp-includes/sitemaps/providers/ 1 12041 0 0
+/wp-includes/customize/class-wp-customize-nav-menu-section-boolean.php 1 11957 0 0
+/images/index22.php 1 12010 0 0
+/fonts/ 1 11962 0 0
+/wp-content/plugins/wp-login.php 1 11995 0 0
+/ini.php 1 11966 0 0
+/wp-content/plugins/up/main.php 1 11955 0 0
+/wp-content/hello.php 1 11951 0 0
+/tox.php 1 11971 0 0
+/wp-content/uploads/admin.php 1 11975 0 0
+/wp-admin/wp-conflg.php 1 12058 0 0
+/wp-admin/file.php 1 11978 0 0
+/wp-header.php 1 11927 0 0
+/wp-admin/1.php 1 12041 0 0
+/.well-known/acme-challenge/license.php 1 12011 0 0
+/wp-content.php 1 11964 0 0
+/.tmb/bypass.php 1 12000 0 0
+/about/function.php 1 11939 0 0
+/wp-content/plugins/cp-pro/ 1 11885 0 0
+/wp-includes/Text/options.php 1 11899 0 0
+/wp-l0gin.php 1 11944 0 0
+/assets/css/dist/ 1 12000 0 0
+/wp-admin/css/colors/blue/index.php 1 12062 0 0
+/images/upload.php 1 11933 0 0
+/wp-includes/pomo/about.php 1 12024 0 0
+/wp-content/plugins/WordPressCore/index.php 1 11932 0 0
+/wp-includes/blocks/calendar/index.php 1 11997 0 0
+/license.php 1 11950 0 0
+/db.php 1 11919 0 0
+/wp-content/about.php 1 12012 0 0
+/wp-includes/js/jquery/ 1 11962 0 0
+/.well-known/about.php 1 11998 0 0
+/wp-includes/assets/ 1 12077 0 0
+/wordpress/wp-admin/includes/wp-admin/js/ 1 11953 0 0
+/wp-includes/customize/class-wp-customize-nav-menu-auto-add-control-repository.php 1 12004 0 0
+/index/function.php 1 11935 0 0
+/wp-content/plugins/wp-hps/sh/ 1 11987 0 0
+/.well-known/gecko-litespeed.php 1 11992 0 0
+/.well-known/wincust.php 1 12015 0 0
+/wp-includes/Requests/about.php 1 11983 0 0
+/wp-includes/certificates/wp-login.php 1 12006 0 0
+/wp-admin/js/widgets/bypass.php 1 12061 0 0
+/wp-links.php 1 11976 0 0
+/wp-admin/autoload_classmap.php 1 11965 0 0
+/wp-admin/css/colors/light/profile.php 1 11995 0 0
+/wp-includes/Text/Diff/index.php 1 11985 0 0
+/assets/images/admin.php 1 11956 0 0
+/wp-content/themes/tflow/ 1 12049 0 0
+/plugins/content/apismtp/apismtp.php 1 12090 0 0
+/wp-content/plugins/linkpreview/db.php 1 11967 0 0
+/wp-includes/fonts/autoload_classmap.php 1 11988 0 0
+/wp-content/themes/admin.php 1 12021 0 0
+/css/admin.php 1 11947 0 0
+/css/css.php 1 11977 0 0
+/cgi-bin/ 1 11953 0 0
+/wp-includes/blocks/query/ 1 11950 0 0
+/warm.PhP7 1 11922 0 0
+/wp-admin/images/wp-conflg.php 1 11885 0 0
+/themes/pridmag/ 1 11919 0 1
+/nf_tracking.php 1 12040 0 0
+/wp-content/plugins/rencontre/inc/photo_import/ 1 12015 0 0
+/.well-known/pki-validation/moon.php 1 12044 0 0
+/wp-admin/maint/ 1 11928 0 0
+/wp-content/classwithtostring.php 1 12009 0 0
+/wpn.php 1 12042 0 0
+/wp-includes/sitemaps/rz.php 1 11935 0 0
+/wp-includes/wp-class.php/wp-content/themes/travelscape/ 1 12065 0 0
+/css/index.php 1 11950 0 0
+/files/index.php 1 12012 0 0
+/wp-content/uploads/wp.php 1 11841 0 0
+/wp-includes/SimplePie/XML/ 1 11910 0 0
+/wp-includes/images/wp-login.php 1 12013 0 0
+/wp-includes/js/crop/admin.php 1 11984 0 0
+/wp-content/themes/about.php 1 11980 0 0
+/wp-content/plugins/ 1 11922 0 0
+/ahax.php 1 11928 0 0
+/wp-content/languages/themes/index.php 1 12032 0 0
+/home/ 1 11936 0 0
+/tmps/ 1 11941 0 0
+/wp-atomx.php 1 11916 0 0
+/wp-content/ALFA_DATA/alfacgiapi/bypass.php 1 12058 0 0
+/wp-includes/js/tinymce/utils/license.php 1 11967 0 0
+/error.php 1 11957 0 0
+/include/ 1 11964 0 0
+/wp-admin/css/colors/light/alfa-rex.php 1 12051 0 0
+/wp-admin/wp-login.php 1 11952 0 0
+/wp-includes/ID3/about.php 1 11972 0 0
+/assets/images/doc.php 1 11969 0 0
+/wp-admin/xleet.php 1 11923 0 0
+/js/bas.php 1 12052 0 0
+/x.php 1 11975 0 0
+/wp-content/themes/aahana/worksec.php 1 12086 0 0
+/wp-content/plugins/admin.php 1 11901 0 0
+/wp-admin/css/colors/blue/ 1 11996 0 0
+/wp-content/plugins/cakil/ 1 12076 0 0
+/sitemap.php 1 12045 0 0
+/wp-content/plugins/core-plugin/include.php 1 11991 0 0
+/wp-content/plugins/backup-backup/includes/ 1 12060 0 0
+/wp-admin/css/colors/blue/ahax.php 1 11933 0 0
+/plugins/jquery.filer/uploads/ 1 11877 0 0
+/wp-includes/infi.php 1 11896 0 0
+/wp-includes/db.php 1 11939 0 0
+/vendor/phpunit/phpunit/src/Util/PHP/kill.php 1 12051 0 0
+/wp-admin/maint/maint.php 1 11908 0 0
+/wp-includes/PHPMailer/options.php 1 11954 0 0
+/wp-includes/ID3/wp-work.php 1 11949 0 0
+/wp-content/uploads/ 1 11982 0 0
+/wp-includes/fonts/index.php 1 11936 0 0
+/xp.php 1 11974 0 0
+/cgi-bin/install.php 1 12010 0 0
+/wp-content/themes/twentytwentytwo/assets/fonts/index.php 1 12014 0 0
+/Simple.php 1 11984 0 0
+/wp-admin/meta/ 1 11870 0 0
+/wp-includes/SimplePie/Parse/about.php 1 11998 0 0
+/wp-includes/l10n/class-wp-widddget-pages.php 1 11978 0 0
+/wp-content/x.php 1 11988 0 0
+/admin.php 1 11969 0 0
+/vendor/phpunit/phpunit/src/Util/PHP/uss.php 1 12024 0 0
+/wp-includes/blocks/group/ 1 12015 0 0
+/ms-themes.php 1 11971 0 0
+/thumbs.php 1 11990 0 0
+/waf_defender.php 1 11939 0 0
+/wp-content/languages/ 1 11923 0 0
+/wp-includes/js/tinymce/langs/ 1 12037 0 0
+/s3cmd.ini 1 11993 1 1
+/wp-includes/pomo/ 1 11878 0 0
+/js/fm.php 1 11971 0 0
+/wp-content/themes/twentyfive/ 1 12025 0 0
+/wp-commentin.php 1 11986 0 0
+/repeater.php 1 11835 0 0
+/wp-includes/Text/Diff/Renderer/index.php 1 11976 0 0
+END_SIDER
+
+# Payload Range - Payload Frequency
+BEGIN_FILESIZE 6
+0-44 10585
+1K-2K 98
+100-500 36
+5K+ 928
+500-1K 1
+2K-5K 13
+END_FILESIZE

@@ -1,0 +1,48 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id aHz7GniRcWkvexcAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 21 Jan 2026 19:54:48 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 21 Jan 2026 19:54:48 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vikqO-00000006Sum-1UDf
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 21 Jan 2026 19:54:48 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vikqO-00000006Suf-1Mo4@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vikqO-00000006Sum-1UDf@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 21 Jan 2026 19:54:48 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Sm9zaHVhS2F4J2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Thu, 22 Jan 2026 02:54:48 +0000
+From: =?UTF-8?B?Sm9zaHVhS2F4?=<dsdhkfjd@mail.ru>
+Reply-To: =?UTF-8?B?Sm9zaHVhS2F4?=<dsdhkfjd@mail.ru>
+Return-Path: dsdhkfjd@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_d4c1fc2489e6bc1f178dc79fb17699c1"
+Message-Id: <E1vikqO-00000006Suf-1Mo4@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_d4c1fc2489e6bc1f178dc79fb17699c1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+фронтальный погрузчик тонн
+
+------=_NextPart_d4c1fc2489e6bc1f178dc79fb17699c1--
+

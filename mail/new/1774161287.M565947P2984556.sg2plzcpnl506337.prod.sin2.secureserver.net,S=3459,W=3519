@@ -1,0 +1,60 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id Go24IIeNv2lsii0Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 21 Mar 2026 23:34:47 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 21 Mar 2026 23:34:47 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w4COd-0000000CWPM-1eJ3
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 21 Mar 2026 23:34:47 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w4COd-0000000CWP3-1Yg3@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w4COd-0000000CWPM-1eJ3@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 21 Mar 2026 23:34:47 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWFya3VzZ29uJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Sun, 22 Mar 2026 06:34:47 +0000
+From: =?UTF-8?B?TWFya3VzZ29u?=<profconbu_64@mail.ru>
+Reply-To: =?UTF-8?B?TWFya3VzZ29u?=<profconbu_64@mail.ru>
+Return-Path: profconbu_64@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_06917185562752f8036e8fb7f86518ab"
+Message-Id: <E1w4COd-0000000CWP3-1Yg3@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_06917185562752f8036e8fb7f86518ab
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Давно хотела глянцевый потолок в гостиной https://skyprofi.ru/stati/ekologichnost-i-bezopasnost-natyazhnyx-potolkov/
+  Наконец-то мечта осуществилась https://skyprofi.ru/videomaterialy/
+ 
+Выражаем огромную благодарность замерщику Михаилу и мастерам Денису и Михаилу за установку натяжных потолков! Всё сделано очень аккуратно, красиво и в срок! 
+Видео отзывы наших клиентов о натяжных потолках https://skyprofi.ru/natyazhnye-potolki-system-shtok/
+ 
+11 380+ довольных клиентов https://skyprofi.ru/stati/office/
+ 
+Потолки для Сергея в квартиру-студию https://skyprofi.ru/
+ 
+После заключения договора начинается этап производства потолка https://skyprofi.ru/potolki-v-rajonax/natyazhnye-potolki-v-krasnoselskom-rajone/
+  Компания «Мастер БОБР» изготавливает полотно нужных размеров из качественной пленки ПВХ, а также подготавливает каркас для монтажа https://skyprofi.ru/tipovye-resheniya/natyazhnye-potolki-10m2/
+ 
+
+------=_NextPart_06917185562752f8036e8fb7f86518ab--
+

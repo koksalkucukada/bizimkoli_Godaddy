@@ -1,0 +1,67 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id YO+yORuS2mnggjIAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 11 Apr 2026 11:25:31 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 11 Apr 2026 11:25:31 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wBd1P-0000000Dtyv-3MLi
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 11 Apr 2026 11:25:31 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wBd1P-0000000Dtyo-3Bk9@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wBd1P-0000000Dtyv-3MLi@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 11 Apr 2026 11:25:31 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Um9uYWxkQXhvcmsnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Sat, 11 Apr 2026 18:25:31 +0000
+From: =?UTF-8?B?Um9uYWxkQXhvcms=?=<konstantinrovini@mail.ru>
+Reply-To: =?UTF-8?B?Um9uYWxkQXhvcms=?=<konstantinrovini@mail.ru>
+Return-Path: konstantinrovini@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_6cd5348b522d2f8344c429633a587b44"
+Message-Id: <E1wBd1P-0000000Dtyo-3Bk9@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_6cd5348b522d2f8344c429633a587b44
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Фурнитура для кухни https://kupefurnitur.ru/
+ 
+большим запасом прочности; устойчивостью к механическим нагрузкам; защитой от коррозии и влаги; эргономичным дизайном https://kupefurnitur.ru/price
+ 
+Ролики, ножки, дверные ручки, разнообразные мебельные замки — чего у нас только нет! Всего и не перечислишь https://kupefurnitur.ru/contact
+  Вот ролики и ножки, такие практичные и удобные для разных видов мебели, включая мебель для офисов и торговых залов https://kupefurnitur.ru/price
+  Ролики позволяют легко перемещать мебель с места на место, а ножки надёжно зафиксируют мебель на новом месте https://kupefurnitur.ru/
+  Или, скажем, стулья на роликах — в ряде случаев они оказываются исключительно полезными https://kupefurnitur.ru/onas
+  Однажды мы сами наблюдали удивительное явление в одном из офисов компании, занимающейся оптовой продажей https://kupefurnitur.ru/price
+  Благодаря креслу на роликах девушка-менеджер легко перекатывалась от одного компьютера к другому, совмещая работу за несколькими столами по нескольким направлениям сразу https://kupefurnitur.ru/contact
+  Это было потрясающее зрелище! 
+Данное согласие дается Оператору для обработки моих персональных данных в следующих целях: 
+Для совершения покупки положите товары в корзину и оформите заказ https://kupefurnitur.ru/contact
+  Для оптовых покупателей действуют гибкие скидки и бонусы https://kupefurnitur.ru/
+  Мы оперативно укомплектуем заказ и доставим по Москве или отправим транспортной компанией в любой город России https://kupefurnitur.ru/
+ 
+Мы дорожим своей репутацией и предлагаем товары, отвечающие самым высоким техническим и эстетическим требованиям https://kupefurnitur.ru/catalog
+  Каталог компании регулярно пополняется продукцией от новых брендов https://kupefurnitur.ru/contact
+  Здесь найдется все: от саморезов, уголков и ручек до полноценных систем, сложных механизмов трансформации https://kupefurnitur.ru/
+  На официальном сайте интернет-магазина фурнитуры для мебели КДМ представлено более 20 товарных групп и свыше 25 000 наименований с фото и подробными характеристиками: 
+
+------=_NextPart_6cd5348b522d2f8344c429633a587b44--
+

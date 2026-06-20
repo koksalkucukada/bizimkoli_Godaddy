@@ -1,0 +1,62 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id yBWUOJbKmWlvXAsAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 21 Feb 2026 08:09:10 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 21 Feb 2026 08:09:10 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1vtobW-0000000389v-3Vuc
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 21 Feb 2026 08:09:10 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vtobW-0000000389q-3Qdm@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vtobW-0000000389v-3Vuc@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 21 Feb 2026 08:09:10 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Q3JhaWdyYWYnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Sat, 21 Feb 2026 15:09:10 +0000
+From: =?UTF-8?B?Q3JhaWdyYWY=?=<valerakimuvo@mail.ru>
+Reply-To: =?UTF-8?B?Q3JhaWdyYWY=?=<valerakimuvo@mail.ru>
+Return-Path: valerakimuvo@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_15b59e1fe80e58b6ac473c66e95b7e49"
+Message-Id: <E1vtobW-0000000389q-3Qdm@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_15b59e1fe80e58b6ac473c66e95b7e49
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Фабрика Tessarolo https://stosastudio.ru/goods_category/sovremennye-kuhni-1/
+ 
+Tessarolo, Италия, стиль арт-деко, современный стиль На заказ, 107?5?140 см https://stosastudio.ru/pochemu-uglovye-kuhni-polzuyutsya-populyarnostyu/
+ 
+По достоинству оценить итальянскую мебель можно, только прикоснувшись к ней https://stosastudio.ru/trendy-dizajna-kuhni-2022/
+  И мы позаботились о том, чтобы наши покупатели имели такую возможность https://stosastudio.ru/catalog/page/3/
+  Специально для всех, кто предпочитает делать покупки в офлайне, в Москве и в Санкт-Петербурге мы открыли шоурумы https://stosastudio.ru/sovety-po-vyboru-kuhni/
+  В каждом салоне вы увидите лучшие образцы продукции фабрики Camelgroup, получите консультацию специалистов и сможете купить понравившиеся вещи https://stosastudio.ru/catalog/kuhni-tilo/
+ 
+Фабрика Tessarolo https://stosastudio.ru/catalog/kuhni-limha-collection/
+ 
+Salve, или по-русски, здравствуйте! Я Андреа Градасси, руководитель компании Arredamenti AF SERVICE srl, приветствую вас на нашем сайте! 
+Выбор матраса и аксессуаров, которые подходят именно вам, может существенно изменить качество вашего отдыха https://stosastudio.ru/haj-tek-na-kuhne-iskusstvo-sozdaniya-v-rukah-sovremennogo-cheloveka/
+  Всем покупателям матрасов Матерлюкс https://stosastudio.ru/catalog/kuhni-saturnia/
+ 
+
+------=_NextPart_15b59e1fe80e58b6ac473c66e95b7e49--
+

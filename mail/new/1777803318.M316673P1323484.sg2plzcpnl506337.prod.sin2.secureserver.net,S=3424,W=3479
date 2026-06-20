@@ -1,0 +1,55 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id ZXR2EDYg92ncMRQAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sun, 03 May 2026 03:15:18 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sun, 03 May 2026 03:15:18 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wJTr4-00000005YIH-0EQ0
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sun, 03 May 2026 03:15:18 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wJTr4-00000005YIB-08aM@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wJTr4-00000005YIH-0EQ0@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sun, 03 May 2026 03:15:18 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?R2VvcmdlTGlwJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Sun, 03 May 2026 10:15:17 +0000
+From: =?UTF-8?B?R2VvcmdlTGlw?=<vladimirliciko@mail.ru>
+Reply-To: =?UTF-8?B?R2VvcmdlTGlw?=<vladimirliciko@mail.ru>
+Return-Path: vladimirliciko@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_8cfd481d3924b9f5b7b36aa0216c1757"
+Message-Id: <E1wJTr4-00000005YIB-08aM@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_8cfd481d3924b9f5b7b36aa0216c1757
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Мы организуем максимально быструю доставку по Москве и регионам России 
+В 1964 году компания GERMAINE de CAPUCCINI стала первым испанским производителем на рынке профессиональной косметики, и по сей день является бессменным косметическим лидером Испании, а также входит в пятерку лучших брендов профессиональной косметики в Европе https://www.germainedecapuccini.ru.com/collection/all?page=6
+ 
+Искусство профессионального ухода за кожей из сердца Испании 
+Решение эстетических проблем лица и тела 
+ЧТО ВЫ ПОЛУЧИТЕ, ПРИОБРЕТАЯ GERMAINE DE CAPUCCINI? 
+• Высококонцентрированные активные компоненты: Только самое лучшее для вашей кожи – от эксклюзивных пептидов и гиалуроновой кислоты до витаминных коктейлей и активаторов коллагена https://www.germainedecapuccini.ru.com/collection/options?page=2
+ 
+
+------=_NextPart_8cfd481d3924b9f5b7b36aa0216c1757--
+

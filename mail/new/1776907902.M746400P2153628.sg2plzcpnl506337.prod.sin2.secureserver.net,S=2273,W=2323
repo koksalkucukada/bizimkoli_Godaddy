@@ -1,0 +1,50 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id H/6xKX526Wmc3CAAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 22 Apr 2026 18:31:42 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 22 Apr 2026 18:31:42 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wFius-000000092Fh-29jX
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 22 Apr 2026 18:31:42 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wFius-000000092Fc-25Qv@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wFius-000000092Fh-29jX@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 22 Apr 2026 18:31:42 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?VGltb3RoeWplcydkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Thu, 23 Apr 2026 01:31:42 +0000
+From: =?UTF-8?B?VGltb3RoeWplcw==?=<raregreen@inbox.lv>
+Reply-To: =?UTF-8?B?VGltb3RoeWplcw==?=<raregreen@inbox.lv>
+Return-Path: raregreen@inbox.lv
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_61d370bc9c6bb78db4d22384fc669daf"
+Message-Id: <E1wFius-000000092Fc-25Qv@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_61d370bc9c6bb78db4d22384fc669daf
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+ 
+ 
+Bu arada, eger duvara kitapl?k yap?m? konusuyla ilgileniyorsan?z, suraya bir goz at?n. Iste link: https://hobiprojesi.com/articles/duvara-kitaplik-yapimi-adim-adim-kilavuz/  
+
+------=_NextPart_61d370bc9c6bb78db4d22384fc669daf--
+

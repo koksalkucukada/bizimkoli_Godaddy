@@ -1,0 +1,57 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id dGXZJ7Lw8GkVxwcAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 28 Apr 2026 10:38:58 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 28 Apr 2026 10:38:58 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wHmOg-000000028aw-21ae
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 28 Apr 2026 10:38:58 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wHmOg-000000028ar-1xQr@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wHmOg-000000028aw-21ae@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 28 Apr 2026 10:38:58 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?R2VvcmdlTGlwJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Tue, 28 Apr 2026 17:38:58 +0000
+From: =?UTF-8?B?R2VvcmdlTGlw?=<vladimirliciko@mail.ru>
+Reply-To: =?UTF-8?B?R2VvcmdlTGlw?=<vladimirliciko@mail.ru>
+Return-Path: vladimirliciko@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_86fc53caa74d78e611dd2db8bc0fe269"
+Message-Id: <E1wHmOg-000000028ar-1xQr@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_86fc53caa74d78e611dd2db8bc0fe269
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Бренд GERMAINE de CAPUCCINI сегодня – это передовая экологичная фабрика в г https://www.germainedecapuccini.ru.com/product/nabor-masok-face-mask-combi-2022
+  Алькой (провинция Аликанте, Испания). Тщательное тестирование препаратов на всех этапах производства, инновационные формулы, разнообразные текстуры и уникальные ароматы, разработанные специально для каждой линейки продуктов, делают бренд по-настоящему уникальным https://www.germainedecapuccini.ru.com/collection/all/product/nabor-capture-the-beauty-te-srns-krem-dlya-intensivnogo-vosstanovleniya-50-ml-expert-lab-emulsiya-nochnaya-s-retinalom-50-ml
+ 
+Возможность быть в тренде рынка красоты и позволить себе косметику, которой пользуются знаменитости 
+Создавая новый бренд, основатель компании – опытный косметолог Кармен Видаль была вдохновлена необыкновенной красотой и изяществом французской кинодивы Жермен Элен Ирен Лефевр, известной под псевдонимом Капучине, которая наравне с Одри Хепберн и Жаклин Кеннеди определила стиль высокой моды 60-х годов 20 века https://www.germainedecapuccini.ru.com/collection/vse-tovary-brenda?page=11
+ 
+
+В 1964 году компания GERMAINE de CAPUCCINI стала первым испанским производителем на рынке профессиональной косметики, и по сей день является бессменным косметическим лидером Испании, а также входит в пятерку лучших брендов профессиональной косметики в Европе https://www.germainedecapuccini.ru.com/product/nabor-pure-moments-dlya-normalnoy-i-kombinirovannoy-kozhi
+ 
+Почему выбирают Germaine de Capuccini? 
+
+------=_NextPart_86fc53caa74d78e611dd2db8bc0fe269--
+

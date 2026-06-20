@@ -1,0 +1,497 @@
+AWSTATS DATA FILE 7.7 (build 20180105)
+# If you remove this file, all statistics for date 202110 will be lost/reset.
+# Last config file used to build this data file was /home/l4u55nh5f85p/tmp/awstats/awstats.bizimkoli.com.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2014                
+POS_TIME 2696                
+POS_VISITOR 12158               
+POS_DAY 12844               
+POS_DOMAIN 3568                
+POS_LOGIN 3927                
+POS_ROBOT 4082                
+POS_WORMS 4971                
+POS_EMAILSENDER 5102                
+POS_EMAILRECEIVER 5245                
+POS_SESSION 13698               
+POS_SIDER 13884               
+POS_FILETYPES 5380                
+POS_DOWNLOADS 5534                
+POS_OS 5582                
+POS_BROWSER 5805                
+POS_SCREENSIZE 6299                
+POS_UNKNOWNREFERER 6373                
+POS_UNKNOWNREFERERBROWSER 6559                
+POS_ORIGIN 6641                
+POS_SEREFERRALS 6777                
+POS_PAGEREFS 6921                
+POS_SEARCHWORDS 7069                
+POS_KEYWORDS 7221                
+POS_MISC 2360                
+POS_ERRORS 7280                
+POS_CLUSTER 3783                
+POS_SIDER_404 7393                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20211101000107 395 81667 18785728327540
+FirstTime 20211001000117
+LastTime 20211031154624
+LastUpdate 20211101050552 395 0 394 0 0
+TotalVisits 57                  
+TotalUnique 15                  
+MonthHostsKnown 0                   
+MonthHostsUnknown 16                  
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+JavaEnabled 0 0 0
+JavascriptDisabled 0 0 0
+FlashSupport 0 0 0
+TotalMisc 0 0 0
+QuickTimeSupport 0 0 0
+PDFSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+DirectorSupport 0 0 0
+RealPlayerSupport 0 0 0
+AddToFavourites 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 299 299 411194 458 535 1620
+1 308 308 427826 203 274 1476
+2 351 355 627709 416 496 5067
+3 308 310 476192 286 352 1496
+4 269 271 364881 436 504 1524
+5 279 282 441106 391 540 181889
+6 301 302 432152 312 387 5603
+7 289 293 539658 255 319 5601
+8 289 291 534809 541 706 211238
+9 309 310 414095 178 229 4370
+10 291 293 443392 322 375 44169
+11 295 296 433582 443 494 2847
+12 307 307 420588 437 620 137593
+13 298 300 459971 399 466 58524
+14 290 291 442205 303 355 43989
+15 342 344 637662 248 313 44249
+16 322 322 474207 476 566 3115
+17 299 299 398384 522 608 3850
+18 303 305 442367 340 402 1336
+19 296 298 479005 311 379 44273
+20 303 303 402607 195 274 3395
+21 317 317 421151 171 234 1268
+22 283 284 399735 227 298 48356
+23 274 276 428300 374 421 884
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 11
+in 7011 7011 9318706
+gb 194 194 705643
+au 4 4 5283
+us 4 4 4864
+nl 2 2 2560
+ro 2 2 2600
+ar 2 2 2638
+fr 1 1 1280
+de 1 1 0
+cn 1 1 1280
+sg 0 34 907924
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 21
+DotBot/ 780 104173 20211031232119 778
+unknown 196 4704 20211031212454 196
+bot[\s_+:,\.\;\/\\-] 124 2976 20211031073602 124
+SemrushBot/ 121 2904 20211031235407 121
+AhrefsBot/ 63 1512 20211031065054 63
+bingbot/ 56 264614 20211031185817 48
+MJ12bot/ 24 576 20211031040223 24
+Googlebot/ 20 880 20211031015602 20
+oBot/ 10 240 20211028140042 10
+BLEXBot/ 9 144 20211029002802 9
+SeznamBot/ 5 120 20211023221714 5
+YandexBot/ 4 96 20211021142105 4
+robot 4 96 20211021170440 4
+facebookexternalhit/ 2 8298 20211023074335 0
+Applebot/ 2 48 20211020010800 2
+Googlebot\-Image/ 2 6716 20211030024924 0
+crawl 2 48 20211009131631 2
+Python\-urllib/ 1 24 20211031054837 1
+CCBot/ 1 24 20211028095629 1
+link 1 24 20211005140035 1
+Sogou[\x20]web[\x20]spider/ 1 24 20211019122211 1
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 5
+jpg 29 850766 0 0
+js 3 21032 0 0
+php 212 725502 0 0
+html 7010 9319352 0 0
+css 2 36126 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 11
+Unknown 247 247
+linuxandroid 1171 1171
+j2me 15 15
+linux 5 5
+winlong 347 347
+macosx12 1 1
+macosx 3 3
+win7 1459 1459
+win8 1476 1476
+winxp 2489 2489
+win10 43 9
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 21
+opera11.62 247 247
+chrome90.0.4430.85 2 2
+opera12.02 1177 1177
+chrome41.0.2228.0 1086 1086
+opera12.14 15 15
+firefox36.0 79 79
+msie10.6 1184 1184
+firefox62.0 4 4
+chrome41.0.2225.0 173 173
+chrome41.0.2224.3 2 2
+chrome41.0.2226.0 11 11
+msie9.0 245 245
+firefox31.0 197 197
+firefox29.0 1140 1140
+firefox49.0 2 2
+firefox88.0 7 7
+chrome85.0.4183.121 3 3
+opera32.0.1948.45 194 194
+chrome78.0.1312.213 34 0
+opera12.00 1364 1364
+chrome41.0.2227.1 90 90
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 1
+Opera/9.80_(iOS;_Opera_Mini/7.0.73345/28.2555;_U;_ru)_Presto/2.10.229_Version/11.62 20211015093326
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 0
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 7218 7252
+From1 2 2
+From2 0 0
+From3 0 0
+From4 2 2
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 0
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 0
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 3
+302 8380 0
+404 298 458308
+301 5 1183
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 152
+/h5/static/cert/icon_yanzhengma.png 1 -
+/views/home/home.js 3 -
+/jiaoyimao/default.css 2 -
+/js/base1.js 1 -
+/js/pups.js 3 -
+/common/template/lottery/lecai/css/style.css 4 -
+/wp-content/plugins/wpdiscuz/themes/default/style-rtl.css 2 anonymousfox.co
+/js/json.js 3 -
+/static/data/thirdgames.json 3 -
+/member/js/lang_zh_CN.js 2 -
+/style.css 2 -
+/public/js/info.js 2 -
+/h5/static/tabbar/txl.png 1 -
+/Public/css/hall.css 3 -
+/public/appapi/images/error.jpg 3 -
+/template/tmp1/js/common.js 2 -
+/assets/js/dmshub.js 1 -
+/butik/var/resource_config.json 1 -
+/static/home/css/css.css 3 -
+/assets/images/bg.jpg 2 -
+/public/static/css/denglu.css 3 -
+/Public/Wchat/css/index.css 1 -
+/config.js 3 -
+/static/wap/js/common.js 2 -
+/css/dafa.css 3 -
+/public/static/home/js/moblie/login.js 1 -
+/Public/Home/js/game.js 1 -
+/assets/room/css/room_mobile.css 2 -
+/static/data/configjs.js 2 -
+/json/configs/permanent/permanent-lottery-config-list.json 2 -
+/boutique/var/resource_config.json 1 -
+/Public/Home/js/common.js 1 -
+/js/dianzan.js 3 -
+/room/script/face.js 1 -
+/lib/client/etc/hometu.jpg 3 -
+/ipl/app/flash/publicbmw/ball/FigLeaf.js 2 -
+/360/static/js/iku.js 1 -
+/Public/home/common/js/index.js 4 -
+/script/public.js 1 -
+/Public/js/common.js 4 -
+/pages/console/js/common.js 2 -
+/resources/css/headernav.css 2 -
+/public/h5static/js/main.js 3 -
+/manager/js/left.js 2 -
+/Public/Mobile/ecshe_css/wapmain.css 3 -
+/csjs/bankCheck.js 3 -
+/common/download.js 3 -
+/template/css/login.css 1 -
+/infe/rest/fig/advertise/common.json 3 -
+/static/css/index.css 3 -
+/css/main.css 2 -
+/Public/Home/images/game/pk10.png 1 -
+/assets/app-manifest.json 2 -
+/cscpLoginWeb/scripts/public.js 1 -
+/JS/loginstatus.js 2 -
+/Template/Mobile/js/main.js 3 -
+/public/web/css/add//index.css 2 -
+/assets/res/mods/room.js 2 -
+/Public/css/_pk10.css 1 -
+/thriveGame.css 2 -
+/static/home/static/js/login.js 2 -
+/index/index/js/api.js 1 -
+/Scripts/common.js 1 -
+/static/common/js/global.js 1 -
+/app/js/base.js 2 -
+/css/nsc/reset.css 1 -
+/js/chat/chat.js 1 -
+/static/home/css2/login--1.css 1 -
+/public/tpl/default/static/css.css 3 -
+/Public/Home/js/cls.js 2 -
+/Content/common/web/CommonActivity.css 3 -
+/css/info.css 2 -
+/static/download/style.css 2 -
+/public/css/style.css 2 -
+/static/admincp/js/common.js 2 -
+/js/tvConfig.js 3 -
+/resources/main/common.js 2 -
+/Public/Home/ecshe_css/main.css 3 -
+/Templates/user/finance/css/userPay.css 2 -
+/static/common/js/common.js 3 -
+/js/app.ling.js 2 -
+/css/app.css 3 -
+/lanren/css/global.css 1 -
+/static/xianyu/js/bankCheck.js 3 -
+/static/css/public.css 1 -
+/static/home/csjs/bankCheck.js 1 -
+/public/wap/js/basis.js 2 -
+/static/icon/my.png 2 -
+/js/basic.js 3 -
+/css/skin/ymPrompt.css 1 -
+/files/pub_reset.css 2 -
+/Public/Wchat/js/cvphp.js 1 -
+/template/920ka/css/lsy.css 2 -
+/js/home.js 1 -
+/Public/home/js/check.js 2 -
+/nyyh/chkjs.js 1 -
+/images/pay.png 1 -
+/img/xxing.png 1 -
+/xy/image/jiantou.png 3 -
+/Css/Hm.css 2 -
+/static/guide/ab.css 2 -
+/skin/js/common.js 2 -
+/Public/mobile/js/config.js 1 -
+/static/diff_worker.js 2 -
+/skin/main/onload.js 1 -
+/statics/js/API.js 2 -
+/langConfig.js 2 -
+/common/member/js/user.util.js 2 -
+/public/static/css/public.css 1 -
+/css/style.css 1 -
+/css/view/main/style.css 1 -
+/assets/dist/static/js/vendor_prod.js 3 -
+/static/home/js/rooms.js 1 -
+/images/no.jpg 2 -
+/static/index/js/lk/order.js 2 -
+/login/img/nyyh/chkjs.js 2 -
+/myConfig.js 1 -
+/assets/extension/market/css/mt4.css 3 -
+/Public/uploads/web/step1.png 3 -
+/static/h5/img/icon__create-group.png 1 -
+/js/common.js 2 -
+/static/index/css/iindex.css 3 -
+/infe/rest/flash/getServerIP.json 4 -
+/public/web/js/add/com.js 2 -
+/negozio/var/resource_config.json 1 -
+/template/920ka/js/woodyapp.js 3 -
+/var/resource_config.json 1 -
+/css/all.css 2 -
+/data/json/config.json 1 -
+/dist/images/mask/bg1.jpg 1 -
+/static/config.js 2 -
+/themes/simpleboot3/public/assets/newpc/download_pattern_right.png 1 -
+/Public/css/errorCss.css 1 -
+/magasin/var/resource_config.json 1 -
+/common.js 3 -
+/Public/home/js/fukuang.js 4 -
+/store/var/resource_config.json 1 -
+/misc/print.css 1 -
+/static/data/gamedatas.js 2 -
+/static/css/mobile.css 2 -
+/template/js/comm/Confrim.js 3 -
+/public/img/cz1.png 1 -
+/wp-includes/css/buttons.css 1 -
+/static/tabBar/home_cur.png 1 -
+/images/src_images_but_dianz_s.png 3 -
+/shop/var/resource_config.json 1 -
+/Public/home/wap/css/qdgame.css 3 -
+/img/zllqdk.png 3 -
+/static/wap/css/index.css 2 -
+/files/pub_rem.js 1 -
+/img/close.png 1 -
+/Templates/user/js/global.js 3 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 16
+45.141.86.187 7004 7004 9309368 20211030055133
+194.34.132.58 194 194 705643 20211001160558
+180.211.107.130 7 7 9338 20211009091519
+101.53.235.233 4 4 5283 20211030131247
+181.231.60.112 2 2 2638 20211030132153
+82.208.189.233 2 2 2600 20211011215115
+152.32.175.51 1 1 1280 20211009122509
+123.58.210.47 1 1 1280 20211027083348
+188.166.52.106 1 1 1280 20211011063823
+52.34.253.108 1 1 3584 20211018170721
+178.33.123.234 1 1 1280 20211031154624
+217.160.192.177 1 1 0 20211019115648
+31.186.175.132 1 1 1280 20211011063904
+45.90.251.189 1 1 0 20211011175925
+152.32.171.98 1 1 0 20211003121831
+43.255.154.30 0 34 907924 
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 31
+20211001 400 402 1005455 4
+20211002 201 201 267419 1
+20211003 198 199 265175 2
+20211004 199 200 278307 1
+20211005 105 106 182007 3
+20211006 63 64 106249 1
+20211007 125 131 245642 2
+20211008 300 301 424614 1
+20211009 292 292 388286 3
+20211010 313 315 453349 1
+20211011 311 311 412150 5
+20211012 283 284 418822 1
+20211013 302 303 415040 1
+20211014 273 273 362941 1
+20211015 270 273 458062 1
+20211016 252 252 334836 2
+20211017 258 260 427103 1
+20211018 248 248 331665 2
+20211019 253 255 420842 3
+20211020 263 263 349518 1
+20211021 272 273 404647 1
+20211022 250 252 416508 1
+20211023 268 269 399322 1
+20211024 256 258 405553 2
+20211025 253 253 336061 2
+20211026 215 215 285892 3
+20211027 237 237 315519 3
+20211028 256 257 383728 1
+20211029 256 257 364312 1
+20211030 49 49 65103 4
+20211031 1 3 28651 1
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 5
+30mn-1h 1
+0s-30s 14
+1h+ 40
+30s-2mn 1
+15mn-30mn 1
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 3
+/admin/ 7010 9319352 46 46
+/admin/index.php 209 725502 8 8
+/config.php 3 0 3 3
+END_SIDER

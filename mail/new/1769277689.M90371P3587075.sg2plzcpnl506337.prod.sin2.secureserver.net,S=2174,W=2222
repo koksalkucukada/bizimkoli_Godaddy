@@ -1,0 +1,48 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 2H3iA/kIdWkDvDYAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 24 Jan 2026 11:01:29 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 24 Jan 2026 11:01:29 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vjhwu-0000000F3RF-429y
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 24 Jan 2026 11:01:29 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vjhwu-0000000F3RA-3wzO@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vjhwu-0000000F3RF-429y@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 24 Jan 2026 11:01:28 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Um9iZXJ0U2VtJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Sat, 24 Jan 2026 18:01:28 +0000
+From: =?UTF-8?B?Um9iZXJ0U2Vt?=<rgaregargaer@mail.ru>
+Reply-To: =?UTF-8?B?Um9iZXJ0U2Vt?=<rgaregargaer@mail.ru>
+Return-Path: rgaregargaer@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_d432ecfb87b2ab0256d32fd1e1b10caa"
+Message-Id: <E1vjhwu-0000000F3RA-3wzO@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_d432ecfb87b2ab0256d32fd1e1b10caa
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+курортные поселки краснодарского края у моря
+
+------=_NextPart_d432ecfb87b2ab0256d32fd1e1b10caa--
+

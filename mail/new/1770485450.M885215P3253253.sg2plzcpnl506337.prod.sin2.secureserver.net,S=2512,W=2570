@@ -1,0 +1,58 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id iJ6QNMp2h2kFpDEAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 07 Feb 2026 10:30:50 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 07 Feb 2026 10:30:50 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vom8w-0000000DeN7-3FZX
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 07 Feb 2026 10:30:50 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vom8w-0000000DeN1-39Tp@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vom8w-0000000DeN7-3FZX@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 07 Feb 2026 10:30:50 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRhTCdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Sat, 07 Feb 2026 17:30:50 +0000
+From: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Return-Path: natulya.fedosova.96@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_a6162894a8b5cabe305867eae8d7ad5f"
+Message-Id: <E1vom8w-0000000DeN1-39Tp@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_a6162894a8b5cabe305867eae8d7ad5f
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Канапе для фуршета – от 100 рублей https://shcherbinins.ru/menu
+ 
+Все отлично! 
+Приготовления https://shcherbinins.ru/contacts
+ 
+Организация кейтеринга в Москве https://shcherbinins.ru/menu
+ 
+Качество блюд https://shcherbinins.ru/menu
+ 
+Ольга 19 часов назад https://shcherbinins.ru/menu
+ 
+
+------=_NextPart_a6162894a8b5cabe305867eae8d7ad5f--
+

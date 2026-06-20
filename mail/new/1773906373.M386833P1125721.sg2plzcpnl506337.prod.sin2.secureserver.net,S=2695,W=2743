@@ -1,0 +1,48 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id A4tSFcWpu2lZLREAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Thu, 19 Mar 2026 00:46:13 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Thu, 19 Mar 2026 00:46:13 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w3857-00000004iqX-0ywp
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Thu, 19 Mar 2026 00:46:13 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w3857-00000004iqQ-0ocY@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w3857-00000004iqX-0ywp@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Thu, 19 Mar 2026 00:46:13 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Um9iZXJ0TGVmJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Thu, 19 Mar 2026 07:46:13 +0000
+From: =?UTF-8?B?Um9iZXJ0TGVm?=<el.v.ir.a.mo.ro.z.ov.a1.75@gmail.com>
+Reply-To: =?UTF-8?B?Um9iZXJ0TGVm?=<el.v.ir.a.mo.ro.z.ov.a1.75@gmail.com>
+Return-Path: el.v.ir.a.mo.ro.z.ov.a1.75@gmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_e9e6f854e6855b110a07d8e980b041ae"
+Message-Id: <E1w3857-00000004iqQ-0ocY@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_e9e6f854e6855b110a07d8e980b041ae
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Эта статья предлагает живое освещение актуальной темы с множеством интересных фактов. Мы рассмотрим ключевые моменты, которые делают данную тему важной и актуальной. Подготовьтесь к насыщенному путешествию по неизвестным аспектам и узнайте больше о значимых событиях. 
+Подробнее тут - https://vivod-iz-zapoya-2.ru/
+------=_NextPart_e9e6f854e6855b110a07d8e980b041ae--
+

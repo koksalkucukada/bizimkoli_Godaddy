@@ -1,0 +1,60 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 1GPwIGThTWncvhcAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Thu, 25 Dec 2025 18:14:12 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Thu, 25 Dec 2025 18:14:12 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.98.2)
+	id 1vYwPE-00000006Wpa-1rN0
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Thu, 25 Dec 2025 18:14:12 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vYwPE-00000006WpT-1l5c@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vYwPE-00000006Wpa-1rN0@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Thu, 25 Dec 2025 18:14:12 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?QnJpYW56b3AnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Fri, 26 Dec 2025 01:14:12 +0000
+From: =?UTF-8?B?QnJpYW56b3A=?=<deflation-coin@yandex.com>
+Reply-To: =?UTF-8?B?QnJpYW56b3A=?=<deflation-coin@yandex.com>
+Return-Path: deflation-coin@yandex.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_d31291f8b75c4e656fc68bfd3d02f9a4"
+Message-Id: <E1vYwPE-00000006WpT-1l5c@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_d31291f8b75c4e656fc68bfd3d02f9a4
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+DeflationCoin - Invest in ecosystem with automatic value growth 
+ 
+Colleagues! Presenting a unique investment opportunity - DeflationCoin is raising Series A $1-6M to complete an ecosystem of 7 revenue-generating products. We're not just making another token, but building a full entertainment conglomerate with its own currency. 
+ 
+Our model is brilliantly simple - each product (casino, premium dating, exchange, social network) generates profits in dollars, and 20% automatically goes to buying back our own tokens. This creates a closed growth loop: more users = more profits = more buybacks = higher token price = higher company valuation. 
+ 
+We've already shown proof-of-concept - token grew from $0.000001 to $0.31 on trading fees alone, with market cap reaching $6.58M. Now launching core products and expecting exponential growth. By investing now, you get equity in a company at $10M valuation that could grow to $1B+ in 3-5 years. 
+ 
+This is a rare case where a crypto project has clear revenue streams from proven industries - gambling, dating and finance always work. We're simply bringing them to crypto with innovative tokenomics. 
+ 
+Inviting participation in the round before it closes. 
+ 
+ 
+deflationcoin.com
+------=_NextPart_d31291f8b75c4e656fc68bfd3d02f9a4--
+

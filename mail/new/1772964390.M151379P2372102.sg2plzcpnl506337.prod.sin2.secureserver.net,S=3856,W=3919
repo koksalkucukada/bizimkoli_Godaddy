@@ -1,0 +1,63 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 4ur3BiZKrWkGMiQAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sun, 08 Mar 2026 03:06:30 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sun, 08 Mar 2026 03:06:30 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1vzB1q-00000009x5Q-013F
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sun, 08 Mar 2026 03:06:30 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vzB1p-00000009x5L-475K@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vzB1q-00000009x5Q-013F@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sun, 08 Mar 2026 03:06:30 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?RGFuaWVsbG9UJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Sun, 08 Mar 2026 10:06:29 +0000
+From: =?UTF-8?B?RGFuaWVsbG9U?=<coezathurpu1983@mail.ru>
+Reply-To: =?UTF-8?B?RGFuaWVsbG9U?=<coezathurpu1983@mail.ru>
+Return-Path: coezathurpu1983@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_7a0d21a0b26bb32329192d7e79b982c3"
+Message-Id: <E1vzB1p-00000009x5L-475K@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_7a0d21a0b26bb32329192d7e79b982c3
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Тендеры: КИП https://sbn-66.ru/kontrolno-izmeritelnye-pribory-1/raskhodomery/
+ 
+В наличии 27 шт https://sbn-66.ru/kontrolno-izmeritelnye-pribory-1/nart-usb-modem-metran-682/
+ 
+38 830 руб https://sbn-66.ru/kontrolno-izmeritelnye-pribory-1/vlagomery-nefti/vlagomer-nefti-vsn-2/
+ 
+Данный центр посоветовали коллеги по работе https://sbn-66.ru/
+  Решил записаться на курсы повышения квалификации https://sbn-66.ru/raskhodomery-shtray-mass-1/prezentaciya-shtray-mass/
+  Все очень понравилось, особенно работа сотрудников https://sbn-66.ru/kontrolno-izmeritelnye-pribory-1/kommunikator-metran-650/
+  Хочу поблагодарить сотрудника Центра Евгению за консультацию, профессиональный подход и оперативность действий https://sbn-66.ru/kontrolno-izmeritelnye-pribory-1/kommunikator-emerson-trex-ams/
+ 
+ЦППК – наш надежный партнер в сфере обучения сотрудников https://sbn-66.ru/kontrolno-izmeritelnye-pribory-1/vlagomery-nefti/
+  Три года плодотворного сотрудничества позволили нам выстроить прочные деловые отношения и обеспечить постоянный профессиональный рост наших сотрудников https://sbn-66.ru/kontrolno-izmeritelnye-pribory-1/polevoy-hart-kommunikator-modeli-475-emerson/
+ 
+Бабинов Александр Леонидович , Сургут, ХМАО - Югра https://sbn-66.ru/kontrolno-izmeritelnye-pribory-1/gazoanalitka/
+ 
+
+------=_NextPart_7a0d21a0b26bb32329192d7e79b982c3--
+

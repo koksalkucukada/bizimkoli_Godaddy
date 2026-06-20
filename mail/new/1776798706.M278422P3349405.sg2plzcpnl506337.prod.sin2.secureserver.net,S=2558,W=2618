@@ -1,0 +1,60 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id gNv6DfLL52mdGzMAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 21 Apr 2026 12:11:46 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 21 Apr 2026 12:11:46 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wFGVe-0000000E3Uc-0Xdh
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 21 Apr 2026 12:11:46 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wFGVe-0000000E3UW-0QgV@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wFGVe-0000000E3Uc-0Xdh@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 21 Apr 2026 12:11:46 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?QnJ5YW5Tb3VybydkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Tue, 21 Apr 2026 19:11:45 +0000
+From: =?UTF-8?B?QnJ5YW5Tb3Vybw==?=<nikolaii-shevcov@mail.ru>
+Reply-To: =?UTF-8?B?QnJ5YW5Tb3Vybw==?=<nikolaii-shevcov@mail.ru>
+Return-Path: nikolaii-shevcov@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_33523197daaf70d93c951e80cc371618"
+Message-Id: <E1wFGVe-0000000E3UW-0QgV@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_33523197daaf70d93c951e80cc371618
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+О нас пишут в СМИ https://si-design.ru/mihaylov-park
+ 
+ЖК «Квартал Мира», г https://si-design.ru/academic
+  Уфа https://si-design.ru/academic
+ 
+4-к квартира https://si-design.ru/portfolio
+ 
+Планировочное решение https://si-design.ru/the_girls_bedroom
+ 
+Дизайн интерьера https://si-design.ru/tushino-2018
+ 
+4-к квартира https://si-design.ru/three-storey_house
+ 
+
+------=_NextPart_33523197daaf70d93c951e80cc371618--
+

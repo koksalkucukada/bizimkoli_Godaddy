@@ -1,0 +1,53 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id CEaZI1Ipt2n57xYAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sun, 15 Mar 2026 14:49:06 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sun, 15 Mar 2026 14:49:06 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w1tKc-00000006J3J-1xqX
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sun, 15 Mar 2026 14:49:06 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w1tKc-00000006J3E-1pnW@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w1tKc-00000006J3J-1xqX@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sun, 15 Mar 2026 14:49:06 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?SmVmZnJleVVub3JtJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Sun, 15 Mar 2026 21:49:06 +0000
+From: =?UTF-8?B?SmVmZnJleVVub3Jt?=<dsfeccctgq@rambler.ru>
+Reply-To: =?UTF-8?B?SmVmZnJleVVub3Jt?=<dsfeccctgq@rambler.ru>
+Return-Path: dsfeccctgq@rambler.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_e842a4e393c577e25a650b7ecdad8659"
+Message-Id: <E1w1tKc-00000006J3E-1pnW@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_e842a4e393c577e25a650b7ecdad8659
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+приыет форумчане ... 
+нашла с сыном https://steelcentury.ru/dveri/
+ web site нам нужно выполнить с лазерная резка цены для себя 
+подскажите C советом и как нам ... 
+правильно как разобраться и быть в предмете..,. 
+изделия из нержавейки если не сложно в данной вопросу буду сильнно благодарны .,. 
+Благодарю ;=) .. искал в telegram messenger Мех обработка металла и порошковая покраска
+------=_NextPart_e842a4e393c577e25a650b7ecdad8659--
+

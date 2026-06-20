@@ -1,0 +1,62 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id kPcDMyt9vWmM3j4Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Fri, 20 Mar 2026 10:00:27 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Fri, 20 Mar 2026 10:00:27 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w3dD1-0000000HI51-38f0
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Fri, 20 Mar 2026 10:00:27 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w3dD1-0000000HI4w-30yG@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w3dD1-0000000HI51-38f0@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Fri, 20 Mar 2026 10:00:27 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?RGFubnlGdXMnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Fri, 20 Mar 2026 17:00:27 +0000
+From: =?UTF-8?B?RGFubnlGdXM=?=<guerfupe@mail.ru>
+Reply-To: =?UTF-8?B?RGFubnlGdXM=?=<guerfupe@mail.ru>
+Return-Path: guerfupe@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_4a271db40f965c9c40d1672d04f9c342"
+Message-Id: <E1w3dD1-0000000HI4w-30yG@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_4a271db40f965c9c40d1672d04f9c342
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Аппарат газированной воды «Байкал» (АПВ-100) 
+С него идёт очень много запросов — как если бы вы разом открывали десятки вкладок или слишком часто обновляли страницу https://vendavtomat.ru/lapki_k28
+ 
+Уже вовсю идет сезон продаж прохладительных напитков https://vendavtomat.ru/siropy-dlya-avtomatov-gazirovannoj-vody?product_id=71
+  Газированная вода – одно из самых популярнейших средств утоления жажды в жаркие дни https://vendavtomat.ru/napolnitel_mekhanicheskih_avtomatov/zhevatelnaya_rezinka/zhevatelnaya_rezinka_Marshmellou_23mm
+  Она бодрит, освежает и порой, можно сказать, возвращает к жизни после прогулок под солнцем, поездок в городском транспорте и трудовых будней https://vendavtomat.ru/zhevatelnaya_rezinka/napolnitel_mekhanicheskih_avtomatov/igrushki_dlya_kapsul_28_34_mm/zhivotnye
+  Но люди, которые занимаются вендингом, знают, что автоматы газированной воды не только помогают утолить жажду, но и являются прекрасной идеей для перспективного и успешного бизнеса! 
+Выдача охлажденной воды https://vendavtomat.ru/index.php?route=product/product&product_id=73
+  Выдача охлажденной газированной воды https://vendavtomat.ru/index.php?route=product/manufacturer/info&manufacturer_id=23
+ 
+Автомат газированной воды Бриз СЭ предназначен для обеспечения питьевого режима на предприятиях, в том числе в условиях "горячих" цехов https://vendavtomat.ru/index.php?route=account/register
+ 
+Автоматы газированной воды для приготовления и порционной выдачи газированных напитков (обеспечение питьевого режима на предприятиях), выпускаются отечественной промышленностью более 40 лет https://vendavtomat.ru/index.php?route=product/manufacturer/info&manufacturer_id=11
+  За это время накоплен большой опыт по их эксплуатации, техническому обслуживанию и ремонту https://vendavtomat.ru/napolnitel_mekhanicheskih_avtomatov/zhevatelnaya_rezinka
+ 
+
+------=_NextPart_4a271db40f965c9c40d1672d04f9c342--
+

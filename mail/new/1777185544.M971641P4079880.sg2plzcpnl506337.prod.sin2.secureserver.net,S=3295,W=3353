@@ -1,0 +1,58 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 5r9hOQiz7WkIQT4Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 25 Apr 2026 23:39:04 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 25 Apr 2026 23:39:04 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wGt8y-0000000H7MG-2uhI
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 25 Apr 2026 23:39:04 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wGt8y-0000000H7MA-2kXF@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wGt8y-0000000H7MG-2uhI@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 25 Apr 2026 23:39:04 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?VmljdG9ySWNvbm8nZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Sun, 26 Apr 2026 06:39:04 +0000
+From: =?UTF-8?B?VmljdG9ySWNvbm8=?=<ivandamopo@mail.ru>
+Reply-To: =?UTF-8?B?VmljdG9ySWNvbm8=?=<ivandamopo@mail.ru>
+Return-Path: ivandamopo@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_f964fb66b0d5b1971d4d5336368026c2"
+Message-Id: <E1wGt8y-0000000H7MA-2kXF@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_f964fb66b0d5b1971d4d5336368026c2
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+
+3) Период остеоинтеграции: приживление имплантата в кости обычно занимает от 2 до 6 месяцев https://rudentordu.com/treatments/implantatsiya.html
+ 
+Такой подход повышает долговечность реставраций и помогает получить стабильный, предсказуемый эстетический результат https://rudentordu.com/treatments/skulovye-implantaty.html
+ 
+Сохранение собственного зуба почти всегда приоритетнее удаления, потому что помогает сохранить естественную нагрузку, прикус и анатомию зубного ряда https://rudentordu.com/contact.html
+ 
+После приживления на имплантат фиксируются коронки, мосты или протезы https://rudentordu.com/about.html
+  В результате восстанавливаются функция жевания, эстетика улыбки и уверенность в повседневной жизни https://rudentordu.com/
+ 
+
+
+------=_NextPart_f964fb66b0d5b1971d4d5336368026c2--
+

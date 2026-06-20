@@ -1,0 +1,60 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id sMtfLsdrw2kQlgsAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 24 Mar 2026 21:59:51 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 24 Mar 2026 21:59:51 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w5GLP-00000003BwL-2ibI
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 24 Mar 2026 21:59:51 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w5GLP-00000003BwE-2W8s@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w5GLP-00000003BwL-2ibI@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 24 Mar 2026 21:59:51 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWFya3VzZ29uJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Wed, 25 Mar 2026 04:59:51 +0000
+From: =?UTF-8?B?TWFya3VzZ29u?=<profconbu_64@mail.ru>
+Reply-To: =?UTF-8?B?TWFya3VzZ29u?=<profconbu_64@mail.ru>
+Return-Path: profconbu_64@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_ff1d873afced7a5f607c50bd5911f695"
+Message-Id: <E1w5GLP-00000003BwE-2W8s@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_ff1d873afced7a5f607c50bd5911f695
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Уникальные дизайнерские решения: 
+Примеры работ https://skyprofi.ru/svetovye-linii-na-natyazhnom-potolke/
+ 
+Скрытый карниз в зале 12 м2 https://skyprofi.ru/besshchelevoj-natyazhnoj-potolok/
+ 
+Что вместо бельгийских натяжных потолков вам скорее всего привезут китайские, см https://skyprofi.ru/gotovie-reshenia/
+  подробно тут https://skyprofi.ru/stati/chernyj-natjazhnoj-potolok/
+  Что вместо, когда-то шикарных немецких потолков Pongs, к вам приедут вполне качественные, но тоже китайские потолки, которые вам продадут по цене, тех самых дорогущих Pongs https://skyprofi.ru/uslugi/remont-natyazhnyx-potolkov/
+ 
+Тканевые потолки https://skyprofi.ru/natyazhnye-potolki-pvkh/satinovye/
+ 
+В нашем Шоу Руме представлены все самые современные тренды натяжных потолков: Трековые светильники, Парящий потолок, Световые линии Flexy, ПК-14, EuroKRAAB, Щелевой диффузор (вытяжка), Slott-Parsek, Slott 80, Трек SWG, Люк, Магнитные решетки и многое другое https://skyprofi.ru/faq/pochemu-u-menya-provislo-polotno-natyazhnogo-potolka-eto-brak/
+ 
+
+------=_NextPart_ff1d873afced7a5f607c50bd5911f695--
+

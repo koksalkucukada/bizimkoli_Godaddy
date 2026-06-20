@@ -1,0 +1,57 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id XGh4HUsi+GmFSyoAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sun, 03 May 2026 21:36:27 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sun, 03 May 2026 21:36:27 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wJl2h-0000000Bd4w-02iy
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sun, 03 May 2026 21:36:27 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wJl2g-0000000Bd4o-47Ga@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wJl2h-0000000Bd4w-02iy@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sun, 03 May 2026 21:36:27 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?VmljdG9ySWNvbm8nZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Mon, 04 May 2026 04:36:26 +0000
+From: =?UTF-8?B?VmljdG9ySWNvbm8=?=<ivandamopo@mail.ru>
+Reply-To: =?UTF-8?B?VmljdG9ySWNvbm8=?=<ivandamopo@mail.ru>
+Return-Path: ivandamopo@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_9396427e9f94017408c1df2d5ab7df66"
+Message-Id: <E1wJl2g-0000000Bd4o-47Ga@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_9396427e9f94017408c1df2d5ab7df66
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+
+Почему стоит выбрать имплантацию 
+Надежная фиксация и устойчивость при жевании https://rudentordu.com/press-digital-dentistry-uk-office.html
+ 
+Больно накусывать даже мягкую пищу https://rudentordu.com/
+ 
+Такой подход повышает долговечность реставраций и помогает получить стабильный, предсказуемый эстетический результат https://rudentordu.com/treatments/gollivudskaya-ulybka.html
+ 
+Первые дни рекомендуется мягкая пища https://rudentordu.com/treatments/metod-all-on-4-5-6.html
+ 
+
+------=_NextPart_9396427e9f94017408c1df2d5ab7df66--
+

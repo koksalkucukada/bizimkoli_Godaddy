@@ -1,0 +1,54 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 2KihHsvws2kjRQgAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Fri, 13 Mar 2026 04:11:07 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Fri, 13 Mar 2026 04:11:07 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w10Q7-00000002HOj-1jW1
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Fri, 13 Mar 2026 04:11:07 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w10Q7-00000002HOY-1etR@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w10Q7-00000002HOj-1jW1@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Fri, 13 Mar 2026 04:11:07 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?RGlyZWN0b3IgIEEuIEdvbGRpbmcnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Fri, 13 Mar 2026 11:11:07 +0000
+From: =?UTF-8?B?RGlyZWN0b3IgIEEuIEdvbGRpbmc=?=<exchangebureau@yahoo.com>
+Reply-To: =?UTF-8?B?RGlyZWN0b3IgIEEuIEdvbGRpbmc=?=<exchangebureau@yahoo.com>
+Return-Path: exchangebureau@yahoo.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_efe2a0e7c8bf3b5921ac4163f5e8ef55"
+Message-Id: <E1w10Q7-00000002HOY-1etR@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_efe2a0e7c8bf3b5921ac4163f5e8ef55
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Under corporate mandate, I’m pleased to propose a potential collaboration to manage a significant cash for investment in your company or project financing at a flexible and competitive rate. As you may well be aware, this is necessitated due to the growing global sanctions and the need for our clientele of  High Net Worth Individuals in Russia, Ukraine, China and Middle East to Diversify, As a funds manager i am open to further discussion and disclosure. 
+Please feel free to contact me directly, confidentiality rule applies. 
+ 
+Best regards, 
+Director  A. Golding 
+Funds Manager 
+ 
+Email: infinityexchange24@gmail.com
+------=_NextPart_efe2a0e7c8bf3b5921ac4163f5e8ef55--
+

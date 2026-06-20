@@ -1,0 +1,418 @@
+AWSTATS DATA FILE 7.8 (build 20200416)
+# If you remove this file, all statistics for date 202404 will be lost/reset.
+# Last config file used to build this data file was /home/l4u55nh5f85p/tmp/awstats/awstats.bizimkoli.com.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2014                
+POS_TIME 2683                
+POS_VISITOR 12421               
+POS_DAY 13563               
+POS_DOMAIN 3449                
+POS_LOGIN 3829                
+POS_ROBOT 3984                
+POS_WORMS 4948                
+POS_EMAILSENDER 5079                
+POS_EMAILRECEIVER 5222                
+POS_SESSION 14088               
+POS_SIDER 14245               
+POS_FILETYPES 5357                
+POS_DOWNLOADS 5541                
+POS_OS 5589                
+POS_BROWSER 5752                
+POS_SCREENSIZE 6094                
+POS_UNKNOWNREFERER 6168                
+POS_UNKNOWNREFERERBROWSER 6280                
+POS_ORIGIN 6387                
+POS_SEREFERRALS 6520                
+POS_PAGEREFS 6664                
+POS_SEARCHWORDS 6812                
+POS_KEYWORDS 6964                
+POS_MISC 2347                
+POS_ERRORS 7023                
+POS_CLUSTER 3685                
+POS_SIDER_404 7138                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20240501001914 146 31859 11948534310490
+FirstTime 0
+LastTime 20240430145518
+LastUpdate 20240501051041 146 0 145 0 0
+TotalVisits 20                  
+TotalUnique 17                  
+MonthHostsKnown 0                   
+MonthHostsUnknown 34                  
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+RealPlayerSupport 0 0 0
+JavascriptDisabled 0 0 0
+TotalMisc 0 0 0
+DirectorSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+JavaEnabled 0 0 0
+AddToFavourites 0 0 0
+PDFSupport 0 0 0
+FlashSupport 0 0 0
+QuickTimeSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 1 5 53613 453 507 11628
+1 0 2 17697 424 484 1402
+2 1 2 15293 234 290 51906
+3 0 3 32156 297 342 223281
+4 0 1 43092 277 315 2750
+5 0 2 49778 351 391 12817
+6 0 1 4149 205 251 27332
+7 0 1 7143 236 289 160933
+8 0 0 0 260 307 247238
+9 0 3 67078 244 295 4195
+10 11 14 91548 191 367 42435
+11 15 22 412876 816 880 212191
+12 0 5 66585 434 476 8510
+13 1 4 100563 218 258 4385
+14 1 6 110858 215 273 36602
+15 1 16 152718 305 366 42003
+16 0 3 40456 335 383 52308
+17 0 1 42763 189 243 16183
+18 0 2 20794 216 284 3315
+19 40 41 64591 338 410 16852
+20 0 2 36358 712 765 8191
+21 0 3 82773 362 405 50652
+22 0 2 85174 242 302 18164
+23 0 6 49776 212 265 8728
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 13
+us 46 59 267074
+ua 9 9 13806
+ru 6 6 9264
+kz 2 2 3108
+zz 2 2 3068
+nl 1 1 1534
+at 1 1 1534
+ro 1 1 1534
+gr 1 1 1534
+ch 1 1 1534
+in 1 1 1534
+sg 0 47 1194158
+cn 0 16 148150
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 23
+DotBot/ 628 15072 20240430232327 628
+bot[\s_+:,\.\;\/\\-] 164 860240 20240430220114 136
+MJ12bot/ 95 2280 20240428044413 95
+unknown 77 1848 20240430082330 77
+AhrefsBot/ 44 1232 20240429155733 44
+zoominfobot 22 528 20240429114557 22
+SemrushBot/ 14 336 20240402103201 14
+bingbot/ 13 54342 20240427134209 11
+Googlebot/ 12 105819 20240428223032 5
+nutch 8 224 20240430232029 8
+SeznamBot/ 7 168 20240428183749 7
+BLEXBot/ 6 144 20240409111240 6
+Go\-http\-client/ 4 96 20240430170242 4
+seek 4 96 20240402121639 4
+nbot 4 42889 20240423160712 3
+CCBot/ 3 84 20240419171736 3
+netEstate[\x20]NE[\x20]Crawler 3 72 20240424075534 3
+facebookexternalhit/ 2 4173 20240407122824 1
+robot 2 48 20240430190403 2
+Applebot/ 1 24 20240416105103 1
+Sogou[\x20]web[\x20]spider/ 1 24 20240418020310 1
+SafeDNSBot 1 24 20240428145516 1
+link 1 24 20240413201230 1
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 7
+jpg 41 843894 0 0
+png 8 57144 0 0
+js 13 416869 0 0
+jpeg 8 140680 0 0
+php 45 71791 0 0
+html 26 39884 0 0
+css 6 77570 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 8
+linuxubuntu 46 41
+win8 1 1
+win7 2 0
+win10 68 1
+macosx8 1 1
+Unknown 2 0
+macosx11 1 1
+winlong 26 26
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 15
+msie11.0 1 1
+firefox72.0 4 0
+firefox28.0 41 40
+chrome78.0.1312.213 47 0
+chrome103.0.0.0 1 0
+chrome49.0.2647.81 1 1
+chrome52.0.2782.2 1 1
+chrome58.0.3029.110 2 0
+Unknown 2 0
+chrome27.0.1453.116 2 0
+chrome52.0.2784.32 1 1
+firefox34.0 26 26
+chrome117.0.0.0 4 0
+chrome107.0.0.0 13 0
+msie8.0 1 1
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 1
+claudebot 20240418041721
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 1
+claudebot 20240418041721
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 71 147
+From1 0 0
+From2 0 0
+From3 0 0
+From4 0 0
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 0
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 0
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 3
+301 3 705
+404 105 171599
+302 7914 1910
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 70
+/cift-oluklu-standart-koli/catalog/view/javascript/jquery/colorbox/colorbox.css 1 -
+/view/javascript/jquery/nivo-slider/jquery.nivo.slider.pack.js 5 -
+/haz%C4%B1r-oluklu-koli/cift-oluklu-kraft-koli/catalog/view/javascript/jquery/ui/themes/ui-lightness/jquery-ui-1.8.16.custom.css 1 -
+/haz%C4%B1r-oluklu-koli/cift-oluklu-kraft-koli/image/garanti.jpg 1 -
+/haz%C4%B1r-oluklu-koli/catalog/view/javascript/jquery/colorbox/jquery.colorbox-min.js 1 -
+/ftp-sync.json 1 -
+/haz%C4%B1r-oluklu-koli/catalog/view/javascript/jquery/ui/themes/ui-lightness/jquery-ui-1.8.16.custom.css 1 -
+/.well-known/pki-validation/about.php 4 -
+/.sftp.json 1 -
+/haz%C4%B1r-oluklu-koli/cift-oluklu-standart-koli/image/garanti.jpg 1 -
+/haz%C4%B1r-oluklu-koli/catalog/view/javascript/jquery/ui/jquery-ui-timepicker-addon.js 1 -
+/wp-content/plugins/backup-backup/modules/gdrivebanner/assets/css/styles.css 1 -
+/sftp-config.json 2 -
+/view/theme/default/stylesheet/ie7.css 1 -
+/wp-content/plugins/user-registration/assets/css/user-registration.css 2 -
+/haz%C4%B1r-oluklu-koli/catalog/view/javascript/common.js 1 -
+/wp-includes/js/jquery/jquery.min.js 2 -
+/cift-oluklu-standart-koli/catalog/view/javascript/jquery/tabs.js 1 -
+/haz%C4%B1r-oluklu-koli/cift-oluklu-kraft-koli/catalog/view/javascript/jquery/jquery-1.7.1.min.js 1 -
+/cift-oluklu-standart-koli/catalog/view/javascript/jquery/jquery-1.7.1.min.js 1 -
+/haz%C4%B1r-oluklu-koli/cift-oluklu-kraft-koli/catalog/view/javascript/common.js 1 -
+/misc/drupal.js 2 -
+/.vscode/sftp.json 2 -
+/haz%C4%B1r-oluklu-koli/cift-oluklu-kraft-koli/catalog/view/theme/default/stylesheet/stylesheet.css 1 -
+/misc/ajax.js 1 -
+/haz%C4%B1r-oluklu-koli/cift-oluklu-standart-koli/catalog/view/javascript/jquery/ui/jquery-ui-1.8.16.custom.min.js 1 -
+/haz%C4%B1r-oluklu-koli/catalog/view/theme/default/stylesheet/stylesheet.css 1 -
+/.vscode/ftp-sync.json 1 -
+/cift-oluklu-standart-koli/catalog/view/javascript/jquery/colorbox/jquery.colorbox-min.js 1 -
+/core/misc/drupal.js 2 -
+/haz%C4%B1r-oluklu-koli/cift-oluklu-standart-koli/catalog/view/javascript/jquery/tabs.js 1 -
+/haz%C4%B1r-oluklu-koli/catalog/view/javascript/jquery/jquery-1.7.1.min.js 1 -
+/cift-oluklu-standart-koli/catalog/view/javascript/common.js 1 -
+/cift-oluklu-standart-koli/image/garanti.jpg 1 -
+/cift-oluklu-standart-koli/catalog/view/javascript/jquery/ui/jquery-ui-timepicker-addon.js 1 -
+/view/javascript/DD_belatedPNG_0.0.8a-min.js 4 -
+/haz%C4%B1r-oluklu-koli/cift-oluklu-standart-koli/catalog/view/javascript/jquery/colorbox/jquery.colorbox-min.js 1 -
+/view/javascript/common.js 5 -
+/haz%C4%B1r-oluklu-koli/cift-oluklu-standart-koli/catalog/view/theme/default/stylesheet/stylesheet.css 1 -
+/.sftp-config.json 1 -
+/wp-content/plugins/royal-elementor-addons/assets/js/modal-popups.min.js 2 -
+/wp-content/plugins/miniorange-malware-protection/includes/js/phone.js 2 -
+/wp-includes/js/jquery/jquery.js 7 -
+/haz%C4%B1r-oluklu-koli/cift-oluklu-standart-koli/catalog/view/javascript/common.js 1 -
+/view/javascript/jquery/ui/jquery-ui-1.8.16.custom.min.js 3 -
+/wp-content/plugins/user-registration/assets/js/frontend/ur-login.js 2 -
+/haz%C4%B1r-oluklu-koli/cift-oluklu-standart-koli/catalog/view/javascript/jquery/ui/themes/ui-lightness/jquery-ui-1.8.16.custom.css 1 -
+/wp-content/plugins/woocommerce-products-filter/js/plainoverlay/plainoverlay.jquery.json 1 -
+/cift-oluklu-standart-koli/catalog/view/theme/default/stylesheet/stylesheet.css 1 -
+/haz%C4%B1r-oluklu-koli/cift-oluklu-standart-koli/catalog/view/javascript/jquery/colorbox/colorbox.css 1 -
+/haz%C4%B1r-oluklu-koli/cift-oluklu-kraft-koli/catalog/view/javascript/jquery/ui/jquery-ui-timepicker-addon.js 1 -
+/haz%C4%B1r-oluklu-koli/cift-oluklu-kraft-koli/catalog/view/javascript/jquery/colorbox/jquery.colorbox-min.js 1 -
+/cift-oluklu-standart-koli/catalog/view/javascript/jquery/ui/jquery-ui-1.8.16.custom.min.js 1 -
+/haz%C4%B1r-oluklu-koli/cift-oluklu-standart-koli/catalog/view/javascript/jquery/ui/jquery-ui-timepicker-addon.js 1 -
+/cift-oluklu-standart-koli/catalog/view/javascript/jquery/ui/themes/ui-lightness/jquery-ui-1.8.16.custom.css 1 -
+/haz%C4%B1r-oluklu-koli/catalog/view/javascript/jquery/ui/jquery-ui-1.8.16.custom.min.js 1 -
+/.ftp-sync.json 1 -
+/.well-known/pki-validation/colors/ 1 -
+/haz%C4%B1r-oluklu-koli/cift-oluklu-standart-koli/catalog/view/javascript/jquery/jquery-1.7.1.min.js 1 -
+/haz%C4%B1r-oluklu-koli/cift-oluklu-kraft-koli/catalog/view/javascript/jquery/tabs.js 1 -
+/haz%C4%B1r-oluklu-koli/catalog/view/javascript/jquery/colorbox/colorbox.css 1 -
+/haz%C4%B1r-oluklu-koli/image/garanti.jpg 2 -
+/ga.js 2 -
+/sftp.json 1 -
+/administrator/help/en-GB/toc.json 1 -
+/.well-known/pki-validation/ 1 -
+/haz%C4%B1r-oluklu-koli/cift-oluklu-kraft-koli/catalog/view/javascript/jquery/colorbox/colorbox.css 1 -
+/haz%C4%B1r-oluklu-koli/cift-oluklu-kraft-koli/catalog/view/javascript/jquery/ui/jquery-ui-1.8.16.custom.min.js 1 -
+/haz%C4%B1r-oluklu-koli/catalog/view/javascript/jquery/tabs.js 1 -
+/view/javascript/jquery/jquery-1.7.1.min.js 3 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 34
+172.210.40.137 40 41 64591 20240402191947
+37.115.237.246 9 9 13806 20240405112252
+45.12.25.128 5 5 7670 20240405102446
+5.42.100.83 3 3 4662 20240429024719
+5.252.118.211 2 2 3108 20240430145518
+23.129.64.210 1 1 1534 20240405102708
+188.172.229.15 1 1 1534 20240405112317
+185.220.101.21 1 1 1534 20240405102727
+204.137.14.92 1 1 1534 20240405102808
+144.24.197.112 1 1 1534 20240405102625
+45.141.215.88 1 1 1534 20240405112343
+185.100.85.23 1 1 1534 20240405102534
+185.220.101.8 1 1 1534 20240405112350
+195.176.3.19 1 1 1534 20240405112324
+23.155.24.6 1 1 1534 20240405112425
+185.181.61.18 1 1 1534 20240405102519
+192.42.116.18 1 1 1534 20240405112408
+14.22.11.163 0 1 7143 
+34.223.52.247 0 1 7143 
+34.221.102.70 0 1 13702 
+54.250.33.123 0 1 13702 
+3.94.180.235 0 1 4149 
+101.126.65.57 0 1 7143 
+43.255.154.30 0 47 1194158 
+3.83.204.196 0 1 13702 
+107.22.13.109 0 1 7143 
+3.138.138.144 0 1 43092 
+38.142.8.234 0 1 7143 
+14.116.239.33 0 1 13702 
+54.237.164.42 0 1 43092 
+44.222.105.67 0 1 13702 
+54.227.65.200 0 1 4053 
+34.235.159.4 0 1 22656 
+117.132.188.205 0 13 120162 
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 22
+20240401 0 3 92547 0
+20240402 40 45 151106 1
+20240403 0 2 35170 0
+20240404 0 1 42635 0
+20240405 26 29 61672 14
+20240407 0 2 6606 0
+20240408 0 3 43501 0
+20240409 0 3 49442 0
+20240410 0 2 85398 0
+20240411 0 3 22037 0
+20240414 0 2 25113 0
+20240416 0 2 47132 0
+20240417 0 1 4053 0
+20240418 0 14 163254 0
+20240420 0 1 2457 0
+20240421 0 10 447240 0
+20240422 0 1 13651 0
+20240426 2 5 46609 2
+20240427 0 9 246448 0
+20240428 1 6 51510 1
+20240429 1 1 1554 1
+20240430 1 2 8697 1
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 2
+30s-2mn 1
+0s-30s 19
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 2
+/admin/index.php 45 71791 6 6
+/admin/ 26 39884 14 14
+END_SIDER

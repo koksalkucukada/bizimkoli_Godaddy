@@ -1,0 +1,61 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id gPXSDHzfAWjmGwMAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Thu, 17 Apr 2025 22:13:32 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Thu, 17 Apr 2025 22:13:32 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.96.2)
+	id 1u5e2e-000sp3-0Q
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Thu, 17 Apr 2025 22:13:32 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1u5e2W-000sbX-1s@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - rejected by local scanning code
+Message-Id: <E1u5e2e-000sp3-0Q@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Thu, 17 Apr 2025 22:13:32 -0700
+
+A message that you sent was rejected by the local scanning code that
+checks incoming messages on this system. The following error was given:
+
+  This message was classified as SPAM and may not be delivered
+
+------ This is a copy of your message, including all the headers. ------
+
+Received: from l4u55nh5f85p by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.96.2)
+	(envelope-from <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>)
+	id 1u5e2W-000sbX-1s
+	for koksalkucukada@gmail.com;
+	Thu, 17 Apr 2025 22:13:24 -0700
+To: koksalkucukada@gmail.com
+Subject: =?UTF-8?B?WWVuaSBNw7zFn3Rlcmk=?=
+MIME-Version: 1.0
+Date: Fri, 18 Apr 2025 05:13:24 +0000
+From: =?UTF-8?B?Yml6aW1rb2xpIC0gT25saW5lIGtvbGkgbWFya2V0aW5peiE=?=<info@bizimkoli.com>
+Reply-To: =?UTF-8?B?Yml6aW1rb2xpIC0gT25saW5lIGtvbGkgbWFya2V0aW5peiE=?=<info@bizimkoli.com>
+Return-Path: info@bizimkoli.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_265b1a7a4084075f3cb6e3b53a476840"
+Message-Id: <E1u5e2W-000sbX-1s@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_265b1a7a4084075f3cb6e3b53a476840
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Yeni bir müşteri kayıt oldu:
+
+Web Sitesi: bizimkoli - Online koli marketiniz!
+Adı: TestUser
+Soyadı: TestUser
+Müşteri Grubu: Varsayılan
+Şirket: TestUser
+E-Posta: zhplnlcn@formtest.guru
+Telefon: MyName
+
+------=_NextPart_265b1a7a4084075f3cb6e3b53a476840--
+

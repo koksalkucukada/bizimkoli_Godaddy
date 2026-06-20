@@ -1,0 +1,61 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 1PwfAXWv22koOQsAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sun, 12 Apr 2026 07:43:01 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sun, 12 Apr 2026 07:43:01 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wBw1c-000000035Kz-3oTU
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sun, 12 Apr 2026 07:43:00 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wBw1c-000000035Kj-3i3p@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wBw1c-000000035Kz-3oTU@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sun, 12 Apr 2026 07:43:00 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?QWxiZXJ0aG9pdGUnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Sun, 12 Apr 2026 14:43:00 +0000
+From: =?UTF-8?B?QWxiZXJ0aG9pdGU=?=<annachusuha@mail.ru>
+Reply-To: =?UTF-8?B?QWxiZXJ0aG9pdGU=?=<annachusuha@mail.ru>
+Return-Path: annachusuha@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_ea6154ae82130571933f0e74f3894c74"
+Message-Id: <E1wBw1c-000000035Kj-3i3p@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_ea6154ae82130571933f0e74f3894c74
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+4 https://gastro-tourclub.com/gastronomicheskij-tur-v-avstriyu
+ 4 https://gastro-tourclub.com/gastrotur-v-kareliyu
+ 6 https://gastro-tourclub.com/bronirovat-gastrotur-v-stambul
+  Использовать Сайт и его Содержание в любых целях, запрещённых законодательством Российской Федерации, а также подстрекать к любой незаконной деятельности или другой деятельности, нарушающей права Сайта или других лиц https://gastro-tourclub.com/gastronomicheskij-tur-v-avstriyu
+ 
+Вторая причина https://gastro-tourclub.com/
+ 
+Туры в Африку https://gastro-tourclub.com/gastronomicheskij-tur-v-avstriyu
+ 
+Европа https://gastro-tourclub.com/gastronomicheskij-tur-v-kaliningrad
+ 
+Туры в Калининград https://gastro-tourclub.com/bronirovat-gastrotur-v-kareliyu
+ 
+Почему мы? 
+
+------=_NextPart_ea6154ae82130571933f0e74f3894c74--
+

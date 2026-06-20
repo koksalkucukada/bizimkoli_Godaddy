@@ -1,0 +1,47 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id QFrOHqqzx2lJqT4Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 28 Mar 2026 03:55:38 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 28 Mar 2026 03:55:38 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w6RKM-0000000HFIt-1g9P
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 28 Mar 2026 03:55:38 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w6RKM-0000000HFIm-1Yrp@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w6RKM-0000000HFIt-1g9P@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 28 Mar 2026 03:55:38 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?U2VyZ2V5TGVkJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Sat, 28 Mar 2026 10:55:38 +0000
+From: =?UTF-8?B?U2VyZ2V5TGVk?=<rggu@xrumgo.site>
+Reply-To: =?UTF-8?B?U2VyZ2V5TGVk?=<rggu@xrumgo.site>
+Return-Path: rggu@xrumgo.site
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_7322c5220b043af54ad70b3e125000c4"
+Message-Id: <E1w6RKM-0000000HFIm-1Yrp@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_7322c5220b043af54ad70b3e125000c4
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Двухэтажный дом из клееного бруса с мансардой — максимум пространства на минимальном пятне застройки. дом из клееного бруса Ленинградская область На участке 8-10 соток можно разместить дом 120-150 кв.м. и ещё останется место для сада. одноэтажный дом из клееного бруса Идеальный вариант для семьи с двумя-тремя детьми.
+------=_NextPart_7322c5220b043af54ad70b3e125000c4--
+

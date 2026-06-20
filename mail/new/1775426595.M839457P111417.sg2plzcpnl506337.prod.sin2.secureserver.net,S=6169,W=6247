@@ -1,0 +1,78 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id OF+MMSPc0mk5swEAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sun, 05 Apr 2026 15:03:15 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sun, 05 Apr 2026 15:03:15 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w9VYp-00000000TPw-2zCz
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sun, 05 Apr 2026 15:03:15 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w9VYp-00000000TPq-2tbh@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w9VYp-00000000TPw-2zCz@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sun, 05 Apr 2026 15:03:15 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?RWR3YXJkdmF3J2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Sun, 05 Apr 2026 22:03:15 +0000
+From: =?UTF-8?B?RWR3YXJkdmF3?=<kina3axjglime@bk.ru>
+Reply-To: =?UTF-8?B?RWR3YXJkdmF3?=<kina3axjglime@bk.ru>
+Return-Path: kina3axjglime@bk.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_fc0e255c38833d500781d9a92035068b"
+Message-Id: <E1w9VYp-00000000TPq-2tbh@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_fc0e255c38833d500781d9a92035068b
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Полипропилен – наиболее подходящий специальный материал для мобильных стендов с серой оборотной стороной, что предотвращает просвечивание изображения при подсветке с тыльной стороны https://print-classic.ru/bandanas
+  По сравнению с баннерной тканью имеет более ровную поверхность и меньшее заворачивание краев полотна, а также более насыщенные цвета печати https://print-classic.ru/paket
+ 
+Типография "Столичная печать" предлагает услуги интерьерной полиграфии https://print-classic.ru/promocodes
+  Интерьерная печать является разновидностью широкоформатной печати https://print-classic.ru/flag
+  Задача интерьерной печати – изготовление объектов широкоформатной полиграфии для жилых комнат или общественных помещений https://print-classic.ru/printbanner
+ 
+Что такое интерьерная печать и чем отличается от широкоформатной https://print-classic.ru/ties
+ 
+Баннер ламинированный Frontlit 440 г/м?;400 руб.;360 руб.;300 руб https://print-classic.ru/otzyvy
+  Баннер литой Frontlit 460 г/м?;450 руб.;405 руб.;338 руб https://print-classic.ru/cards
+  Баннер транслюцентный Backlit 510 г/м?;700 руб.;630 руб.;525 руб https://print-classic.ru/bandanas
+  Баннер литой Blackback 450 г/м?;500 руб.;450 руб.;375 руб https://print-classic.ru/corner
+  Баннер литой Blackout (одна сторона) 510 г/м?;500 руб.;450 руб.;375 руб https://print-classic.ru/bandanas
+  Пленка самоклеящаяся глянцевая, матовая, прозрачная 100 мкн.;480 руб.;432 руб.;360 руб https://print-classic.ru/printbanner
+  Пленка самоклеящаяся Backlit (транслюцентная) 100 мкн.;680 руб.;612 руб.;510 руб https://print-classic.ru/stickerprinting
+  Пленка ПЭТ Backlit 240 мкн https://print-classic.ru/stickerprinting
+  без клеевого слоя (молочная);840 руб.;756 руб.;630 руб https://print-classic.ru/corner
+  Пленка перфорированная с клеевым слоем One Way Vision 140 мкн.;780 руб.;702 руб.;585 руб https://print-classic.ru/cards
+  Холст натуральный (100% хлопок) 350 г/м?;920 руб.;828 руб.;690 руб https://print-classic.ru/outdoorstands
+  Фотообои виниловые на флизелиновой основе (фактура «мелкий песок»);900 руб.;810 руб.;675 руб https://print-classic.ru/presswall
+  Фотообои виниловые на флизелиновой основе (фактура «песок», «холст», «штукатурка» и другие, от 30 м?);1000 руб.;900 руб.;750 руб https://print-classic.ru/printingtextiles
+  Бумага Blue Back Side 115 г/м?;300 руб.;270 руб.;225 руб https://print-classic.ru/tolstovki
+  Бумага CityLight матовая 150 г/м?;400 руб.;360 руб.;300 руб https://print-classic.ru/badge
+  Фотобумага матовая, глянцевая 210 г/м?;500 руб.;450 руб.;375 руб https://print-classic.ru/poduchki
+  Ламинация пленкой 80 мкн.;150 руб./м?;130 руб./м?;110 руб./м? 
+МОСКВА, ЮВАО, ОСТАПОВСКИЙ ПРОЕЗД, Д https://print-classic.ru/flag
+  9, СТР https://print-classic.ru/bannery
+  2 https://print-classic.ru/blank
+ 
+Цены на интерьерную печать зависят от: 
+
+------=_NextPart_fc0e255c38833d500781d9a92035068b--
+

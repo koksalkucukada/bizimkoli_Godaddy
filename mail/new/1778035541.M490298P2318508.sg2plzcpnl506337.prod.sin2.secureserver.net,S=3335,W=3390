@@ -1,0 +1,55 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id mggvG1Wr+mmsYCMAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 05 May 2026 19:45:41 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 05 May 2026 19:45:41 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wKSGb-00000009j97-11on
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 05 May 2026 19:45:41 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wKSGb-00000009j90-0uZB@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wKSGb-00000009j97-11on@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 05 May 2026 19:45:41 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?R2VvcmdlTGlwJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Wed, 06 May 2026 02:45:41 +0000
+From: =?UTF-8?B?R2VvcmdlTGlw?=<vladimirliciko@mail.ru>
+Reply-To: =?UTF-8?B?R2VvcmdlTGlw?=<vladimirliciko@mail.ru>
+Return-Path: vladimirliciko@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_2e6f529a91a847de16e81b4a52120068"
+Message-Id: <E1wKSGb-00000009j90-0uZB@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_2e6f529a91a847de16e81b4a52120068
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+
+С момента основания и до наших дней компания неизменно сохраняет дух своей основательницы Кармен 
+GERMAINE de CAPUCCINI как лидер косметологического рынка предлагает более 500 наименований продуктов по уходу за лицом и телом, что позволяет удовлетворить любые потребности и ожидания клиентов, вне зависимости от бюджета, и окунуться в роскошный мир GERMAINE de CAPUCCINI https://www.germainedecapuccini.ru.com/collection/zaschita-ot-solntsa-2/product/uvlazhnyayuschiy-balzam-dlya-gub-spf20
+ 
+
+• Изысканные текстуры и ароматы: Уход за кожей с Germaine de Capuccini превращается в настоящий ритуал красоты, доставляющий истинное удовольствие https://www.germainedecapuccini.ru.com/collection/all/product/emulsiya-solntsezaschitnaya-antivozrastnaya-dlya-litsa-spf-30-timexpert-sun
+ 
+ЧТО ВЫ ПОЛУЧИТЕ, ПРИОБРЕТАЯ GERMAINE DE CAPUCCINI? 
+
+------=_NextPart_2e6f529a91a847de16e81b4a52120068--
+

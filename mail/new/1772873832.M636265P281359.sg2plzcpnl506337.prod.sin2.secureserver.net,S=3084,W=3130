@@ -1,0 +1,46 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id uIIjJGjoq2kPSwQAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sat, 07 Mar 2026 01:57:12 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sat, 07 Mar 2026 01:57:12 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1vynTE-00000001Bd4-287d
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sat, 07 Mar 2026 01:57:12 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vynTE-00000001Bcy-21S8@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vynTE-00000001Bd4-287d@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sat, 07 Mar 2026 01:57:12 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Um9kbmV5cmljJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Sat, 07 Mar 2026 08:57:12 +0000
+From: =?UTF-8?B?Um9kbmV5cmlj?=<kirvvv02@gmail.com>
+Reply-To: =?UTF-8?B?Um9kbmV5cmlj?=<kirvvv02@gmail.com>
+Return-Path: kirvvv02@gmail.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_3009532e8d1a1e73f3e3498ceec63845"
+Message-Id: <E1vynTE-00000001Bcy-21S8@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_3009532e8d1a1e73f3e3498ceec63845
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Р—РЅР°РєРѕРјР°СЏ СЃРёС‚СѓР°С†РёСЏ, РјРЅРѕРіРёРµ РЅР°С‡РёРЅР°СЋС‚ РїР°РЅРёРєРѕРІР°С‚СЊ Рё СЃРєСѓРїР°С‚СЊ СЃСЃС‹Р»РєРё, С‡С‚Рѕ С‚РѕР»СЊРєРѕ СѓСЃСѓРіСѓР±Р»СЏРµС‚ РїРѕР»РѕР¶РµРЅРёРµ. РҐРѕСЂРѕС€Р°СЏ СЃС‚Р°С‚СЊСЏ РїРѕРїР°Р»Р°СЃСЊ РёРјРµРЅРЅРѕ РїСЂРѕ С‚Рѕ, РєР°Рє РґРµР№СЃС‚РІРѕРІР°С‚СЊ Р±РµР· РїР°РЅРёРєРё РїРѕСЃР»Рµ Р°РїРґРµР№С‚РѕРІ. РђРІС‚РѕСЂ СЂР°Р·Р±РёСЂР°РµС‚, РЅР° РєР°РєРёРµ СЌР»РµРјРµРЅС‚С‹ СЃР°Р№С‚Р° (С‚РµС…РЅРёС‡РєР°, РєРѕРЅС‚РµРЅС‚, РїРѕРІРµРґРµРЅС‡РµСЃРєРёРµ) РЅСѓР¶РЅРѕ РѕР±СЂР°С‰Р°С‚СЊ РІРЅРёРјР�------=_NextPart_3009532e8d1a1e73f3e3498ceec63845--
+

@@ -1,0 +1,60 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id ONjoBnETmWmi6TkAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Fri, 20 Feb 2026 19:07:45 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Fri, 20 Feb 2026 19:07:45 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1vtcPI-0000000FxQH-4B2D
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Fri, 20 Feb 2026 19:07:45 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vtcPI-0000000FxQA-43Bo@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vtcPI-0000000FxQH-4B2D@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Fri, 20 Feb 2026 19:07:44 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWFya3VzZ29uJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Sat, 21 Feb 2026 02:07:44 +0000
+From: =?UTF-8?B?TWFya3VzZ29u?=<profconbu_64@mail.ru>
+Reply-To: =?UTF-8?B?TWFya3VzZ29u?=<profconbu_64@mail.ru>
+Return-Path: profconbu_64@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_d876c048d21ea05fd6099d16ceb57503"
+Message-Id: <E1vtcPI-0000000FxQA-43Bo@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_d876c048d21ea05fd6099d16ceb57503
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Натяжной потолок со швом Натяжной потолок без шва Натяжной потолок без шва https://skyprofi.ru/stati/natyazhnye-potolki-v-zagorodnyj-dom/
+ 
+В компании «Невадо» можно встретить разные виды натяжных потолков от производителя https://skyprofi.ru/stati/vidy-natyazhnyx-potolkov/
+  Классикой потолочного пространства являются ПВХ полотна https://skyprofi.ru/faq/
+  Матовые, глянцевые и сатиновые потолки покорят своим разнообразием: более двухсот цветов и фактур https://skyprofi.ru/potolki-v-rajonax/natyazhnye-potolki-v-krasnogvardejskom-rajone/
+ 
+Почему выгодно купить натяжной потолок компании «Мастер БОБР» в Санкт-Петербурге? 
+Расчет стоимости потолка фиксируется в договоре и в процессе монтажа не изменится https://skyprofi.ru/natyazhnye-potolki-zvezdnoe-nebo/
+ 
+Классический https://skyprofi.ru/gotovie-reshenia/
+ 
+Наши дружелюбные менеджеры с огромным удовольствием ответят на возникшие вопросы https://skyprofi.ru/stati/tkanevye-potolki-plyusy-minusy/
+ 
+
+------=_NextPart_d876c048d21ea05fd6099d16ceb57503--
+

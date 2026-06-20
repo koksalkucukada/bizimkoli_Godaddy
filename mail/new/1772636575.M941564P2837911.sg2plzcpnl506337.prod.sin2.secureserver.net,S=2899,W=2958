@@ -1,0 +1,59 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id AEvcN59JqGmXTSsAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 04 Mar 2026 08:02:55 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 04 Mar 2026 08:02:55 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1vxnkV-0000000BuKH-3Umv
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 04 Mar 2026 08:02:55 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vxnkV-0000000BuK3-3GxA@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vxnkV-0000000BuKH-3Umv@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 04 Mar 2026 08:02:55 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Q3JhaWdyYWYnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Wed, 04 Mar 2026 15:02:55 +0000
+From: =?UTF-8?B?Q3JhaWdyYWY=?=<valerakimuvo@mail.ru>
+Reply-To: =?UTF-8?B?Q3JhaWdyYWY=?=<valerakimuvo@mail.ru>
+Return-Path: valerakimuvo@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_837699a17b997897a6bf33d27928f2bc"
+Message-Id: <E1vxnkV-0000000BuK3-3GxA@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_837699a17b997897a6bf33d27928f2bc
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Гарантия лучшей цены https://stosastudio.ru/catalog/kuhni-capri/
+ 
+Гарантия лучшей цены https://stosastudio.ru/italyanskie-kuhni-na-zakaz-kak-vybrat/
+ 
+Только оригинальная продукция от итальянских фабрик — мебель производится именно под вас и ваши пожелания https://stosastudio.ru/kak-sdelat-kuhnyu-v-retro-stile/
+ 
+Моя учетная запись https://stosastudio.ru/iskra-tvorchestva-v-oformlenii-interera-yarkij-fartuk-v-temnoj-kuhne/
+ 
+Фабрика Tessarolo https://stosastudio.ru/italyanskie-kuhni-iz-naturalnogo-dereva-krasota-i-funktsionalnost/
+ 
+Tessarolo, Италия, современный стиль На заказ https://stosastudio.ru/catalog/page/7/
+ 
+
+------=_NextPart_837699a17b997897a6bf33d27928f2bc--
+

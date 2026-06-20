@@ -1,0 +1,65 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id wCf3AomfUmmdDTwAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Mon, 29 Dec 2025 08:34:33 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Mon, 29 Dec 2025 08:34:33 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.98.2)
+	id 1vaFGS-0000000GWb4-40y5
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Mon, 29 Dec 2025 08:34:33 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vaFGS-0000000GWay-3vrv@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vaFGS-0000000GWb4-40y5@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Mon, 29 Dec 2025 08:34:32 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Um9iZXJ0QWdlZ2UnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Mon, 29 Dec 2025 15:34:32 +0000
+From: =?UTF-8?B?Um9iZXJ0QWdlZ2U=?=<elizabethhammett2022@salpingomyu.ru>
+Reply-To: =?UTF-8?B?Um9iZXJ0QWdlZ2U=?=<elizabethhammett2022@salpingomyu.ru>
+Return-Path: elizabethhammett2022@salpingomyu.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_f7d68d5fd1b7f3462ebd95bc833cc558"
+Message-Id: <E1vaFGS-0000000GWay-3vrv@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_f7d68d5fd1b7f3462ebd95bc833cc558
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+В пятницу премьер-министр Бельгии Барт де Вевер направил 
+Еврокомиссии письмо, в котором предупредил, 
+блекспрут официальный 
+что поспешная реализация плана по использованию 
+российских активов разрушит шансы на потенциальное 
+bs2 
+мирное соглашение. Ранее он не раз отмечал, 
+что его стране нужны конкретные и надежные гарантии 
+блекспрут официальный 
+от членов Евросоюза, если они хотят выделить 
+Киеву кредит из суверенных средств другой страны. 
+ 
+ 
+ 
+ 
+ 
+https://www-bs2best.at 
+ 
+блекспрут сайт
+------=_NextPart_f7d68d5fd1b7f3462ebd95bc833cc558--
+

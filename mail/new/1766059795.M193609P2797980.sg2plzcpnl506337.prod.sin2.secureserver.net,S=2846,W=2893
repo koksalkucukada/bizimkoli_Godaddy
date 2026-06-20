@@ -1,0 +1,47 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id sJccChPvQ2mcsSoAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Thu, 18 Dec 2025 05:09:55 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Thu, 18 Dec 2025 05:09:55 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.98.2)
+	id 1vWCpP-0000000Bjxm-0GuT
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Thu, 18 Dec 2025 05:09:55 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vWCpP-0000000Bjxg-0AgJ@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vWCpP-0000000Bjxm-0GuT@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Thu, 18 Dec 2025 05:09:55 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Um9kbmV5Vm9pa2UnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Thu, 18 Dec 2025 12:09:54 +0000
+From: =?UTF-8?B?Um9kbmV5Vm9pa2U=?=<xrumer@theboysofriverside.com>
+Reply-To: =?UTF-8?B?Um9kbmV5Vm9pa2U=?=<xrumer@theboysofriverside.com>
+Return-Path: xrumer@theboysofriverside.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_6fea960a465f214b507605b41d4c4652"
+Message-Id: <E1vWCpP-0000000Bjxg-0AgJ@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_6fea960a465f214b507605b41d4c4652
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+mostbet-super.ru — это не просто игровая платформа, это международный лидер, которому доверяют миллионы. Мы предлагаем безупречное сочетание классических азартных развлечений и передовых возможностей для ставок на спорт, обеспечивая высокий уровень безопасности и честности для каждого пользователя. Наша миссия — предоставить премиальный игровой опыт, доступный в любое время и в любом месте.
+------=_NextPart_6fea960a465f214b507605b41d4c4652--
+

@@ -1,0 +1,57 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id WBXVMAT3d2mIYDcAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Mon, 26 Jan 2026 16:21:40 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Mon, 26 Jan 2026 16:21:40 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vkVts-0000000FF10-3589
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Mon, 26 Jan 2026 16:21:40 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vkVts-0000000FF0t-2yTx@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vkVts-0000000FF10-3589@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Mon, 26 Jan 2026 16:21:40 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?UXVpeG1yb3B1c2FjdCdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Mon, 26 Jan 2026 23:21:40 +0000
+From: =?UTF-8?B?UXVpeG1yb3B1c2FjdA==?=<quixmrop@smallbutnaughty.com>
+Reply-To: =?UTF-8?B?UXVpeG1yb3B1c2FjdA==?=<quixmrop@smallbutnaughty.com>
+Return-Path: quixmrop@smallbutnaughty.com
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_acfe6dbafc640676e71f393d461c0c07"
+Message-Id: <E1vkVts-0000000FF0t-2yTx@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_acfe6dbafc640676e71f393d461c0c07
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Yo, buddy, I recently found something so cool, I had to drop my sandwich and tell you. 
+ 
+This creation is a pixel miracle. It’s packed with wild visuals, next-level thinking, and just the right amount of interface wizardry. 
+ 
+Still don’t believe me? Alright, go look right on this link! 
+ 
+Need more hype? Fine. Imagine a caffeinated unicorn dreamed of a site after reading memes. That’s the chaos this beauty gives. 
+ 
+So don’t be shy, and tattoo the link. Because real talk, this is worth it. 
+ 
+That’s it.
+------=_NextPart_acfe6dbafc640676e71f393d461c0c07--
+

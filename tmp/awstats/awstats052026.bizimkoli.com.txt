@@ -1,0 +1,479 @@
+AWSTATS DATA FILE 8.0 (build 20240604)
+# If you remove this file, all statistics for date 202605 will be lost/reset.
+# Last config file used to build this data file was /home/l4u55nh5f85p/tmp/awstats/awstats.bizimkoli.com.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2085                
+POS_TIME 2768                
+POS_VISITOR 6987                
+POS_DAY 8428                
+POS_DOMAIN 3467                
+POS_LOGIN 3808                
+POS_ROBOT 3963                
+POS_WORMS 4129                
+POS_EMAILSENDER 4260                
+POS_EMAILRECEIVER 4403                
+POS_SESSION 8709                
+POS_FILESIZE 19606               
+POS_REQUESTTIME 19730               
+POS_SIDER 8867                
+POS_FILETYPES 4538                
+POS_DOWNLOADS 4674                
+POS_OS 4722                
+POS_BROWSER 4863                
+POS_SCREENSIZE 5069                
+POS_UNKNOWNREFERER 5143                
+POS_UNKNOWNREFERERBROWSER 5435                
+POS_ORIGIN 5555                
+POS_SEREFERRALS 5691                
+POS_PAGEREFS 5835                
+POS_SEARCHWORDS 5983                
+POS_KEYWORDS 6135                
+POS_MISC 2431                
+POS_ERRORS 6194                
+POS_CLUSTER 3664                
+POS_SIDER_404 6306                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20260510045738 152 36018 27694534053337
+FirstTime 20260501001108
+LastTime 20260510043026
+LastUpdate 20260510054006 152 0 152 0 0
+TotalVisits 109                 
+TotalUnique 35                  
+MonthHostsKnown 0                   
+MonthHostsUnknown 35                  
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+PDFSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+QuickTimeSupport 0 0 0
+TotalMisc 0 0 0
+JavaEnabled 0 0 0
+AddToFavourites 0 15 0
+RealPlayerSupport 0 0 0
+FlashSupport 0 0 0
+DirectorSupport 0 0 0
+JavascriptDisabled 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 22 22 15153 46 54 16273
+1 0 0 0 41 50 14823
+2 2 2 13809 45 59 17465
+3 31 31 9094 136 143 41480
+4 3 3 20758 59 67 19683
+5 0 0 0 44 51 14868
+6 20 20 15058 34 39 11575
+7 0 0 0 719 723 224374
+8 1 1 7003 55 58 17131
+9 18 18 1152 44 46 13786
+10 0 0 0 33 37 11132
+11 0 0 0 50 53 11769
+12 18 18 1152 71 75 16124
+13 1 1 6869 65 69 14383
+14 0 0 0 45 49 14919
+15 19 19 8073 50 56 28155
+16 1 1 6881 52 58 15398
+17 3 3 7168 40 44 19939
+18 18 18 1152 31 33 10006
+19 3 3 20754 39 43 12946
+20 1 1 6951 60 62 26013
+21 21 21 21772 48 51 15124
+22 3 3 20757 31 32 9929
+23 0 0 0 56 63 17940
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 10
+sg 148 148 9472
+us 18 18 70040
+jp 6 6 41485
+cn 3 3 20700
+zz 2 2 174
+ca 2 2 214
+ie 2 2 13759
+ru 2 2 13760
+nl 1 1 7003
+no 1 1 6949
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 1
+PetalBot 4 28164 20260508205440 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 4
+php 13 90073 0 0
+html 12 76098 0 0
+Unknown 159 10449 0 0
+xml 1 6936 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 6
+Unknown 160 160
+macosx10 1 1
+win7 2 2
+win8.1 3 3
+win10 10 10
+ios_iphone 9 9
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 8
+chrome88.0.4240.193 2 2
+mozilla 13 13
+chrome103.0.5060.114 4 4
+Unknown 148 148
+safari13.0.3 9 9
+chrome130.0.0.0 5 5
+chrome131.0.0.0 1 1
+chrome103.0.0.0 3 3
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 3
+Mozilla/5.0_(compatible;_SecurityResearch/1.0;_) 20260508175233
+Mozilla/5.0_(compatible;_Let's_Encrypt_validation_server;__https://www.letsencrypt.org) 20260503031200
+Cpanel-HTTP-Client/1.0 20260510031107
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 1
+Cpanel-HTTP-Client/1.0 20260510031107
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 172 172
+From1 0 0
+From2 0 0
+From3 0 0
+From4 13 13
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 0
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 0
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 3
+301 1984 567565
+404 9 15291
+400 3 0
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 9
+/.well-known/pki-validation/admin.php 1 -
+/.well-known/pki-validation/1.php 1 -
+/.well-known/pki-validation/mariju.php 1 -
+/.well-known/pki-validation/index.php 1 -
+/.well-known/pki-validation/class_api.php 1 -
+/.well-known/pki-validation/ 1 -
+/.well-known/pki-validation/2index.php 1 -
+/.well-known/pki-validation/install.php 1 -
+/.well-known/pki-validation/moon.php 1 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 35
+43.255.154.30 148 148 9472 20260510031107
+130.12.180.31 2 2 214 20260508175233
+154.18.239.42 2 2 13873 20260509005057
+89.124.96.216 2 2 13759 20260509065146
+43.153.67.21 1 1 6870 20260508190900
+101.33.81.73 1 1 6881 20260508165557
+43.135.142.7 1 1 6944 20260509031645
+43.166.134.47 1 1 6860 20260509020440
+64.31.3.126 1 1 7068 20260509064603
+65.109.81.157 1 1 6958 20260508222108
+23.178.112.212 1 1 87 20260503031200
+216.81.245.39 1 1 6869 20260509135955
+106.54.62.156 1 1 6945 20260508191343
+52.34.227.84 1 1 87 20260503031200
+31.169.53.2 1 1 6949 20260509023828
+43.164.192.151 1 1 6951 20260509202916
+18.136.201.17 1 1 87 20260503031200
+43.153.10.13 1 1 6904 20260509215314
+52.74.154.194 1 1 87 20260503031200
+23.178.112.213 1 1 87 20260503031159
+13.63.131.194 1 1 87 20260503031200
+64.31.20.22 1 1 6993 20260509222655
+54.188.238.90 1 1 87 20260503031200
+35.180.172.183 1 1 6939 20260509190355
+176.211.201.61 1 1 6954 20260508171620
+65.21.10.55 1 1 6954 20260510043026 20260510043026 /index.php
+13.63.126.102 1 1 87 20260503031200
+176.62.84.192 1 1 6806 20260508225725
+3.142.219.225 1 1 87 20260503031200
+65.21.10.23 1 1 6842 20260508211823
+3.149.9.151 1 1 87 20260503031200
+43.153.96.79 1 1 6956 20260510042458 20260510042458 /
+49.235.136.28 1 1 6874 20260509213424
+45.74.3.87 1 1 6848 20260510042107 20260510042107 /index.php
+192.42.116.57 1 1 7003 20260509081454
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 10
+20260501 16 16 1024 8
+20260502 16 16 1024 8
+20260503 26 26 1894 18
+20260504 16 16 1024 8
+20260505 16 16 1024 8
+20260506 16 16 1024 8
+20260507 16 16 1024 8
+20260508 26 26 56415 17
+20260509 30 30 98089 21
+20260510 7 7 21014 5
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 2
+0s-30s 105
+30s-2mn 1
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 155
+/index.php 13 90073 13 11
+/ 11 75991 11 9
+/.well-known/acme-challenge/7KdX_p7uV9gBs644wcMtsky3-1clgVHTZX6A1NC_kkQ 5 435 5 5
+/.well-known/acme-challenge/D6C07OyV3f-a8u4q8fOe3sJhgFIlRX_vEZxNCD88Kus 5 435 5 5
+/.well-known/acme-challenge/H1THKF900K1O--BNBN7NSRHN83D9UOLA 1 64 1 0
+/.well-known/acme-challenge/Q8S5H2FNVTVQKU-JPZZPHGTPVD3GIL5C 1 64 1 0
+/.well-known/acme-challenge/8JPRKIG0UAR46AUVEZFB5Q_N9V8DUQND 1 64 1 0
+/.well-known/acme-challenge/LAT-QK_AXRAZIZ5W96O99EZ-6AB5U_5Q 1 64 0 1
+/.well-known/acme-challenge/AKYPB0ZABV_RAEIJBGHVSFMERNW12NL2 1 64 1 0
+/.well-known/acme-challenge/_P7_2_F4_LQYOKVTXEF9DF5ISDYSKZ9R 1 64 0 1
+/.well-known/acme-challenge/7O0F2B_5MX2L21S2B7MA4WH2O-S-1WBS 1 64 0 1
+/.well-known/acme-challenge/T5X7VIRLZF8CVR0INRXLXUAQDTJMWGES 1 64 0 1
+/.well-known/acme-challenge/R9EIT20E_I4BV3-5B_NTA5NJP1DBLH9Q 1 64 1 0
+/.well-known/acme-challenge/FTEVKE5X1O-XU1TX78RV8JIR6ERSDKPR 1 64 0 1
+/.well-known/acme-challenge/1U-MQMMMH6FHX6DG4PXXWUWLY63WN4KH 1 64 1 0
+/.well-known/acme-challenge/QPCTICOFG9X-NIBIOKNOSD2-L6WL62KA 1 64 0 1
+/.well-known/acme-challenge/OEBIV-PFMJR6GCSH4ET1QLZKQQ2DH_G2 1 64 0 1
+/.well-known/acme-challenge/AD044DKDJVPNTKWZJ-QDE_EE393FP_YT 1 64 1 0
+/.well-known/acme-challenge/T2K1UCWPXJJJ7QQT8KW0VBQKF_Q4-94O 1 64 0 1
+/wp-json/ 1 107 0 1
+/.well-known/acme-challenge/7HOUA6FUPJMSL7Z3_RB4T_DM29W4SLMH 1 64 0 1
+/.well-known/acme-challenge/0ZXPI6VV3G1JI7IZ3O1D32FW3-KZ0LCD 1 64 0 1
+/.well-known/acme-challenge/I41_7YVLCZEPN-Z-2-VQH4540BNU3A43 1 64 1 0
+/.well-known/acme-challenge/8OOGS88JAN27LV7H6VEXO1C0-REC94Q2 1 64 0 1
+/.well-known/acme-challenge/D_14QIQ6DXV1MMQS4NTL6641TWE0VKMM 1 64 0 1
+/.well-known/acme-challenge/99DNBV-N-IP2V_OLPFPJP3UZV5069GS6 1 64 0 1
+/.well-known/acme-challenge/VG9R7SXQ-TXUWG61AXSEU9-EYNEA_KID 1 64 0 1
+/.well-known/acme-challenge/J_JUPFW9J_NQY1LLYVMM8J7-SNLTAK9E 1 64 1 0
+/.well-known/acme-challenge/SUVQQ3QY785H2NSO9X-Y8_3DJNHK_8N- 1 64 1 0
+/.well-known/acme-challenge/KBKQ-Z1RZKZ4M3JQPVKFWQR3BOSMGDHT 1 64 0 1
+/.well-known/acme-challenge/BN4Z8XKSOUU98A3-Q2ZOEGQ_4XLEMQPG 1 64 1 0
+/.well-known/acme-challenge/M_A_Q7BIRSD6YFEZEHLWTGDPS4265VK4 1 64 1 0
+/.well-known/acme-challenge/UDNSGD78NU6AVK69WSLYK48OO_OEK0IW 1 64 1 0
+/.well-known/acme-challenge/F464CX3OAQKVQUIQSS0FBHFUSD6LZJ6- 1 64 0 1
+/.well-known/acme-challenge/55AB6BSP7H5E5F1KJFAB_BSRV-842VR9 1 64 1 0
+/.well-known/acme-challenge/8CP_-TZ_JDAWKWI5V0P026WACBUI00DM 1 64 1 0
+/.well-known/acme-challenge/YMLGSXQP7Y2WSCGXMNOO-Y9ZMY1VRE3A 1 64 1 0
+/.well-known/acme-challenge/B6QF6IZ12IRHLFPW9XWUXLIG7SRJ5KZB 1 64 1 0
+/.well-known/acme-challenge/-5UZ1ODURB4BJSE-BP2KWQ2R2JPH7XAU 1 64 0 1
+/.well-known/acme-challenge/8WMYMXS92A8HPMB6D37D150EM9_E70E6 1 64 1 0
+/.well-known/acme-challenge/MAA3M759S-R8OVDHY79XIBYP5AW_HQLT 1 64 0 1
+/.well-known/acme-challenge/KI5_6TDD9MQO74OQVUXU1XHVOCS3NK2X 1 64 1 0
+/.well-known/acme-challenge/DHLZ65F4S1BYC6DH_G-NI-JEWEEOJ6YL 1 64 1 0
+/.well-known/acme-challenge/P3VPO8ZKKCSY3198P_AQSMG36U9VRUK1 1 64 1 0
+/.well-known/acme-challenge/U80QCV27_OZVQD9QAYAFOKP6K4AXT96A 1 64 1 0
+/.well-known/acme-challenge/1AY82-5FV_WOK_J_41YOAGPL51BK212N 1 64 1 0
+/.well-known/acme-challenge/67ANBO3JQCUNAXMGPJV5DJ42_JZ38505 1 64 0 1
+/.well-known/acme-challenge/KCE6ZHAVHUJYYI9AXLOCFJXXAZ9BBNMB 1 64 0 1
+/.well-known/acme-challenge/LA7TDK0F1UCORVEYYYM2O_7I-Q4CRUIT 1 64 1 0
+/.well-known/acme-challenge/BSGJ3ZCTOJ-NSTDI5XRU_P8TWLA_8XR- 1 64 1 0
+/.well-known/acme-challenge/ZSAITW-22KAE8QKQY9K1O815EK01ZMXD 1 64 1 0
+/.well-known/acme-challenge/SCLRLG0BJ9EAO9BETXTPUVQI6N8KR9WG 1 64 0 1
+/.well-known/acme-challenge/EBTHJ908WOR-D0WRENRWY6ZKQVNYPB_Z 1 64 0 1
+/.well-known/acme-challenge/BR9P2OYLVHBPFVV2EM29J0IOA3FXJYV1 1 64 1 0
+/.well-known/acme-challenge/069818ZYPV-288WFT-0NIYKQR33P6R93 1 64 1 0
+/.well-known/acme-challenge/-CJGV3Q-JAEYDNJFN4IXKE3RV7-DLUQM 1 64 1 0
+/.well-known/acme-challenge/2TQ_76SGEUWMJ6GKZARTY2JP-BIBOEKI 1 64 1 0
+/.well-known/acme-challenge/JEWRRFGYH7H_9O9Y99_OM9-U8N90G6AQ 1 64 1 0
+/.well-known/acme-challenge/MYW37HU58Z9RQ90F8G_HOEIYAM-GZWCL 1 64 0 1
+/.well-known/acme-challenge/JBVTTWS_K_D6856WTWB4IY0C_YZLGH2M 1 64 1 0
+/.well-known/acme-challenge/9MD_OE-EX9JQ96_LQ_0Z4IKW7-8QUGJ3 1 64 0 1
+/.well-known/acme-challenge/CZ6A9_6584DELM72BJ398LAPYACQLL46 1 64 1 0
+/.well-known/acme-challenge/B8ZHKFHJFB1KEYAFHPX6XJCFUZAR_BGG 1 64 0 1
+/.well-known/acme-challenge/1LHS5REIGI1I5JE873HGODNZZ3NK4A09 1 64 0 1
+/.well-known/acme-challenge/2T0UBUO-8CK-81ECTM0L8MGYK1Y3W4AS 1 64 1 0
+/.well-known/acme-challenge/USPQI-X232KLCPLDN5ZL9INFPOWQ6BUC 1 64 0 1
+/.well-known/acme-challenge/ARM2UT6DDD3H1A8K7MTYMD8QH9DATZ3- 1 64 0 1
+/.well-known/acme-challenge/SRYXNPIBSYOA71PGZTAF-TVB0V699FRZ 1 64 0 1
+/.well-known/acme-challenge/IP68R5XZ4XQJN0XB_-HV3PHQFCL7S9R2 1 64 1 0
+/.well-known/acme-challenge/TGP873CGCVD71EA1IJR4V-8-2J1BZVWN 1 64 1 0
+/.well-known/acme-challenge/I2BS2D4WUWHSL709MG0K795NW22KY4QP 1 64 0 1
+/.well-known/acme-challenge/Y0M_O029L_C-GBO1T9K8WSPYZ6HA-WR5 1 64 0 1
+/.well-known/acme-challenge/ZJT79_DA9XYJ28TC_AGWGHO_3GC-_TF2 1 64 0 1
+/.well-known/acme-challenge/LBAALMXP7TUH4HO_LNRLKVTJXZR2R875 1 64 0 1
+/.well-known/acme-challenge/T1Q9O3JQW5INNKM6QJPX5D9FU55LQPDO 1 64 0 1
+/.well-known/acme-challenge/JWOX_2FYMFSVTHICZQWT3L_-_6X0KC5Y 1 64 0 1
+/.well-known/acme-challenge/LPIA80OGU2XGKM4P7TJM6A3UH8DGUDIC 1 64 0 1
+/.well-known/acme-challenge/GQ01YHSHT0OG_MG5TPV5FGQ4MCWV_MCS 1 64 0 1
+/.well-known/acme-challenge/JVFNXXTXQN764WB_-CH6VXNYKJ8UI8QO 1 64 0 1
+/.well-known/acme-challenge/85W6R6LVWUYVNAN7WQ98_0Y1T09AKSSE 1 64 1 0
+/.well-known/acme-challenge/35NCFEEKFVE7LO-3ZBMSOUQG8_SQS4P_ 1 64 1 0
+/.well-known/acme-challenge/71VYIEM3IX4_0M5HQ_SL72ULZ48T0685 1 64 0 1
+/.well-known/acme-challenge/XSX7ASC6GPIP4NX04C1ZD0-WYR9CR4DJ 1 64 0 1
+/.well-known/acme-challenge/M3HFEDSUBVWLP5NB-Y2HORTCPUX5LYZ7 1 64 0 1
+/.well-known/acme-challenge/Q3IPB-PMSL8_28-585DMJMVHZVCTJEVQ 1 64 1 0
+/.well-known/acme-challenge/WJLWORS_F9GM_6QNABILQLGDB8T_-VH7 1 64 0 1
+/.well-known/acme-challenge/UK3KOGQYV9-66-9FV8J_ENJK2RQ4SJ-S 1 64 1 0
+/wp-json/gravitysmtp/v1/tests/mock-data 1 107 1 0
+/.well-known/acme-challenge/Q8I04CH8UL99VRBR_PI-WKK8FUFQQL-A 1 64 1 0
+/.well-known/acme-challenge/YHT2P05_DCMYRN90NEL-TDM_K1-X0JOH 1 64 0 1
+/.well-known/acme-challenge/A6CT42FZY0_M6IE7KYEX3K0GYKF9NOHZ 1 64 1 0
+/.well-known/acme-challenge/03PY181CMN0TUDQG_2EWBK_4BMIHAHI- 1 64 1 0
+/.well-known/acme-challenge/FBXJ3AJCZIIK-2OO3KYCK623F-PLVNZ5 1 64 0 1
+/.well-known/acme-challenge/-Z8-7__6-O25U468_9CSWV9J89FTSA_K 1 64 1 0
+/.well-known/acme-challenge/CR6IM8OBU06EAIQ3T7E1KPQUMJBFOJG5 1 64 0 1
+/.well-known/acme-challenge/WJEX1K37K_5XJMT7DDVBIMY9HT-CR-GO 1 64 0 1
+/.well-known/acme-challenge/2EF29IPRMEDND2_ZM6X3MCLF169FYZR4 1 64 1 0
+/.well-known/acme-challenge/9WRB4HPWONR7DYRIXPSXWSE-_J5V87IZ 1 64 1 0
+/.well-known/acme-challenge/_SX728O5KL1Q5NW3XO7KI34OTQN6EIT2 1 64 1 0
+/.well-known/acme-challenge/CDBGH0F50KTMK233TZPV7LK-Z3FNB3TT 1 64 0 1
+/.well-known/acme-challenge/U43XA7FC1C-WANPWAXAXRPJJX4-SZV41 1 64 0 1
+/.well-known/acme-challenge/FRP2EWFJC-JCXXTGYEZDQWXNXYMJX2W0 1 64 1 0
+/.well-known/acme-challenge/0HV4WZNU8NNZC9AGE5UV2DG_9XJJK40Z 1 64 0 1
+/.well-known/acme-challenge/-0__P1HWOHJUV25I8ON60MAD-RLSUCV3 1 64 0 1
+/.well-known/acme-challenge/_D4QQK7XWCDCDIDKO0J3U5S4ORBYWO_K 1 64 1 0
+/.well-known/acme-challenge/9F7QMO8T-IG55N_A4NKD-MK4TO5MZSZF 1 64 0 1
+/.well-known/acme-challenge/_IKGQW0BORPYGD-FD4GRQCPC_6Z5786Z 1 64 1 0
+/.well-known/acme-challenge/TZHMZBBNJJSGNQ3E30SLT5TU46QFC0GU 1 64 0 1
+/.well-known/acme-challenge/0ZWMVFYRJD7JD523PCGB_8GX08T7RL66 1 64 1 0
+/.well-known/acme-challenge/36TSM7SFSS-NWWBF3LG-WODT1PT5011Y 1 64 0 1
+/.well-known/acme-challenge/YSDPSWJYPCVE3SMZUHG0__ID0U0VK2JD 1 64 0 1
+/.well-known/acme-challenge/CFNL1WV_KC468K9UM23U0TEYT6UTJJCK 1 64 1 0
+/.well-known/acme-challenge/OB4EA957QA5WNAT6MNG-Z9FA_Y4EQSD9 1 64 1 0
+/.well-known/acme-challenge/0HBTL_M3EA0LLN2KTTH1TQQCNHUIN4S5 1 64 0 1
+/.well-known/acme-challenge/L2IYQC6ERFP44C8JS4WL_ROXCFMEIISU 1 64 0 1
+/.well-known/acme-challenge/E267RO692LMSJBHNPJNRK_F1-CHYFOA- 1 64 0 1
+/.well-known/acme-challenge/4Y_6J3F-R19AP0V2670WPKQQDUKZWRGI 1 64 0 1
+/.well-known/acme-challenge/92L896ZOGKEFOWPCPTVDJU5GM7D-0MHC 1 64 1 0
+/.well-known/acme-challenge/_MYFO5GNSTAQUR6GQ9L0GS6MQT-V0ZLV 1 64 1 0
+/.well-known/acme-challenge/RNDF8VVHNPMTJTP_ZSZN15JVND_M35_3 1 64 0 1
+/.well-known/acme-challenge/91O3I3HX81N7K0HAE3PBLS2QDUIN0-KB 1 64 1 0
+/.well-known/acme-challenge/SOXS68C3JW7N0M_74YV2CMNGEEIYPMCZ 1 64 1 0
+/.well-known/acme-challenge/2T4M6TH-RN6I7OIMGM362MEH-1_71SJ3 1 64 1 0
+/.well-known/acme-challenge/EO_KHP-0HKWO-3AG2EMQD64_9RCWPF7C 1 64 1 0
+/.well-known/acme-challenge/0Z2OBMLNLR5C8LCXLC0EE_CX7YA4LMQ0 1 64 0 1
+/.well-known/acme-challenge/0NHJV46LORI0XT6Y4FZSU_PIW0EDN2-9 1 64 1 0
+/.well-known/acme-challenge/LSNT3NW9VH_AHUXB245VZASPKYO0BBDZ 1 64 0 1
+/.well-known/acme-challenge/J91RMDBZ9STSDQGVDL7CD2J05DAR5FWT 1 64 1 0
+/.well-known/acme-challenge/-T8E_IAXRV2W847SPY0ZM1WC9Q_R83YY 1 64 1 0
+/.well-known/acme-challenge/_6ZP5U2XM67EIG-PXZL6AX1P8TOAI9XS 1 64 1 0
+/wp-includes/wlwmanifest.xml 1 6936 0 1
+/.well-known/acme-challenge/W8EDIYFBZ8--Z7__I2F9J8T-8TFLYK3_ 1 64 0 1
+/.well-known/acme-challenge/A7PBZNF6T7TH5VNFV9Y0AKCZKK5AW0AD 1 64 0 1
+/.well-known/acme-challenge/CP5EJ4G4NYVFJWLI9WPA7A6O61N-1RV6 1 64 0 1
+/.well-known/acme-challenge/CTQUAS8GXGGVH6CXW5TAZ0G5069IWWE6 1 64 0 1
+/.well-known/acme-challenge/6YIJ3IHY1208ST7JMQRODKAMWBJN7AJ8 1 64 1 0
+/.well-known/acme-challenge/8QRUM1OPFPHL_GGUO_DDHOG5ZX_5IODI 1 64 0 1
+/.well-known/acme-challenge/PNNVF6A--W8SR3-TKD-UHV8AUH65X2-T 1 64 0 1
+/.well-known/acme-challenge/F693P91VJBLEO7EDD0V71EV5TDT5NETW 1 64 1 0
+/.well-known/acme-challenge/72DL--EHDOM8VZUE4R3PZVCM05FZ09NW 1 64 0 1
+/.well-known/acme-challenge/NUEJ8R3QZ4X13VPLKIFDVDCOGTJM84N1 1 64 0 1
+/.well-known/acme-challenge/N3IMN4YDE2ZSBCV2A2RE68RW6RJU62FG 1 64 1 0
+/.well-known/acme-challenge/IKLF6YWHEUN0YHRSIJB-9RNW5R-L5I1G 1 64 1 0
+/.well-known/acme-challenge/C757WRJNC79EYDUMOUQ__F0Z6JIX5RJD 1 64 1 0
+/.well-known/acme-challenge/4NAAEFEDA006451BM0NCV7J6CF_KUX1G 1 64 1 0
+/.well-known/acme-challenge/1TZ_D1U0X7WE9H4TTE75TY_HAEMQZRRB 1 64 0 1
+/.well-known/acme-challenge/B-X8POR8ULEOKWR8F80LQ42VB8L5QWR1 1 64 0 1
+/.well-known/acme-challenge/NZCS01IA9F38J8HDSIG2M6G7RLZ7J9UJ 1 64 0 1
+/.well-known/acme-challenge/Q6V02WT3-FXN878ESY3IX5VQ-5T01LIR 1 64 1 0
+/.well-known/acme-challenge/AEIK80QDYJUDVBUIVMM4XT0BTJK259F5 1 64 1 0
+/.well-known/acme-challenge/87PTF2I-EY2VQ2V-SMWSIB3AFYK5V_E- 1 64 1 0
+/.well-known/acme-challenge/FM97JQ_FTHX55ETFXV1TM011QRSO1-2K 1 64 1 0
+/.well-known/acme-challenge/-ZLIT1V9WG-3J60H9AEY29WWIHBEBG7Y 1 64 0 1
+/.well-known/acme-challenge/GSC3_9TC_RO7AL8DYZZRS7TRB9DPLPCU 1 64 1 0
+/.well-known/acme-challenge/597SM6UKRDND851YLMQQ0JCOMEZ740DX 1 64 0 1
+END_SIDER
+
+# Payload Range - Payload Frequency
+BEGIN_FILESIZE 5
+0-44 76
+100-500 1928
+5K+ 29
+44-100 158
+1K-2K 9
+END_FILESIZE
+
+# Request Time Range - Request Time Frequency
+BEGIN_REQUESTTIME 0
+END_REQUESTTIME

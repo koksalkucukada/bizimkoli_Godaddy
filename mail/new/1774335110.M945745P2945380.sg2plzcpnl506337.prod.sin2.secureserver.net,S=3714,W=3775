@@ -1,0 +1,61 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id EDQWN4Y0wmlk8SwAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Mon, 23 Mar 2026 23:51:50 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Mon, 23 Mar 2026 23:51:50 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w4vcE-0000000CMZK-3MAl
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Mon, 23 Mar 2026 23:51:50 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w4vcE-0000000CMZ9-3EAt@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w4vcE-0000000CMZK-3MAl@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Mon, 23 Mar 2026 23:51:50 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRpZXBlJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Tue, 24 Mar 2026 06:51:50 +0000
+From: =?UTF-8?B?TWljaGFlbGRpZXBl?=<yulyagabipo@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRpZXBl?=<yulyagabipo@mail.ru>
+Return-Path: yulyagabipo@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_7bdae36ee3cc7f6f22afb7b6922468ce"
+Message-Id: <E1w4vcE-0000000CMZ9-3EAt@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_7bdae36ee3cc7f6f22afb7b6922468ce
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Дератизация https://dez-spasatel.ru/deratizatsiya-unichtozhenie-gryzunov/
+ 
+Ресурсы https://dez-spasatel.ru/articles/dezinfektsiya/kak-pravilno-provodit-obrabotku-borshchevika-gerbitsidami/
+ 
+Сотрудники СЭС имеют доступ к более широкому арсеналу средств против грызунов https://dez-spasatel.ru/dezinsekciya/osy-i-osinye-gnezda/
+  Они могут проводить обследования, использовать сложные сертифицированные инструменты и препараты, а также осуществлять систематическое наблюдение и контроль за результатами дератизации https://dez-spasatel.ru/deratizatsiya-unichtozhenie-gryzunov/krysy/
+ 
+Возмездная деятельность с юридическими лицами и индивидуальными предпринимателями построена на прозрачной и максимально удобной для клиентов основе https://dez-spasatel.ru/dezinfekciya/pomeshcheniya/
+  Соотношение цены и качества предоставляемых услуг является оптимальной на рынке Москвы https://dez-spasatel.ru/dezinsekciya/mukhi/
+ 
+время и сроки оказания услуг, результат, гарантии https://dez-spasatel.ru/dezinfekciya/lishay/
+ 
+Восточный округ https://dez-spasatel.ru/deratizatsiya-unichtozhenie-gryzunov/kroty/
+ 
+
+------=_NextPart_7bdae36ee3cc7f6f22afb7b6922468ce--
+

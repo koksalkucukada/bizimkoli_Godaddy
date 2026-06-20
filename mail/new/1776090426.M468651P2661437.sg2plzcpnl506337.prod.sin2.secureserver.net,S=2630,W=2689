@@ -1,0 +1,59 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 2IAZGjr93Gk9nCgAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Mon, 13 Apr 2026 07:27:06 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Mon, 13 Apr 2026 07:27:06 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wCIFm-0000000BB4p-1G7u
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Mon, 13 Apr 2026 07:27:06 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wCIFm-0000000BB4i-180s@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wCIFm-0000000BB4p-1G7u@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Mon, 13 Apr 2026 07:27:06 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?QWxiZXJ0aG9pdGUnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Mon, 13 Apr 2026 14:27:06 +0000
+From: =?UTF-8?B?QWxiZXJ0aG9pdGU=?=<annachusuha@mail.ru>
+Reply-To: =?UTF-8?B?QWxiZXJ0aG9pdGU=?=<annachusuha@mail.ru>
+Return-Path: annachusuha@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_dd35133d47ba060b640fbcb6e81f6080"
+Message-Id: <E1wCIFm-0000000BB4i-180s@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_dd35133d47ba060b640fbcb6e81f6080
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Хочу поехать https://gastro-tourclub.com/bronirovat-gastronomicheskij-tur-v-armeniyu
+ 
+Хочу поехать в Тоскану https://gastro-tourclub.com/akcii
+ 
+Услуги https://gastro-tourclub.com/bronirovat-gastronomicheskij-tur-v-uzbekistan
+ 
+Туры в Новую Зеландию https://gastro-tourclub.com/gastrotur-v-vengriyu
+ 
+Туры в Армению https://gastro-tourclub.com/politika-konfidencialnosti
+ 
+Туры в Марокко https://gastro-tourclub.com/bronirovat-gastrotur-v-kareliyu
+ 
+
+------=_NextPart_dd35133d47ba060b640fbcb6e81f6080--
+

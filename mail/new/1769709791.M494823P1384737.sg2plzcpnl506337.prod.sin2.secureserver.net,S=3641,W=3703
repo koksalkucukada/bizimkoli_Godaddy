@@ -1,0 +1,62 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id js08Hd+ge2khIRUAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Thu, 29 Jan 2026 11:03:11 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Thu, 29 Jan 2026 11:03:11 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vlWMJ-00000005oDw-1UDu
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Thu, 29 Jan 2026 11:03:11 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vlWMJ-00000005oDq-1Kf2@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vlWMJ-00000005oDw-1UDu@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Thu, 29 Jan 2026 11:03:11 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRhTCdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Thu, 29 Jan 2026 18:03:11 +0000
+From: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Return-Path: natulya.fedosova.96@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_c3deb23f66bcc34892ba61eff4604eef"
+Message-Id: <E1vlWMJ-00000005oDq-1Kf2@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_c3deb23f66bcc34892ba61eff4604eef
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Всё очень вкусно ??, всем гостям понравилось, спасибо большое за ваш труд https://shcherbinins.ru/uslugy
+  заказ привезли вовремя https://shcherbinins.ru/aboutus
+  Буду рекомендовать всем знакомым https://shcherbinins.ru/contacts
+ 
+День рождения на 30 персон https://shcherbinins.ru/contacts
+ 
+Красочное оформление фуршетной линии с разнообразными закусками, чтобы гости остались довольны https://shcherbinins.ru/contacts
+ 
+Рассказываете нам о вашем мероприятии https://shcherbinins.ru/
+ 
+14 763 ? -26% 
+Мы предоставим все, что необходимо для организации вашего торжества — мебель, посуду, столовые приборы, бокалы, текстиль, дополнительное оборудование https://shcherbinins.ru/uslugy
+  Продумаем логистику, чтобы точно к началу мероприятия были сервированы столы со свежей, только что приготовленной едой https://shcherbinins.ru/contacts
+  Приведем площадку в порядок после мероприятия, демонтируем и вывезем конструкции, уберем мусор https://shcherbinins.ru/aboutus
+ 
+
+------=_NextPart_c3deb23f66bcc34892ba61eff4604eef--
+

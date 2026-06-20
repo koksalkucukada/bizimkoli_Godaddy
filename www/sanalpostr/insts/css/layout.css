@@ -1,0 +1,153 @@
+body
+{
+	margin: 5px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size:11px;
+}
+
+.bD {
+	display:inline-block;
+	width: 203px;
+	font-size: 11px;
+	color: #4e4f4f;
+	text-decoration: none;
+	font-weight: bold;
+	margin-right:5px;
+	float:left;			
+}
+
+.bN {
+	height: 18px;
+	padding-left:4px;
+	width:180px;
+	float:left;
+	padding-top:2px;
+}
+
+.header {
+	width: 160px; 
+	height: 18px; 
+	display:inline-block; 
+	color: #4e4f4f; 
+}
+
+.hL {
+	display:inline-block;
+	width: 50px;
+	height: 18px;
+	padding-left:4px;
+	float: left;
+	font-size:10px;
+	margin-right:1px;
+}
+
+.iL {
+	display:inline-block;
+	width: 50px;
+	height: 18px;
+	padding-left:4px;
+	margin-right:1px;
+}
+
+.rL {
+	display:inline-block;
+	width: 50px;
+	height: 18px;
+	margin-right:1px;
+}
+
+.tL {
+	display:inline-block;
+	width: 50px;
+	height: 18px;
+	font-size: 10px;
+	margin-right:1px;
+}
+
+.btn {
+	width: 16px;
+	height: 18px;
+	vertical-align:bottom;
+	cursor: hand;
+	display:inline-block;
+	margin-right:1px;
+}
+
+.iB {
+	display:inline-block;
+	font-size: 10px;
+	height:18px;
+	width:180px;
+	color: #333;
+	font-family: Tahoma;
+	vertical-align: middle;
+}
+
+.iFl {
+	display:inline-block;
+	width: 50px;
+	height: 18px;
+	font-size: 11px;
+	font-family: Tahoma;
+	text-decoration: none;
+	background-color: #FFFFFF;
+	padding-left:4px;
+	vertical-align: middle;
+}
+
+.rFl {
+	display:inline-block;
+	width: 50px;
+	height: 18px;
+	font-size: 11px;
+	font-family: Tahoma;
+	text-decoration: none;
+	background-color: #FFFFFF;
+	padding-left:4px;
+	vertical-align: middle;
+}
+
+.tFl {
+	display:inline-block;
+	width: 50px;
+	height: 18px;
+	font-size: 11px;
+	font-family: Tahoma;
+	text-decoration: none;
+	background-color: #FFFFFF;
+	padding-left:4px;
+	vertical-align: middle;
+}
+
+.iI {
+	display:inline-block;
+	font-size: 9px;
+	height:16px;
+	width:30px;
+	color: #333;
+	font-family: Tahoma;
+}
+
+.iR {
+	display:inline-block;
+	font-size: 9px;
+	height:16px;
+	width:30px;
+	color: #333;
+	font-family: Tahoma;
+}
+
+.iT {
+	display:inline-block;
+	font-size: 9px;
+	height:16px;
+	width:55px;
+	color: #333;
+	font-family: Tahoma;
+}
+
+.noInstLabel {
+	padding-left: 4px; 
+	font-size: 11px; 
+	color: rgb(78, 79, 79);
+}

@@ -1,0 +1,62 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id wACzBAKTzmnjaCAAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Thu, 02 Apr 2026 09:02:10 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Thu, 02 Apr 2026 09:02:10 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w8KUj-00000008vXu-410h
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Thu, 02 Apr 2026 09:02:10 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w8KUj-00000008vXp-3uli@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w8KUj-00000008vXu-410h@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Thu, 02 Apr 2026 09:02:09 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?RGFubnlGdXMnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Thu, 02 Apr 2026 16:02:09 +0000
+From: =?UTF-8?B?RGFubnlGdXM=?=<guerfupe@mail.ru>
+Reply-To: =?UTF-8?B?RGFubnlGdXM=?=<guerfupe@mail.ru>
+Return-Path: guerfupe@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_3df0c4b9086150c590c5ee19b1b6795f"
+Message-Id: <E1w8KUj-00000008vXp-3uli@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_3df0c4b9086150c590c5ee19b1b6795f
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+- расходы за определенный период (например, месяц) на покупку ингредиентов, обслуживание, аренду и прочие расходы, необходимые для организации нормальной работы автомата https://vendavtomat.ru/index.php?route=product/manufacturer/info&manufacturer_id=20
+ 
+Выдача охлажденной негазированной воды Выдача охлажденной газированной воды Добавление раствора соли https://vendavtomat.ru/igrushki_v_kapsule_45mm_53mm
+ 
+В автомате АТ-115 имеется возможность установки двух баллонов углекислого газа внутри корпуса https://vendavtomat.ru/napolnitel_mekhanicheskih_avtomatov/konfety/dzhelli_kislyandiya_rk
+  Возможность порционной выдачи воды 4 доз/мин https://vendavtomat.ru/zhevatelnaya_rezinka/napolnitel_mekhanicheskih_avtomatov/poprygunchik_mokryj_asfalt_25mm
+  Гарантия 12 месяцев https://vendavtomat.ru/napolnitel_mekhanicheskih_avtomatov/igrushki_dlya_kapsul_28_34_mm/lizun_mysh
+ 
+Торговый аппарат газированной воды (Ретро) 
+Описание https://vendavtomat.ru/index.php?route=product/manufacturer/info&manufacturer_id=20
+ 
+- Надежные перистальтические насосы с ресурсом работы до 7000 часов - Корбонизатор из жесткой пластмассы, испытанный при давлении 30 Атм - Купюроприемник с избирательным сканером фальшивых купюр - Автоматическая и регулируемая вентиляция электронный цифровой термостат https://vendavtomat.ru/zhevatelnaya_rezinka/napolnitel_mekhanicheskih_avtomatov/igrushki_v_kapsule_28mm_34mm/braslet_kamuflyazh_k28
+  - Автоматический терморегулятор - GSM-Модем с оповещениями на email и по СМС - Антикоррозийное покрытие с гарантией сливной коррозии 10 лет - Гарантия от непредвиденных поломок во время эксплуатации автомата-круглосуточная техподдержка 7 дней в неделю 365 дней в году https://vendavtomat.ru/zhevatelnaya_rezinka/napolnitel_mekhanicheskih_avtomatov/marmeladnaya_zhemchuzhina
+  -Селектор будылей -Сейфы https://vendavtomat.ru/siropy-dlya-avtomatov-gazirovannoj-vody?product_id=74
+ 
+
+------=_NextPart_3df0c4b9086150c590c5ee19b1b6795f--
+

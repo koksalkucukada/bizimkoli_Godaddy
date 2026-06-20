@@ -1,0 +1,51 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id wBF8JejO1Wn++AQAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 07 Apr 2026 20:43:36 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 07 Apr 2026 20:43:36 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wAJpI-00000001N1u-28IR
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 07 Apr 2026 20:43:36 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wAJpI-00000001N1l-21n9@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wAJpI-00000001N1u-28IR@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 07 Apr 2026 20:43:36 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?V2lsbGlhbUV4Y3V0J2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Wed, 08 Apr 2026 03:43:36 +0000
+From: =?UTF-8?B?V2lsbGlhbUV4Y3V0?=<werso063300iu@rambler.ru>
+Reply-To: =?UTF-8?B?V2lsbGlhbUV4Y3V0?=<werso063300iu@rambler.ru>
+Return-Path: werso063300iu@rambler.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_840a938afb94aab4cc1aa520c816b34d"
+Message-Id: <E1wAJpI-00000001N1l-21n9@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_840a938afb94aab4cc1aa520c816b34d
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+ very interesting, but nothing sensible  
+ 
+ 
+_________________ 
+gpd win 1 xüsusiyyətləri
+------=_NextPart_840a938afb94aab4cc1aa520c816b34d--
+

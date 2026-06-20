@@ -1,0 +1,61 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id ENgPAx7DpmmctAcAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 03 Mar 2026 04:16:46 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 03 Mar 2026 04:16:46 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1vxNk5-000000027uZ-3fTY
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 03 Mar 2026 04:16:45 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vxNk5-000000027uJ-3Ucx@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vxNk5-000000027uZ-3fTY@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 03 Mar 2026 04:16:45 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWFya3VzZ29uJ2RlbiBNZXNhasSxbsSxeiB2YXI=?=
+MIME-Version: 1.0
+Date: Tue, 03 Mar 2026 11:16:45 +0000
+From: =?UTF-8?B?TWFya3VzZ29u?=<profconbu_64@mail.ru>
+Reply-To: =?UTF-8?B?TWFya3VzZ29u?=<profconbu_64@mail.ru>
+Return-Path: profconbu_64@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_ec4ae95deddddbde7db7de3812f6e9f0"
+Message-Id: <E1vxNk5-000000027uJ-3Ucx@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_ec4ae95deddddbde7db7de3812f6e9f0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Не будем скрывать - да, грязно https://skyprofi.ru/potolki-v-rajonax/natyazhnye-potolki-v-moskovskom-rajone/
+  Но не грязнее чем после установки кухни, дверей и уж темболее пола https://skyprofi.ru/rew/page/2/
+  Если переживаете за чистоту помещения, то мы пришлем наших мастеров с пылесосом https://skyprofi.ru/magazin-natyazhnyh-potolkov/
+  После монтажа они за собой уберут весь мусор и пропылесосят https://skyprofi.ru/potolki-v-rajonax/natyazhnye-potolki-v-devyatkino/
+ 
+Специализируемся на современных натяжных потолках, а также осуществляем монтаж любого светового решения: скрытое освещение, световые линии и потолки, подсветка по периметру, треки, споты, светильники и люстры https://skyprofi.ru/videomaterialy/
+ 
+В последние пол года участились звонки из Москвы, Новгорода, Таганрога, Тюмени, Череповца и что совсем из ряда вон Камчатки! 
+Закажите монтаж светильников и ниши под карниз, а NEVADO подарит Вам светильники и карнизы в том количестве, которое Вам потребуется https://skyprofi.ru/potolki-v-rajonax/natyazhnye-potolki-v-krasnogvardejskom-rajone/
+ 
+Часто задаваемые вопросы https://skyprofi.ru/tkanevye-natyazhnye-potolki/descor/
+ 
+Уникальная возможность создать потолок, которым захочется любоваться https://skyprofi.ru/reznye-natyazhnye-potolki/
+ 
+
+------=_NextPart_ec4ae95deddddbde7db7de3812f6e9f0--
+

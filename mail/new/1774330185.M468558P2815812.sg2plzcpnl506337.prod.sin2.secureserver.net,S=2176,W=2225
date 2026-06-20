@@ -1,0 +1,49 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id hB37GEkhwmlE9yoAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Mon, 23 Mar 2026 22:29:45 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Mon, 23 Mar 2026 22:29:45 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1w4uKn-0000000BoW5-1LGZ
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Mon, 23 Mar 2026 22:29:45 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1w4uKn-0000000BoVy-1Ess@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1w4uKn-0000000BoW5-1LGZ@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Mon, 23 Mar 2026 22:29:45 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?S2hhYmliU2l6ODgnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Tue, 24 Mar 2026 05:29:45 +0000
+From: =?UTF-8?B?S2hhYmliU2l6ODg=?=<vmoqipxrrp@rambler.ru>
+Reply-To: =?UTF-8?B?S2hhYmliU2l6ODg=?=<vmoqipxrrp@rambler.ru>
+Return-Path: vmoqipxrrp@rambler.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_ae9d4f026b410189ffd26c35f384bd73"
+Message-Id: <E1w4uKn-0000000BoVy-1Ess@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_ae9d4f026b410189ffd26c35f384bd73
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hi, on this web resource I found what I was looking for:
+ Butchering
+
+------=_NextPart_ae9d4f026b410189ffd26c35f384bd73--
+

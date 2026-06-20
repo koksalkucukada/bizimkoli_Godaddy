@@ -1,0 +1,92 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 6B7rIbpfImjavicAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Mon, 12 May 2025 13:53:14 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Mon, 12 May 2025 13:53:14 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.96.2)
+	id 1uEa9C-00Aydz-1Y
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Mon, 12 May 2025 13:53:14 -0700
+X-Failed-Recipients: koksalkucukada@gmail.com
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1uEa94-00Aybz-1A@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Content-Type: multipart/report; report-type=delivery-status; boundary=1747083194-eximdsn-1437583630
+MIME-Version: 1.0
+Subject: Mail delivery failed: returning message to sender
+Message-Id: <E1uEa9C-00Aydz-1Y@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Mon, 12 May 2025 13:53:14 -0700
+
+--1747083194-eximdsn-1437583630
+Content-type: text/plain; charset=us-ascii
+
+This message was created automatically by mail delivery software.
+
+A message that you sent could not be delivered to one or more of its
+recipients. This is a permanent error. The following address(es) failed:
+
+  koksalkucukada@gmail.com
+    host sg2nlshrout-v02.shr.prod.sin2.secureserver.net [182.50.132.241]
+    SMTP error from remote mail server after end of data:
+    552 5.2.0 Ea8Nu0xKkBhyS :: CPANEL :: Message rejected for spam or virus content ::
+    Please include this entire message when contacting support ::
+    v=2.4 cv=NrrRc9dJ c=1 sm=1 tr=0 ts=68225f88 p=vhMPnVajAAAA:8 a=1/nJbGE2Jkk2/4BuTv2NPw==:117 a=1/nJbGE2Jkk2/4BuTv2NPw==:17 a=dt9VzEwgFbYA:10 a=5KLPUuaC_9wA:10 a=M51BFTxLslgA:10 a=zeEYh5nx-zuYmYP7VgEA:9 a=3ZKOabzyN94A:10 a=QEXdDO2ut3YA:10 a=VxAk22fqlfwA:10 a=Yn0ptP12MM5DeQuz-Azc:22 a=sE9UeeeQNb8EiZlLmjWE:22 a=a11iwXh-OSXKR6F-Y81T:22 ::
+    100.00
+
+--1747083194-eximdsn-1437583630
+Content-type: message/delivery-status
+
+Reporting-MTA: dns; sg2plzcpnl506337.prod.sin2.secureserver.net
+
+Action: failed
+Final-Recipient: rfc822;koksalkucukada@gmail.com
+Status: 5.0.0
+Remote-MTA: dns; sg2nlshrout-v02.shr.prod.sin2.secureserver.net
+Diagnostic-Code: smtp; 552 5.2.0 Ea8Nu0xKkBhyS :: CPANEL :: Message rejected for spam or virus content :: Please include this entire message when contacting support :: v=2.4 cv=NrrRc9dJ c=1 sm=1 tr=0 ts=68225f88 p=vhMPnVajAAAA:8 a=1/nJbGE2Jkk2/4BuTv2NPw==:117 a=1/nJbGE2Jkk2/4BuTv2NPw==:17 a=dt9VzEwgFbYA:10 a=5KLPUuaC_9wA:10 a=M51BFTxLslgA:10 a=zeEYh5nx-zuYmYP7VgEA:9 a=3ZKOabzyN94A:10 a=QEXdDO2ut3YA:10 a=VxAk22fqlfwA:10 a=Yn0ptP12MM5DeQuz-Azc:22 a=sE9UeeeQNb8EiZlLmjWE:22 a=a11iwXh-OSXKR6F-Y81T:22 :: 100.00
+
+--1747083194-eximdsn-1437583630
+Content-type: message/rfc822
+
+Return-path: <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Received: from l4u55nh5f85p by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.96.2)
+	(envelope-from <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>)
+	id 1uEa94-00Aybz-1A
+	for koksalkucukada@gmail.com;
+	Mon, 12 May 2025 13:53:13 -0700
+To: koksalkucukada@gmail.com
+Subject: =?UTF-8?B?WWVuaSBNw7zFn3Rlcmk=?=
+MIME-Version: 1.0
+Date: Mon, 12 May 2025 20:53:06 +0000
+From: =?UTF-8?B?Yml6aW1rb2xpIC0gT25saW5lIGtvbGkgbWFya2V0aW5peiE=?=<info@bizimkoli.com>
+Reply-To: =?UTF-8?B?Yml6aW1rb2xpIC0gT25saW5lIGtvbGkgbWFya2V0aW5peiE=?=<info@bizimkoli.com>
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_e1148e9ad09fc4ab1f4b7014ea3d017f"
+Message-Id: <E1uEa94-00Aybz-1A@sg2plzcpnl506337.prod.sin2.secureserver.net>
+X-BRAND: GoDaddy
+X-PRODUCT: cpanel-shz
+X-ENVIRONMENT: prod
+
+------=_NextPart_e1148e9ad09fc4ab1f4b7014ea3d017f
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Yeni bir müşteri kayıt oldu:
+
+Web Sitesi: bizimkoli - Online koli marketiniz!
+Adı: jjgvmdrpij
+Soyadı: lnqyiwztip
+Müşteri Grubu: Varsayılan
+Şirket: ittqwhhslr
+E-Posta: vhddoetz@testform.xyz
+Telefon: +1-375-858-5481
+
+------=_NextPart_e1148e9ad09fc4ab1f4b7014ea3d017f--
+
+
+--1747083194-eximdsn-1437583630--

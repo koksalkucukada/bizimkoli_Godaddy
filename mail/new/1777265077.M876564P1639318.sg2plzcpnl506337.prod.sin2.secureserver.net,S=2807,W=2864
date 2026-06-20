@@ -1,0 +1,57 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id D/YHL7Xp7mmWAxkAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sun, 26 Apr 2026 21:44:37 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sun, 26 Apr 2026 21:44:37 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wHDpl-00000006sSJ-2S4o
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sun, 26 Apr 2026 21:44:37 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wHDpl-00000006sSD-2M8v@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wHDpl-00000006sSJ-2S4o@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sun, 26 Apr 2026 21:44:37 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?VmljdG9ySWNvbm8nZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Mon, 27 Apr 2026 04:44:37 +0000
+From: =?UTF-8?B?VmljdG9ySWNvbm8=?=<ivandamopo@mail.ru>
+Reply-To: =?UTF-8?B?VmljdG9ySWNvbm8=?=<ivandamopo@mail.ru>
+Return-Path: ivandamopo@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_4e33da92a89d7f4156e39d6edbc5cd46"
+Message-Id: <E1wHDpl-00000006sSD-2M8v@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_4e33da92a89d7f4156e39d6edbc5cd46
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Комфортная фиксация без постоянного снятия протеза https://rudentordu.com/in-the-press.html
+ 
+
+Такой подход повышает долговечность реставраций и помогает получить стабильный, предсказуемый эстетический результат https://rudentordu.com/in-the-press.html
+ 
+
+Кровоточивость десен при чистке зубов https://rudentordu.com/treatments/gollivudskaya-ulybka.html
+ 
+Помогает избежать дополнительного протезирования в будущем https://rudentordu.com/treatments/otbelivanie-zubov.html
+ 
+
+------=_NextPart_4e33da92a89d7f4156e39d6edbc5cd46--
+

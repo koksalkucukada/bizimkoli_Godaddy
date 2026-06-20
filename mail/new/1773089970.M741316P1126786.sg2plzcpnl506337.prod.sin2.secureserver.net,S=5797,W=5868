@@ -1,0 +1,71 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id iEyqK7I0r2mCMREAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Mon, 09 Mar 2026 13:59:30 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Mon, 09 Mar 2026 13:59:30 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1vzhhK-00000004kRQ-2L4z
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Mon, 09 Mar 2026 13:59:30 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vzhhK-00000004kR6-2DRH@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vzhhK-00000004kRQ-2L4z@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Mon, 09 Mar 2026 13:59:30 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?TWljaGFlbGRhTCdkZW4gTWVzYWrEsW7EsXogdmFy?=
+MIME-Version: 1.0
+Date: Mon, 09 Mar 2026 20:59:30 +0000
+From: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Reply-To: =?UTF-8?B?TWljaGFlbGRhTA==?=<natulya.fedosova.96@mail.ru>
+Return-Path: natulya.fedosova.96@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_c51c38f1e642df552c526d802fd3c88f"
+Message-Id: <E1vzhhK-00000004kR6-2DRH@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_c51c38f1e642df552c526d802fd3c88f
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Пакет S Стоимость: 1 000 руб/персона Входит в стоимость: Логистика Аренда оборудования, текстиля, сервировки Обслуживание мероприятия *Заказ от 30 000 руб https://shcherbinins.ru/menu
+  Заказать фуршет https://shcherbinins.ru/menu
+ 
+Кейтеринговые компании работают как с бизнес-заказчиками (юридическими лицами), так и с частными заказчиками (физическими лицами). Организация кейтеринга может быть в разных ценовых сегментах, от экономичного до премиального, что позволяет удовлетворить самые разнообразные финансовые ожидания клиентов https://shcherbinins.ru/
+ 
+Обслуживание https://shcherbinins.ru/
+ 
+Анна 7 дней назад https://shcherbinins.ru/menu
+ 
+Уточните менеджерам всю необходимую информацию о мероприятии и выберите блюда https://shcherbinins.ru/uslugy
+ 
+Готовые варианты меню : Вам не нужно самостоятельно составлять меню https://shcherbinins.ru/uslugy
+  Мы предлагаем вам примеры, основываясь на ваших предпочтениях и бюджете https://shcherbinins.ru/menu
+  В нашем меню партнеров более 137 тысяч блюд https://shcherbinins.ru/menu
+  Легко сравнить и выбрать : Все предложения представлены в едином формате https://shcherbinins.ru/uslugy
+  Вы можете легко сравнить меню, фотографии, количество порций на человека и предлагаемые услуги https://shcherbinins.ru/contacts
+  Прозрачность и надежность : У каждого партнера есть свой профиль с рейтингом и отзывами на нашем сайте https://shcherbinins.ru/aboutus
+  Вы можете просматривать информацию без обязательств https://shcherbinins.ru/uslugy
+  Если предложения не устраивают вас, вы можете не выбирать ни одно из них https://shcherbinins.ru/aboutus
+  Экономия до 30% : Партнеры видят предложения друг друга и предлагают лучшие условия https://shcherbinins.ru/
+  Мы не взимаем никаких наценок со стороны сервиса, поэтому вы можете получить лучшую цену и экономить до 30%. Никаких звонков : Вся коммуникация происходит онлайн, и ваши контактные данные надежно защищены https://shcherbinins.ru/menu
+  Они передаются партнеру только в случае, если его предложение вам больше всего понравилось https://shcherbinins.ru/menu
+  Всего за 30 минут : Вы получите от 3 до 7 предложений в течение 30 минут, позволяя вам заниматься своими делами, пока мы берем на себя организацию выбора кейтеринга https://shcherbinins.ru/menu
+ 
+
+------=_NextPart_c51c38f1e642df552c526d802fd3c88f--
+

@@ -1,0 +1,59 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id IEMnIJsS3mksdQQAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Tue, 14 Apr 2026 03:10:35 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Tue, 14 Apr 2026 03:10:35 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wCaj5-00000001EN4-1ckO
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Tue, 14 Apr 2026 03:10:35 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wCaj5-00000001EMx-1P9y@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wCaj5-00000001EN4-1ckO@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Tue, 14 Apr 2026 03:10:35 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Um9uYWxkQXhvcmsnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Tue, 14 Apr 2026 10:10:35 +0000
+From: =?UTF-8?B?Um9uYWxkQXhvcms=?=<konstantinrovini@mail.ru>
+Reply-To: =?UTF-8?B?Um9uYWxkQXhvcms=?=<konstantinrovini@mail.ru>
+Return-Path: konstantinrovini@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_73ea25a605ebcebde21b885975915d8c"
+Message-Id: <E1wCaj5-00000001EMx-1P9y@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_73ea25a605ebcebde21b885975915d8c
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Другие виды фурнитуры https://kupefurnitur.ru/price
+ 
+5 https://kupefurnitur.ru/price
+ 8 https://kupefurnitur.ru/contact
+  Руководство Общества осознает необходимость стремления к постоянному совершенствованию системы защиты персональных данных с целью обеспечения своевременного и адекватного противодействия изменяющимся угрозам https://kupefurnitur.ru/onas
+ 
+
+Ручки для кухни, ручки для мебели, Мебельные петли, Петли с доводчиком, Петли блюм(blum), Полкодержатели, Мебельные крючки, Мебельные опоры, Мебельные трубы https://kupefurnitur.ru/catalog
+ 
+Товары в каталоге https://kupefurnitur.ru/
+ 
+
+
+------=_NextPart_73ea25a605ebcebde21b885975915d8c--
+

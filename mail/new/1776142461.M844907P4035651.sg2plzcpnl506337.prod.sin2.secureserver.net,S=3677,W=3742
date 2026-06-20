@@ -1,0 +1,65 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id eHp1Ln3I3WlDlD0Abbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Mon, 13 Apr 2026 21:54:21 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Mon, 13 Apr 2026 21:54:21 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99.1)
+	id 1wCVn3-0000000Gw3f-2jIK
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Mon, 13 Apr 2026 21:54:21 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1wCVn3-0000000Gw3M-2aI1@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1wCVn3-0000000Gw3f-2jIK@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Mon, 13 Apr 2026 21:54:21 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Um9uYWxkQXhvcmsnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Tue, 14 Apr 2026 04:54:21 +0000
+From: =?UTF-8?B?Um9uYWxkQXhvcms=?=<konstantinrovini@mail.ru>
+Reply-To: =?UTF-8?B?Um9uYWxkQXhvcms=?=<konstantinrovini@mail.ru>
+Return-Path: konstantinrovini@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_b5b4a6fc0cac214cf7f394f0c61690f5"
+Message-Id: <E1wCVn3-0000000Gw3M-2aI1@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_b5b4a6fc0cac214cf7f394f0c61690f5
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Мебельная фурнитура оптом поставляется по доступным ценам и отгружается кратно целым упаковкам https://kupefurnitur.ru/catalog
+  На данные момент наша компания готова предложить вам оптовые поставки следующих материалов: 
+Благодаря партнёрской программе Furnion дизайнеры и производители мебели могут получить скидку на мебельную фурнитуру в нашей компании https://kupefurnitur.ru/
+  Размер скидки зависит от объёмов закупок и их частоты https://kupefurnitur.ru/catalog
+  Оптовые цены Вы можете уточнить у наших менеджеров https://kupefurnitur.ru/price
+ 
+8 https://kupefurnitur.ru/contact
+ 16 https://kupefurnitur.ru/price
+  Если к моменту возврата на ЭПС средств за возвращаемый товар срок ЭПС истек, то срок ЭПС продлевается на один месяц с даты возврата товара https://kupefurnitur.ru/price
+ 
+Опт 1: 186 https://kupefurnitur.ru/catalog
+ 00р https://kupefurnitur.ru/price
+ 
+7 https://kupefurnitur.ru/onas
+  Нарушение Политики и ответственность https://kupefurnitur.ru/onas
+ 
+Мебельная фурнитура https://kupefurnitur.ru/catalog
+ 
+
+------=_NextPart_b5b4a6fc0cac214cf7f394f0c61690f5--
+

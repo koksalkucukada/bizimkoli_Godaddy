@@ -1,0 +1,66 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 4LmcMt1VZ2kEOgkAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Wed, 14 Jan 2026 01:37:49 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Wed, 14 Jan 2026 01:37:49 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vfwNx-00000002YUw-3BuG
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Wed, 14 Jan 2026 01:37:49 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vfwNx-00000002YUo-36Rb@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vfwNx-00000002YUw-3BuG@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Wed, 14 Jan 2026 01:37:49 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?QWxiZXJ0aG9pdGUnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Wed, 14 Jan 2026 08:37:49 +0000
+From: =?UTF-8?B?QWxiZXJ0aG9pdGU=?=<annachusuha@mail.ru>
+Reply-To: =?UTF-8?B?QWxiZXJ0aG9pdGU=?=<annachusuha@mail.ru>
+Return-Path: annachusuha@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_5e12995b6a7b23aeb9e6dafdaf32c56c"
+Message-Id: <E1vfwNx-00000002YUo-36Rb@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_5e12995b6a7b23aeb9e6dafdaf32c56c
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+5 https://gastro-tourclub.com/gastronomicheskij-tur-v-avstriyu
+ 2 https://gastro-tourclub.com/bronirovat-gastronomicheskij-tur-v-armeniyu
+  Содержание Сайта не может быть скопировано, опубликовано, воспроизведено, передано или распространено любым способом, а также размещено в глобальной сети «Интернет» без предварительного письменного согласия Администрации сайта https://gastro-tourclub.com/bronirovat-gastronomicheskij-tur-v-uzbekistan
+ 
+Экскурсионные туры в Армению https://gastro-tourclub.com/gastronomicheskij-tur-v-avstriyu
+ 
+Туры в Марокко https://gastro-tourclub.com/bronirovat-gastronomicheskij-tur-v-uzbekistan
+ 
+4 https://gastro-tourclub.com/gastrotur-v-kareliyu
+ 4 https://gastro-tourclub.com/bronirovat-gastronomicheskij-tur-v-ispaniyu
+ 4 https://gastro-tourclub.com/bronirovat-gastrotur-v-kareliyu
+  Несанкционированный доступ к функциям Сайта, любым другим системам или сетям, относящимся к данному Сайту, а также к любым услугам, предлагаемым на Сайте https://gastro-tourclub.com/gastrotury-2025
+ 
+Хочу поехать в Ломбардию https://gastro-tourclub.com/bronirovat-gastrotur-v-vengriyu
+ 
+Все права на материалы, находящиеся на сайте, охраняются в соответствии с законодательством РФ https://gastro-tourclub.com/gastronomicheskij-tur-v-malajziyu
+  При любом использовании материалов сайта письменное согласие обязательно https://gastro-tourclub.com/tur-na-bajkal
+  Торговые марки, логотипы и марки услуг, размещенные на данном сайте, являются собственностью ООО «ПМП-Туроператор» или третьих лиц https://gastro-tourclub.com/politika-konfidencialnosti
+ 
+
+------=_NextPart_5e12995b6a7b23aeb9e6dafdaf32c56c--
+

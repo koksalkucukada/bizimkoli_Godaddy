@@ -1,0 +1,61 @@
+Return-Path: <>
+Delivered-To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Received: from sg2plzcpnl506337.prod.sin2.secureserver.net
+	by sg2plzcpnl506337.prod.sin2.secureserver.net with LMTP
+	id 9U8jFSLbdWk9gAkAbbi8VQ
+	(envelope-from <>)
+	for <l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net>; Sun, 25 Jan 2026 01:58:10 -0700
+Return-path: <>
+Envelope-to: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+Delivery-date: Sun, 25 Jan 2026 01:58:10 -0700
+Received: from mailnull by sg2plzcpnl506337.prod.sin2.secureserver.net with local (Exim 4.99)
+	id 1vjvwg-00000002byX-0soW
+	for l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net;
+	Sun, 25 Jan 2026 01:58:10 -0700
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@sg2plzcpnl506337.prod.sin2.secureserver.net>
+To: l4u55nh5f85p@sg2plzcpnl506337.prod.sin2.secureserver.net
+References: <E1vjvwg-00000002byS-0mhX@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Subject: Mail failure - no recipient addresses
+Message-Id: <E1vjvwg-00000002byX-0soW@sg2plzcpnl506337.prod.sin2.secureserver.net>
+Date: Sun, 25 Jan 2026 01:58:10 -0700
+
+A message that you sent using the -t command line option contained no
+addresses that were not also on the command line, and were therefore
+suppressed. This left no recipient addresses, and so no delivery could
+be attempted.
+
+------ This is a copy of your message, including all the headers. ------
+
+To: info@dogaambalaj.com
+Subject: =?UTF-8?B?Sm9zaHVhZXRlZGUnZGVuIE1lc2FqxLFuxLF6IHZhcg==?=
+MIME-Version: 1.0
+Date: Sun, 25 Jan 2026 08:58:10 +0000
+From: =?UTF-8?B?Sm9zaHVhZXRlZGU=?=<gunlekingovertcon@mail.ru>
+Reply-To: =?UTF-8?B?Sm9zaHVhZXRlZGU=?=<gunlekingovertcon@mail.ru>
+Return-Path: gunlekingovertcon@mail.ru
+X-Mailer: PHP/5.6.40
+Content-Type: multipart/related; boundary="----=_NextPart_33615d69b59dec89294b34f4dc774db9"
+Message-Id: <E1vjvwg-00000002byS-0mhX@sg2plzcpnl506337.prod.sin2.secureserver.net>
+
+------=_NextPart_33615d69b59dec89294b34f4dc774db9
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Сеть клиник Астери-Мед https://giacintn.ru/services/gastroehnterologiya/
+ 
+Косметология https://giacintn.ru/services/klinicheskaja-psihologija/
+ 
+Брянская ул https://giacintn.ru/services/allergologija/
+ , д https://giacintn.ru/service/udalenie-vosmogo-zuba-zuba-mudrosti/
+ 3 https://giacintn.ru/service/lazernaja-jepiljacija-podmyshek/
+ 
+Программа реабилитации после COVID-19 https://giacintn.ru/service/konturnoe-modelirovanie-gub/
+ 
+Измайловская https://giacintn.ru/service/dvuhfaznyj-piling-biorepeel/
+ 
+Смоленская https://giacintn.ru/nashi-sertifikaty/
+ 
+
+------=_NextPart_33615d69b59dec89294b34f4dc774db9--
+

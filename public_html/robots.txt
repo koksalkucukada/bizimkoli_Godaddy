@@ -1,0 +1,29 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /catalog/
+Disallow: /system/
+Disallow: /download/
+Disallow: /index.php?route=account/
+Disallow: /index.php?route=checkout/
+Disallow: /index.php?route=affiliate/
+Disallow: /index.php?route=product/compare
+Disallow: /index.php?route=product/search
+Disallow: /index.php?route=common/cart
+Disallow: /index.php?route=common/home
+Disallow: /index.php?route=common/login
+Disallow: /index.php?route=common/logout
+Disallow: /index.php?route=error/
+Disallow: /index.php?route=information/contact
+Disallow: /*?sort=
+Disallow: /*&sort=
+Disallow: /*?order=
+Disallow: /*&order=
+Disallow: /*?limit=
+Disallow: /*&limit=
+Disallow: /*?page=
+Disallow: /*&page=
+
+Allow: /
+
+Sitemap: https://bizimkoli.com/sitemap.xml
+

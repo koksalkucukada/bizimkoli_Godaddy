@@ -1,0 +1,461 @@
+AWSTATS DATA FILE 7.7 (build 20180105)
+# If you remove this file, all statistics for date 202111 will be lost/reset.
+# Last config file used to build this data file was /home/l4u55nh5f85p/tmp/awstats/awstats.bizimkoli.com.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2014                
+POS_TIME 2683                
+POS_VISITOR 11812               
+POS_DAY 12452               
+POS_DOMAIN 3536                
+POS_LOGIN 3875                
+POS_ROBOT 4030                
+POS_WORMS 4913                
+POS_EMAILSENDER 5044                
+POS_EMAILRECEIVER 5187                
+POS_SESSION 13159               
+POS_SIDER 13355               
+POS_FILETYPES 5322                
+POS_DOWNLOADS 5478                
+POS_OS 5545                
+POS_BROWSER 5727                
+POS_SCREENSIZE 6099                
+POS_UNKNOWNREFERER 6173                
+POS_UNKNOWNREFERERBROWSER 6364                
+POS_ORIGIN 6446                
+POS_SEREFERRALS 6582                
+POS_PAGEREFS 6726                
+POS_SEARCHWORDS 6874                
+POS_KEYWORDS 7026                
+POS_MISC 2347                
+POS_ERRORS 7085                
+POS_CLUSTER 3731                
+POS_SIDER_404 7200                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20211201000117 407 89759 10926103445709
+FirstTime 0
+LastTime 20211130235531
+LastUpdate 20211201050956 407 0 406 0 0
+TotalVisits 54                  
+TotalUnique 13                  
+MonthHostsKnown 0                   
+MonthHostsUnknown 15                  
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+JavascriptDisabled 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+JavaEnabled 0 0 0
+PDFSupport 0 0 0
+TotalMisc 0 0 0
+QuickTimeSupport 0 0 0
+AddToFavourites 0 0 0
+FlashSupport 0 0 0
+DirectorSupport 0 0 0
+RealPlayerSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 59 60 170711 306 386 85701
+1 156 158 582798 244 321 170351
+2 61 61 178150 206 266 44553
+3 201 201 696792 331 392 1412
+4 54 54 154917 313 374 1436
+5 65 66 199861 269 331 1500
+6 117 117 358449 269 328 129485
+7 141 141 466924 271 323 127253
+8 19 22 123223 352 408 130009
+9 87 89 213524 277 331 51730
+10 33 36 101770 402 456 5315
+11 41 41 91453 529 823 46227
+12 60 62 256406 422 484 86960
+13 123 127 529244 554 758 382090
+14 41 41 109919 437 490 45756
+15 139 140 500463 349 407 87062
+16 22 24 113884 475 581 44689
+17 24 27 91853 272 344 172370
+18 21 22 71073 295 348 129729
+19 18 23 169912 247 304 129813
+20 23 25 106554 239 288 85579
+21 59 60 175354 265 327 90785
+22 66 74 651248 248 305 87034
+23 102 106 490110 273 334 129486
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 9
+gb 1190 1190 4330784
+in 523 523 695128
+no 8 8 10706
+ru 4 4 5120
+us 3 3 3840
+nl 2 2 2560
+ro 1 1 1280
+de 1 1 1280
+sg 0 45 1553846
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 20
+DotBot/ 786 1764655 20211130233141 745
+unknown 177 4248 20211130221709 177
+SemrushBot/ 125 3000 20211130192425 125
+bot[\s_+:,\.\;\/\\-] 119 2856 20211130081137 119
+MJ12bot/ 75 1800 20211130142300 75
+AhrefsBot/ 57 1368 20211130130807 57
+bingbot/ 32 262229 20211130102944 25
+Googlebot/ 26 1144 20211129220909 26
+YandexBot/ 6 144 20211126022839 6
+SeznamBot/ 5 120 20211130072901 5
+BLEXBot/ 4 96 20211130184328 4
+netEstate[\x20]NE[\x20]Crawler 3 72 20211111055824 3
+nutch 3 72 20211119114110 3
+oBot/ 2 48 20211112161051 2
+Applebot/ 2 48 20211117020218 2
+crawl 1 24 20211102235047 1
+facebookexternalhit/ 1 4149 20211123091315 0
+Sogou[\x20]web[\x20]spider/ 1 24 20211119060116 1
+archive\.org_bot 1 24 20211127122008 1
+Python\-urllib/ 1 24 20211130053241 1
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 5
+html 534 709208 0 0
+css 2 64528 0 0
+php 1198 4341490 0 0
+js 6 316764 0 0
+jpg 37 1172554 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 1
+/robots.txt 0 1 24
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 9
+winlong 9 9
+win10 53 8
+win8 215 215
+macosx9 2 2
+j2me 16 16
+win7 1371 1371
+winxp 39 39
+linuxandroid 72 72
+Unknown 1 0
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 16
+msie9.0 17 17
+chrome41.0.2228.0 1 1
+opera12.02 81 81
+opera12.16 94 94
+chrome41.0.2227.1 12 12
+mozilla 1 0
+chrome41.0.2225.0 1 1
+firefox34.0 9 9
+opera32.0.1948.45 1190 1190
+chrome41.0.2226.0 97 97
+chrome36.0.1985.125 2 2
+opera12.00 16 16
+firefox29.0 109 109
+chrome86.0.4240.198 8 8
+msie10.6 95 95
+chrome78.0.1312.213 45 0
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 1
+Mozilla/5.0_(compatible;_DotBot/1.2;__https://opensiteexplorer.org/dotbot;_help@moz.com) 20211103160535
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 0
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 1724 1770
+From1 0 0
+From2 0 0
+From3 0 0
+From4 8 8
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 0
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 0
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 3
+301 3 709
+404 131 215773
+302 8100 3698
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 129
+/admin/js/IdSUtil.js 1 -
+/includes/general.js 1 -
+/UserCenter/css/admin/bgimg/admin_all_bg.png 1 -
+/static/images/logo/webserver_small.gif 1 -
+/Admin/Images/LoginImages/admin_top.gif 1 -
+/common/common.js 1 -
+/app/js/source/wcmlib/WCMConstants.js 1 -
+/default/css/em_css.css 1 -
+/console/js/CTRSRequestParam.js 1 -
+/config.js 1 -
+/ids/admin/login.jsp 1 -
+/docs.css 1 -
+/console/auth/reg_newuser.jsp 1 -
+/FCK/editor/js/fckeditorcode_ie.js 1 -
+/coremail/common/help/images/helplogo.gif 1 -
+/Public/Admin/Images/login_main_bg.jpg 1 -
+/overnight-generic-viagra/catalog/view/javascript/common.js 1 -
+/fckeditor/fckconfig.js 1 -
+/adminsoft/templates/images/login_bg_top.jpg 1 -
+/next/img/logo.gif 1 -
+/sftp.json 1 -
+/customdir/images/english_logo.jpg 1 -
+/extman/default/images/logo.gif 1 -
+/pub/guiedit/guiedit.js 1 -
+/config.json 2 -
+/admin/SouthidcEditor/ButtonImage/standard/componentmenu.gif 1 -
+/Install/logo.gif 1 -
+/static/hgicon.png 1 -
+/app/home/skins/default/style.css 1 -
+/admin/SouthidcEditor/Dialog/dialog.js 1 -
+/advfile/ad12.js 1 -
+/images/zh-CN/logo.ico 1 -
+/images/logo_product-cml.png 1 -
+/templates/jsn_glass_pro/ext/hikashop/jsn_ext_hikashop.css 1 -
+/themes/graphics/horde-power1.png 1 -
+/themes/default/default.css 1 -
+/jcms/index.jsp 1 -
+/was/help.jsp 1 -
+/Wq_StranJF.js 1 -
+/fckeditor/fckeditor.js 1 -
+/images/hwem.css 1 -
+/default/images/logo.gif 1 -
+/dialog/dialog.js 1 -
+/editor/js/fckeditorcode_ie.js 1 -
+/help/ch_gb/images/help-title.gif 1 -
+/Site/SystemThemes/7917A0869761B5458281E407AE0090F5/Images/ISBanner58px.jpg 1 -
+/include/dedeajax2.js 1 -
+/tpl/login/user/images/login_bg_1.jpg 1 -
+/ckeditor/ckeditor.js 1 -
+/kindeditor.js 1 -
+/imagesschool/style1/flash2.jpg 1 -
+/Template/Default/Skin/user/images/login_back.jpg 1 -
+/Images/login/biaoti.jpg 1 -
+/images/login/eyoumail.gif 1 -
+/addons/theme/stv1/_static/ts2/layout.css 1 -
+/helpnew/faq/faq_simple_zh_CN.jsp 1 -
+/images/login/icon-up.gif 1 -
+/apps/admin/_static/image/login_box_bg.png 1 -
+/sftp-config.json 2 -
+/app/login.jsp 1 -
+/media/com_hikashop/js/hikashop.js 1 -
+/images/login9/login_33.jpg 1 -
+/ks_inc/ajax.js 1 -
+/webbuilder/script/locale/wb-lang-zh_CN.js 1 -
+/public/js/ipb.js 1 -
+/images/login/logo.gif 1 -
+/logo/logo_jw.png 1 -
+/images/2_11.gif 1 -
+/Prompt/images/P_Wrong.gif 1 -
+/skin/frontend/default/modern/css/styles.css 1 -
+/max-templates/classic/styles/app.css 1 -
+/fckeditor/editor/js/fckeditorcode_ie.js 1 -
+/console/js/CWCMDialogHead.js 1 -
+/FCK/fckeditor.js 1 -
+/was5/web/index.jsp 1 -
+/template/1/bluewise/_files/jspxcms.css 1 -
+/404.jpg 1 -
+/images/login_Name.jpg 1 -
+/editor/fckeditor.js 1 -
+/stylesheet.css 1 -
+/images/logo-white.png 1 -
+/back/scripts/jspxcms_choose.js 1 -
+/CuteSoft_Client/CuteEditor/Style/IE.css 1 -
+/js/buttons.js 1 -
+/jcms/index_jcms.jsp 1 -
+/script/login.js 1 -
+/eams/static/scripts/grade/course/input.js 1 -
+/images/Default_bg_002.gif 1 -
+/custom/SkinTemplate/skin/public/images/sys-logo-1caitong-180.jpg 1 -
+/addons/theme/stv2/_static/ts2/layout.css 1 -
+/app/images/login/toplogo.gif 1 -
+/images/branding/logo.gif 1 -
+/phpmyadmin/themes/original/img/logo_right.png 1 -
+/ymail/images/index_r1_c4.jpg 1 -
+/ycportal/js/wbTextBox/showimg.jsp 1 -
+/web2/login_template/1.files/Logo1.jpg 1 -
+/kindeditor-min.js 1 -
+/Scripts/jquery/maticsoft.jquery.min.js 1 -
+/Admin/Images/LoginImages/admin_text.gif 1 -
+/pub/skins/pmwiki/pmwiki.css 1 -
+/clientscript/vbulletin_ajax_htmlloader.js 1 -
+/themes/default/graphics/horde-power1.png 1 -
+/script/valid_formdata.js 1 -
+/CuteSoft_Client/CuteEditor/Images/log.gif 1 -
+/business/images/index-gg1.jpg 1 -
+/app/images/login/logo.png 1 -
+/tpl/user/tpl1/css/skins/blue.css 1 -
+/Images/login/mainlogo.gif 1 -
+/common/help/images/helplogo_zh.gif 1 -
+/Images/login/lefttu.jpg 1 -
+/plugins/anchor/anchor.js 1 -
+/.vscode/sftp.json 1 -
+/new_gb/help/images/usage/3.3.gif 1 -
+/data/images/wap_logo.gif 1 -
+/Editor.js 1 -
+/phpmyadmin/docs.css 1 -
+/img/pic/login/top-left.jpg 1 -
+/coremail/common/help/images/helplogo_zh.gif 1 -
+/images/default/post_bt.gif 1 -
+/style/default/hdwiki.css 1 -
+/archive/archive.css 1 -
+/Include/EcsServerApi.js 1 -
+/common/help/images/helplogo.gif 1 -
+/maintlogin.jsp 1 -
+/ids/admin/userhome/forgetPwd.jsp 1 -
+/fckeditor.js 1 -
+/app/Tpl/fanwe_1/js/DD_belatedPNG_0.0.8a-min.js 1 -
+/images/logo_88x31.gif 1 -
+/js/ajax_x.js 1 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 15
+194.34.132.59 1190 1190 4330784 20211130235531
+45.141.86.187 523 523 695128 20211130234911
+90.149.250.156 8 8 10706 20211128001650
+159.75.9.197 2 2 2560 20211112131839
+185.31.175.252 1 1 1280 20211123065019
+107.189.31.87 1 1 1280 20211123064807
+185.31.175.240 1 1 1280 20211123064810
+185.100.86.74 1 1 1280 20211123065104
+185.170.114.25 1 1 1280 20211123064809
+217.160.174.204 1 1 1280 20211123065027
+185.220.101.45 1 1 1280 20211123065046
+185.129.61.1 1 1 1280 20211123065036
+185.220.100.255 1 1 1280 20211123065031
+43.255.154.30 0 45 1553846 
+66.220.149.14 0 1 24 
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 28
+20211102 0 1 43165 0
+20211103 43 43 57060 1
+20211104 49 51 149773 1
+20211105 120 123 199249 1
+20211106 46 46 61230 2
+20211107 30 32 125604 1
+20211108 31 31 41231 1
+20211109 30 39 543330 1
+20211110 30 36 139121 1
+20211111 28 28 37198 1
+20211112 30 30 39781 2
+20211113 11 12 57418 2
+20211114 1 5 142355 1
+20211116 1 1 1328 1
+20211117 154 156 610180 3
+20211118 361 363 1302995 4
+20211119 174 174 633459 4
+20211120 221 221 804372 3
+20211121 190 192 757606 1
+20211122 2 3 45828 2
+20211123 13 13 16839 12
+20211124 1 3 57851 1
+20211125 0 2 56823 0
+20211126 1 1 1331 1
+20211127 0 2 56719 0
+20211128 8 8 10706 1
+20211129 1 3 85527 1
+20211130 156 158 526513 5
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 6
+1h+ 27
+0s-30s 21
+30mn-1h 3
+2mn-5mn 1
+30s-2mn 1
+15mn-30mn 1
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 2
+/admin/index.php 1198 4341490 17 17
+/admin/ 534 709208 37 37
+END_SIDER
